@@ -1,0 +1,563 @@
+{
+ "generated": "2026-11-29T05:05:01Z",
+ "source": "Federal Election Commission, OpenFEC API (api.open.fec.gov)",
+ "cycles": [
+  2022,
+  2024,
+  2026
+ ],
+ "methodology": "Totals and recipient breakdowns are the FEC's Schedule A by_employer aggregates, re-fetched per cycle (employer terms 'OpenAI' and 'Anthropic'). The by_employer aggregate counts each donation once, at its ultimate recipient. A raw per-committee Schedule A pull double-counts donations earmarked through conduits (ActBlue, WinRed, Zinc Collective, Democracy Engine), which are reported both by the conduit and by the recipient; the raw pull is kept in data/*_contributions.json and data/contributions.csv for transparency, but headline figures use the aggregates. Employer strings are donor-self-reported, so variants exist. Companies cannot contribute directly to federal candidates; this captures (a) individual contributions by people listing the company as employer and (b) company-affiliated PAC activity.",
+ "openai": {
+  "total": 27568413.73,
+  "count": 1979,
+  "by_cycle": {
+   "2022": {
+    "total": 406365.68,
+    "count": 167
+   },
+   "2024": {
+    "total": 691369.01,
+    "count": 950
+   },
+   "2026": {
+    "total": 26470679.04,
+    "count": 862
+   }
+  },
+  "by_committee_type": {
+   "Super PAC (Independent Expenditure-Only)": {
+    "total": 13051910.0,
+    "count": 18
+   },
+   "Hybrid PAC (with Non-Contribution Account) - Nonqualified": {
+    "total": 12571074.93,
+    "count": 1035
+   },
+   "PAC - Nonqualified": {
+    "total": 542113.32,
+    "count": 329
+   },
+   "Party - Qualified": {
+    "total": 541023.43,
+    "count": 90
+   },
+   "House": {
+    "total": 539062.43,
+    "count": 285
+   },
+   "Senate": {
+    "total": 238888.47,
+    "count": 169
+   },
+   "PAC - Qualified": {
+    "total": 64320.0,
+    "count": 39
+   },
+   "Hybrid PAC (with Non-Contribution Account) - Qualified": {
+    "total": 19500.0,
+    "count": 13
+   },
+   "Presidential": {
+    "total": 521.15,
+    "count": 1
+   }
+  },
+  "by_party": {
+   "Unknown / nonpartisan": {
+    "total": 26101002.77,
+    "count": 1233
+   },
+   "DEMOCRATIC PARTY": {
+    "total": 1421290.58,
+    "count": 727
+   },
+   "REPUBLICAN PARTY": {
+    "total": 35821.15,
+    "count": 12
+   },
+   "INDEPENDENT": {
+    "total": 6799.23,
+    "count": 6
+   },
+   "DEMOCRATIC-FARMER-LABOR": {
+    "total": 3500.0,
+    "count": 1
+   }
+  },
+  "top_recipients": [
+   {
+    "committee_id": "C00892471",
+    "total": 12500000.0,
+    "count": 1,
+    "name": "MAGA INC.",
+    "type": "Hybrid PAC (with Non-Contribution Account) - Nonqualified",
+    "party": "Unknown / nonpartisan"
+   },
+   {
+    "committee_id": "C00916114",
+    "total": 12500000.0,
+    "count": 1,
+    "name": "LEADING THE FUTURE",
+    "type": "Super PAC (Independent Expenditure-Only)",
+    "party": "Unknown / nonpartisan"
+   },
+   {
+    "committee_id": "C00010603",
+    "total": 444250.0,
+    "count": 23,
+    "name": "DNC SERVICES CORP / DEMOCRATIC NATIONAL COMMITTEE",
+    "type": "Party - Qualified",
+    "party": "DEMOCRATIC PARTY"
+   },
+   {
+    "committee_id": "C00744946",
+    "total": 280716.31,
+    "count": 96,
+    "name": "HARRIS VICTORY FUND",
+    "type": "PAC - Nonqualified",
+    "party": "Unknown / nonpartisan"
+   },
+   {
+    "committee_id": "C00949487",
+    "total": 245000.0,
+    "count": 7,
+    "name": "GUARDRAILS ALLIANCE",
+    "type": "Super PAC (Independent Expenditure-Only)",
+    "party": "Unknown / nonpartisan"
+   },
+   {
+    "committee_id": "C00928069",
+    "total": 200000.0,
+    "count": 1,
+    "name": "DREAM NYC",
+    "type": "Super PAC (Independent Expenditure-Only)",
+    "party": "Unknown / nonpartisan"
+   },
+   {
+    "committee_id": "C00909283",
+    "total": 105250.0,
+    "count": 45,
+    "name": "SCOTT WIENER FOR CONGRESS",
+    "type": "House",
+    "party": "DEMOCRATIC PARTY"
+   },
+   {
+    "committee_id": "C00703975",
+    "total": 103679.28,
+    "count": 171,
+    "name": "FIGHT FOR THE PEOPLE PAC",
+    "type": "PAC - Nonqualified",
+    "party": "DEMOCRATIC PARTY"
+   },
+   {
+    "committee_id": "C00484642",
+    "total": 100000.0,
+    "count": 1,
+    "name": "SMP",
+    "type": "Super PAC (Independent Expenditure-Only)",
+    "party": "Unknown / nonpartisan"
+   },
+   {
+    "committee_id": "C00923706",
+    "total": 86230.0,
+    "count": 31,
+    "name": "ALEX BORES FOR NY",
+    "type": "House",
+    "party": "DEMOCRATIC PARTY"
+   },
+   {
+    "committee_id": "C00896670",
+    "total": 50369.23,
+    "count": 19,
+    "name": "MANNY RUTINEL FOR CONGRESS",
+    "type": "House",
+    "party": "DEMOCRATIC PARTY"
+   },
+   {
+    "committee_id": "C00401224",
+    "total": 35240.89,
+    "count": 1006,
+    "name": "ACTBLUE",
+    "type": "Hybrid PAC (with Non-Contribution Account) - Nonqualified",
+    "party": "Unknown / nonpartisan"
+   },
+   {
+    "committee_id": "C00907923",
+    "total": 31500.0,
+    "count": 11,
+    "name": "BUILD THE BARN PAC",
+    "type": "Hybrid PAC (with Non-Contribution Account) - Nonqualified",
+    "party": "DEMOCRATIC PARTY"
+   },
+   {
+    "committee_id": "C00503185",
+    "total": 24500.0,
+    "count": 8,
+    "name": "RO FOR CONGRESS INC",
+    "type": "House",
+    "party": "DEMOCRATIC PARTY"
+   },
+   {
+    "committee_id": "C00802058",
+    "total": 24009.48,
+    "count": 15,
+    "name": "CARRICK FLYNN FOR OREGON",
+    "type": "House",
+    "party": "DEMOCRATIC PARTY"
+   },
+   {
+    "committee_id": "C00913566",
+    "total": 20500.0,
+    "count": 11,
+    "name": "COOPER FOR NORTH CAROLINA",
+    "type": "Senate",
+    "party": "DEMOCRATIC PARTY"
+   },
+   {
+    "committee_id": "C00438713",
+    "total": 19300.0,
+    "count": 11,
+    "name": "FRIENDS OF MARK WARNER",
+    "type": "Senate",
+    "party": "DEMOCRATIC PARTY"
+   },
+   {
+    "committee_id": "C00720565",
+    "total": 19000.0,
+    "count": 7,
+    "name": "LUJAN VICTORY FUND",
+    "type": "PAC - Nonqualified",
+    "party": "Unknown / nonpartisan"
+   },
+   {
+    "committee_id": "C00443689",
+    "total": 19000.0,
+    "count": 8,
+    "name": "PEOPLE FOR BEN",
+    "type": "Senate",
+    "party": "DEMOCRATIC PARTY"
+   },
+   {
+    "committee_id": "C00409730",
+    "total": 18002.0,
+    "count": 9,
+    "name": "NEW DEMOCRAT COALITION ACTION FUND",
+    "type": "PAC - Qualified",
+    "party": "Unknown / nonpartisan"
+   }
+  ]
+ },
+ "anthropic": {
+  "total": 17810468.43,
+  "count": 3385,
+  "by_cycle": {
+   "2022": {
+    "total": 34200.0,
+    "count": 15
+   },
+   "2024": {
+    "total": 100299.43,
+    "count": 265
+   },
+   "2026": {
+    "total": 17675969.0,
+    "count": 3105
+   }
+  },
+  "by_committee_type": {
+   "Super PAC (Independent Expenditure-Only)": {
+    "total": 5381757.0,
+    "count": 33
+   },
+   "PAC - Nonqualified": {
+    "total": 4563768.83,
+    "count": 966
+   },
+   "House": {
+    "total": 2598697.45,
+    "count": 902
+   },
+   "Senate": {
+    "total": 1943370.87,
+    "count": 599
+   },
+   "Party - Qualified": {
+    "total": 1878017.21,
+    "count": 170
+   },
+   "PAC - Qualified": {
+    "total": 1283463.92,
+    "count": 283
+   },
+   "Hybrid PAC (with Non-Contribution Account) - Qualified": {
+    "total": 87300.0,
+    "count": 21
+   },
+   "Hybrid PAC (with Non-Contribution Account) - Nonqualified": {
+    "total": 63823.15,
+    "count": 407
+   },
+   "Party - Nonqualified": {
+    "total": 10000.0,
+    "count": 1
+   },
+   "Presidential": {
+    "total": 270.0,
+    "count": 3
+   }
+  },
+  "by_party": {
+   "Unknown / nonpartisan": {
+    "total": 11260296.09,
+    "count": 1624
+   },
+   "DEMOCRATIC PARTY": {
+    "total": 4428082.39,
+    "count": 1292
+   },
+   "REPUBLICAN PARTY": {
+    "total": 2049299.08,
+    "count": 443
+   },
+   "DEMOCRATIC-FARMER-LABOR": {
+    "total": 64000.0,
+    "count": 19
+   },
+   "INDEPENDENT": {
+    "total": 8520.87,
+    "count": 4
+   },
+   "GREEN PARTY": {
+    "total": 270.0,
+    "count": 3
+   }
+  },
+  "top_recipients": [
+   {
+    "committee_id": "C00930503",
+    "total": 3154900.0,
+    "count": 6,
+    "name": "PUBLIC FIRST",
+    "type": "Super PAC (Independent Expenditure-Only)",
+    "party": "Unknown / nonpartisan"
+   },
+   {
+    "committee_id": "C00871368",
+    "total": 935307.0,
+    "count": 5,
+    "name": "PROJECT 218",
+    "type": "Super PAC (Independent Expenditure-Only)",
+    "party": "Unknown / nonpartisan"
+   },
+   {
+    "committee_id": "C00928069",
+    "total": 790000.0,
+    "count": 6,
+    "name": "DREAM NYC",
+    "type": "Super PAC (Independent Expenditure-Only)",
+    "party": "Unknown / nonpartisan"
+   },
+   {
+    "committee_id": "C00027466",
+    "total": 680415.55,
+    "count": 36,
+    "name": "NRSC",
+    "type": "Party - Qualified",
+    "party": "REPUBLICAN PARTY"
+   },
+   {
+    "committee_id": "C00897918",
+    "total": 487392.55,
+    "count": 26,
+    "name": "ONE TEAM SENATE MAJORITY",
+    "type": "PAC - Nonqualified",
+    "party": "Unknown / nonpartisan"
+   },
+   {
+    "committee_id": "C00946111",
+    "total": 390689.75,
+    "count": 480,
+    "name": "ANTHROPIC PBC POLITICAL ACTION COMMITTEE",
+    "type": "PAC - Nonqualified",
+    "party": "Unknown / nonpartisan"
+   },
+   {
+    "committee_id": "C00042366",
+    "total": 366400.0,
+    "count": 24,
+    "name": "DSCC",
+    "type": "Party - Qualified",
+    "party": "DEMOCRATIC PARTY"
+   },
+   {
+    "committee_id": "C00923706",
+    "total": 263000.0,
+    "count": 80,
+    "name": "ALEX BORES FOR NY",
+    "type": "House",
+    "party": "DEMOCRATIC PARTY"
+   },
+   {
+    "committee_id": "C00571703",
+    "total": 250000.0,
+    "count": 1,
+    "name": "SLF PAC",
+    "type": "Super PAC (Independent Expenditure-Only)",
+    "party": "Unknown / nonpartisan"
+   },
+   {
+    "committee_id": "C00750919",
+    "total": 212999.0,
+    "count": 18,
+    "name": "OSSOFF VICTORY FUND",
+    "type": "PAC - Nonqualified",
+    "party": "Unknown / nonpartisan"
+   },
+   {
+    "committee_id": "C00075820",
+    "total": 207363.22,
+    "count": 23,
+    "name": "NRCC",
+    "type": "Party - Qualified",
+    "party": "REPUBLICAN PARTY"
+   },
+   {
+    "committee_id": "C00909283",
+    "total": 203799.0,
+    "count": 67,
+    "name": "SCOTT WIENER FOR CONGRESS",
+    "type": "House",
+    "party": "DEMOCRATIC PARTY"
+   },
+   {
+    "committee_id": "C00896670",
+    "total": 195362.82,
+    "count": 69,
+    "name": "MANNY RUTINEL FOR CONGRESS",
+    "type": "House",
+    "party": "DEMOCRATIC PARTY"
+   },
+   {
+    "committee_id": "C00000935",
+    "total": 174100.0,
+    "count": 9,
+    "name": "DCCC",
+    "type": "Party - Qualified",
+    "party": "DEMOCRATIC PARTY"
+   },
+   {
+    "committee_id": "C00928390",
+    "total": 105000.0,
+    "count": 2,
+    "name": "DEFENDING OUR VALUES PAC",
+    "type": "Super PAC (Independent Expenditure-Only)",
+    "party": "Unknown / nonpartisan"
+   },
+   {
+    "committee_id": "C00041269",
+    "total": 103499.0,
+    "count": 11,
+    "name": "GEORGIA FEDERAL ELECTIONS COMMITTEE",
+    "type": "Party - Qualified",
+    "party": "DEMOCRATIC PARTY"
+   },
+   {
+    "committee_id": "C00928374",
+    "total": 100000.0,
+    "count": 1,
+    "name": "JOBS AND DEMOCRACY PAC",
+    "type": "Super PAC (Independent Expenditure-Only)",
+    "party": "Unknown / nonpartisan"
+   },
+   {
+    "committee_id": "C00673715",
+    "total": 100000.0,
+    "count": 2,
+    "name": "THUNE VICTORY COMMITTEE",
+    "type": "PAC - Nonqualified",
+    "party": "Unknown / nonpartisan"
+   },
+   {
+    "committee_id": "C00832949",
+    "total": 100000.0,
+    "count": 10,
+    "name": "PETE RICKETTS VICTORY FUND",
+    "type": "PAC - Nonqualified",
+    "party": "Unknown / nonpartisan"
+   },
+   {
+    "committee_id": "C00438713",
+    "total": 94500.0,
+    "count": 26,
+    "name": "FRIENDS OF MARK WARNER",
+    "type": "Senate",
+    "party": "DEMOCRATIC PARTY"
+   }
+  ]
+ },
+ "affiliated_pacs": {
+  "C00946111": {
+   "name": "ANTHROPIC PBC POLITICAL ACTION COMMITTEE",
+   "committee_id": "C00946111",
+   "committee_type_full": "PAC - Nonqualified",
+   "cycles": [
+    2026
+   ],
+   "receipts_2026": 403936.66,
+   "disbursements_2026": 321669.11,
+   "itemized_contributions_2026": 390689.75
+  }
+ },
+ "notable_donations": [
+  {
+   "donor": "Greg Brockman",
+   "employer": "OpenAI",
+   "occupation": "President and Co-founder",
+   "committee": "MAGA Inc.",
+   "committee_id": "C00892471",
+   "amount": 12500000.0,
+   "date": "2025-09-12",
+   "cycle": 2026
+  },
+  {
+   "donor": "Greg Brockman",
+   "employer": "OpenAI",
+   "occupation": "President and Co-founder",
+   "committee": "Leading the Future",
+   "committee_id": "C00916114",
+   "amount": 12500000.0,
+   "date": "2025-09-12",
+   "cycle": 2026
+  },
+  {
+   "donor": "Dario Amodei",
+   "employer": "Anthropic PBC",
+   "occupation": null,
+   "committee": "Public First",
+   "committee_id": "C00930503",
+   "amount": 1000000.0,
+   "date": "2026-05-04",
+   "cycle": 2026
+  },
+  {
+   "donor": "Peter Lofgren",
+   "employer": "Anthropic PBC",
+   "occupation": null,
+   "committee": "Public First",
+   "committee_id": "C00930503",
+   "amount": 999900.0,
+   "date": "2026-06-08",
+   "cycle": 2026
+  },
+  {
+   "donor": "Matt Bell",
+   "employer": "Anthropic",
+   "occupation": null,
+   "committee": "Project 218",
+   "committee_id": "C00871368",
+   "amount": 750000.0,
+   "date": "2026-09-30",
+   "cycle": 2026
+  }
+ ]
+}

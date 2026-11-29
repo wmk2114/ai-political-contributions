@@ -1,0 +1,7167 @@
+{
+ "openai": [
+  {
+   "committee_id": "C00765800",
+   "count": 10,
+   "cycle": 2022,
+   "employer": "OPENAI",
+   "total": 1090.0
+  },
+  {
+   "committee_id": "C00577189",
+   "count": 1,
+   "cycle": 2022,
+   "employer": "OPENAI",
+   "total": 5800.0
+  },
+  {
+   "committee_id": "C00575548",
+   "count": 20,
+   "cycle": 2022,
+   "employer": "OPENAI",
+   "total": 1950.0
+  },
+  {
+   "committee_id": "C00708479",
+   "count": 1,
+   "cycle": 2022,
+   "employer": "OPENAI",
+   "total": 1000.0
+  },
+  {
+   "committee_id": "C00771972",
+   "count": 2,
+   "cycle": 2022,
+   "employer": "OPENAI",
+   "total": 5800.0
+  },
+  {
+   "committee_id": "C00401224",
+   "count": 67,
+   "cycle": 2022,
+   "employer": "OPENAI",
+   "total": 2713.5
+  },
+  {
+   "committee_id": "C00590489",
+   "count": 5,
+   "cycle": 2022,
+   "employer": "OPENAI",
+   "total": 76.2
+  },
+  {
+   "committee_id": "C00802058",
+   "count": 3,
+   "cycle": 2022,
+   "employer": "OPENAI LP",
+   "total": 1868.75
+  },
+  {
+   "committee_id": "C00802058",
+   "count": 8,
+   "cycle": 2022,
+   "employer": "OPENAI",
+   "total": 18150.0
+  },
+  {
+   "committee_id": "C00802058",
+   "count": 4,
+   "cycle": 2022,
+   "employer": "OPENAI, LP",
+   "total": 3990.73
+  },
+  {
+   "committee_id": "C00401224",
+   "count": 1,
+   "cycle": 2022,
+   "employer": "OPENAI LP",
+   "total": 50.0
+  },
+  {
+   "committee_id": "C00401224",
+   "count": 2,
+   "cycle": 2022,
+   "employer": "OPENAI, L.P.",
+   "total": 250.0
+  },
+  {
+   "committee_id": "C00736876",
+   "count": 13,
+   "cycle": 2022,
+   "employer": "OPENAI",
+   "total": 7750.0
+  },
+  {
+   "committee_id": "C00238865",
+   "count": 1,
+   "cycle": 2022,
+   "employer": "OPENAI",
+   "total": 2900.0
+  },
+  {
+   "committee_id": "C00648220",
+   "count": 1,
+   "cycle": 2022,
+   "employer": "OPENAI",
+   "total": 500.0
+  },
+  {
+   "committee_id": "C00574889",
+   "count": 2,
+   "cycle": 2022,
+   "employer": "OPENAI",
+   "total": 5800.0
+  },
+  {
+   "committee_id": "C00687582",
+   "count": 1,
+   "cycle": 2022,
+   "employer": "OPENAI",
+   "total": 2500.0
+  },
+  {
+   "committee_id": "C00777920",
+   "count": 1,
+   "cycle": 2022,
+   "employer": "OPENAI",
+   "total": 250.0
+  },
+  {
+   "committee_id": "C00781229",
+   "count": 4,
+   "cycle": 2022,
+   "employer": "OPENAI, LP",
+   "total": 17000.0
+  },
+  {
+   "committee_id": "C00696526",
+   "count": 1,
+   "cycle": 2022,
+   "employer": "OPENAI",
+   "total": 1000.0
+  },
+  {
+   "committee_id": "C00777771",
+   "count": 5,
+   "cycle": 2022,
+   "employer": "OPENAI",
+   "total": 3900.0
+  },
+  {
+   "committee_id": "C00740597",
+   "count": 1,
+   "cycle": 2022,
+   "employer": "OPENAI",
+   "total": 1000.0
+  },
+  {
+   "committee_id": "C00658476",
+   "count": 1,
+   "cycle": 2022,
+   "employer": "OPENAI",
+   "total": 10000.0
+  },
+  {
+   "committee_id": "C00010603",
+   "count": 7,
+   "cycle": 2022,
+   "employer": "OPENAI",
+   "total": 310000.0
+  },
+  {
+   "committee_id": "C00401224",
+   "count": 2,
+   "cycle": 2022,
+   "employer": "OPENAIR",
+   "total": 16.5
+  },
+  {
+   "committee_id": "C00802504",
+   "count": 1,
+   "cycle": 2022,
+   "employer": "OPENAI",
+   "total": 1000.0
+  },
+  {
+   "committee_id": "C00401224",
+   "count": 2,
+   "cycle": 2022,
+   "employer": "OPENAIR ACADEMY",
+   "total": 10.0
+  },
+  {
+   "committee_id": "C00165688",
+   "count": 1,
+   "cycle": 2024,
+   "employer": "OPENAI",
+   "total": 1021.57
+  },
+  {
+   "committee_id": "C00011197",
+   "count": 1,
+   "cycle": 2024,
+   "employer": "OPENAI",
+   "total": 1021.57
+  },
+  {
+   "committee_id": "C00343871",
+   "count": 1,
+   "cycle": 2024,
+   "employer": "OPENAI",
+   "total": 3300.0
+  },
+  {
+   "committee_id": "C00632133",
+   "count": 1,
+   "cycle": 2024,
+   "employer": "OPENAI",
+   "total": 1000.0
+  },
+  {
+   "committee_id": "C00025254",
+   "count": 1,
+   "cycle": 2024,
+   "employer": "OPENAI",
+   "total": 1021.57
+  },
+  {
+   "committee_id": "C00167320",
+   "count": 1,
+   "cycle": 2024,
+   "employer": "OPENAI",
+   "total": 1021.57
+  },
+  {
+   "committee_id": "C00104471",
+   "count": 1,
+   "cycle": 2024,
+   "employer": "OPENAI",
+   "total": 1021.57
+  },
+  {
+   "committee_id": "C00024372",
+   "count": 1,
+   "cycle": 2024,
+   "employer": "OPENAI",
+   "total": 1021.57
+  },
+  {
+   "committee_id": "C00031054",
+   "count": 2,
+   "cycle": 2024,
+   "employer": "OPENAI",
+   "total": 6021.57
+  },
+  {
+   "committee_id": "C00295964",
+   "count": 1,
+   "cycle": 2024,
+   "employer": "OPENAI",
+   "total": 1021.57
+  },
+  {
+   "committee_id": "C00167346",
+   "count": 1,
+   "cycle": 2024,
+   "employer": "OPENAI",
+   "total": 1021.57
+  },
+  {
+   "committee_id": "C00013748",
+   "count": 1,
+   "cycle": 2024,
+   "employer": "OPENAI",
+   "total": 1021.57
+  },
+  {
+   "committee_id": "C00010603",
+   "count": 11,
+   "cycle": 2024,
+   "employer": "OPENAI",
+   "total": 132400.0
+  },
+  {
+   "committee_id": "C00141812",
+   "count": 1,
+   "cycle": 2024,
+   "employer": "OPENAI",
+   "total": 1021.57
+  },
+  {
+   "committee_id": "C00003988",
+   "count": 1,
+   "cycle": 2024,
+   "employer": "OPENAI",
+   "total": 1021.57
+  },
+  {
+   "committee_id": "C00326801",
+   "count": 1,
+   "cycle": 2024,
+   "employer": "OPENAI",
+   "total": 300.0
+  },
+  {
+   "committee_id": "C00179408",
+   "count": 1,
+   "cycle": 2024,
+   "employer": "OPENAI",
+   "total": 1021.57
+  },
+  {
+   "committee_id": "C00160937",
+   "count": 1,
+   "cycle": 2024,
+   "employer": "OPENAI",
+   "total": 1021.57
+  },
+  {
+   "committee_id": "C00071365",
+   "count": 1,
+   "cycle": 2024,
+   "employer": "OPENAI",
+   "total": 1021.57
+  },
+  {
+   "committee_id": "C00862888",
+   "count": 1,
+   "cycle": 2024,
+   "employer": "OPENAI",
+   "total": 500.0
+  },
+  {
+   "committee_id": "C00545830",
+   "count": 1,
+   "cycle": 2024,
+   "employer": "OPENAI",
+   "total": 3300.0
+  },
+  {
+   "committee_id": "C00495028",
+   "count": 1,
+   "cycle": 2024,
+   "employer": "OPENAI",
+   "total": 500.0
+  },
+  {
+   "committee_id": "C00264697",
+   "count": 1,
+   "cycle": 2024,
+   "employer": "OPENAI",
+   "total": 300.0
+  },
+  {
+   "committee_id": "C00858688",
+   "count": 3,
+   "cycle": 2024,
+   "employer": "OPENAI",
+   "total": 5300.0
+  },
+  {
+   "committee_id": "C00161786",
+   "count": 1,
+   "cycle": 2024,
+   "employer": "OPENAI",
+   "total": 1021.57
+  },
+  {
+   "committee_id": "C00041269",
+   "count": 1,
+   "cycle": 2024,
+   "employer": "OPENAI",
+   "total": 1021.57
+  },
+  {
+   "committee_id": "C00161810",
+   "count": 1,
+   "cycle": 2024,
+   "employer": "OPENAI",
+   "total": 1021.57
+  },
+  {
+   "committee_id": "C00503185",
+   "count": 1,
+   "cycle": 2024,
+   "employer": "OPENAI",
+   "total": 1000.0
+  },
+  {
+   "committee_id": "C00848317",
+   "count": 1,
+   "cycle": 2024,
+   "employer": "OPENAI",
+   "total": 250.0
+  },
+  {
+   "committee_id": "C00167130",
+   "count": 1,
+   "cycle": 2024,
+   "employer": "OPENAI",
+   "total": 1021.57
+  },
+  {
+   "committee_id": "C00143230",
+   "count": 1,
+   "cycle": 2024,
+   "employer": "OPENAI",
+   "total": 1021.57
+  },
+  {
+   "committee_id": "C00035600",
+   "count": 1,
+   "cycle": 2024,
+   "employer": "OPENAI",
+   "total": 1021.57
+  },
+  {
+   "committee_id": "C00019331",
+   "count": 2,
+   "cycle": 2024,
+   "employer": "OPENAI",
+   "total": 1261.56
+  },
+  {
+   "committee_id": "C00105668",
+   "count": 2,
+   "cycle": 2024,
+   "employer": "OPENAI",
+   "total": 1371.57
+  },
+  {
+   "committee_id": "C00575209",
+   "count": 1,
+   "cycle": 2024,
+   "employer": "OPENAI",
+   "total": 3300.0
+  },
+  {
+   "committee_id": "C00859553",
+   "count": 2,
+   "cycle": 2024,
+   "employer": "OPENAI",
+   "total": 550.0
+  },
+  {
+   "committee_id": "C00843391",
+   "count": 2,
+   "cycle": 2024,
+   "employer": "OPENAI",
+   "total": 6600.0
+  },
+  {
+   "committee_id": "C00007658",
+   "count": 1,
+   "cycle": 2024,
+   "employer": "OPENAI",
+   "total": 1021.57
+  },
+  {
+   "committee_id": "C00155952",
+   "count": 1,
+   "cycle": 2024,
+   "employer": "OPENAI",
+   "total": 1021.56
+  },
+  {
+   "committee_id": "C00834218",
+   "count": 6,
+   "cycle": 2024,
+   "employer": "OPENAI",
+   "total": 7850.0
+  },
+  {
+   "committee_id": "C00401224",
+   "count": 2,
+   "cycle": 2024,
+   "employer": "OPENAI OPCO, LLC",
+   "total": 55.0
+  },
+  {
+   "committee_id": "C00166710",
+   "count": 2,
+   "cycle": 2024,
+   "employer": "OPENAI",
+   "total": 1271.57
+  },
+  {
+   "committee_id": "C00105973",
+   "count": 1,
+   "cycle": 2024,
+   "employer": "OPENAI",
+   "total": 1021.56
+  },
+  {
+   "committee_id": "C00099267",
+   "count": 1,
+   "cycle": 2024,
+   "employer": "OPENAI",
+   "total": 1021.57
+  },
+  {
+   "committee_id": "C00024679",
+   "count": 1,
+   "cycle": 2024,
+   "employer": "OPENAI",
+   "total": 1021.56
+  },
+  {
+   "committee_id": "C00412304",
+   "count": 1,
+   "cycle": 2024,
+   "employer": "OPENAI",
+   "total": 300.0
+  },
+  {
+   "committee_id": "C00829721",
+   "count": 1,
+   "cycle": 2024,
+   "employer": "OPENAI LP",
+   "total": 1000.0
+  },
+  {
+   "committee_id": "C00639146",
+   "count": 1,
+   "cycle": 2024,
+   "employer": "OPENAI",
+   "total": 3300.0
+  },
+  {
+   "committee_id": "C00744946",
+   "count": 93,
+   "cycle": 2024,
+   "employer": "OPENAI",
+   "total": 278303.24
+  },
+  {
+   "committee_id": "C00001917",
+   "count": 1,
+   "cycle": 2024,
+   "employer": "OPENAI",
+   "total": 1021.56
+  },
+  {
+   "committee_id": "C00458117",
+   "count": 1,
+   "cycle": 2024,
+   "employer": "OPENAI",
+   "total": 250.0
+  },
+  {
+   "committee_id": "C00744946",
+   "count": 2,
+   "cycle": 2024,
+   "employer": "OPENAI LP",
+   "total": 2163.07
+  },
+  {
+   "committee_id": "C00135558",
+   "count": 1,
+   "cycle": 2024,
+   "employer": "OPENAI",
+   "total": 1021.57
+  },
+  {
+   "committee_id": "C00843540",
+   "count": 1,
+   "cycle": 2024,
+   "employer": "OPENAI LP",
+   "total": 521.15
+  },
+  {
+   "committee_id": "C00836502",
+   "count": 1,
+   "cycle": 2024,
+   "employer": "OPENAI",
+   "total": 1000.0
+  },
+  {
+   "committee_id": "C00005173",
+   "count": 1,
+   "cycle": 2024,
+   "employer": "OPENAI",
+   "total": 1021.57
+  },
+  {
+   "committee_id": "C00804856",
+   "count": 1,
+   "cycle": 2024,
+   "employer": "OPENAI",
+   "total": 250.0
+  },
+  {
+   "committee_id": "C00864512",
+   "count": 1,
+   "cycle": 2024,
+   "employer": "OPENAI",
+   "total": 2000.0
+  },
+  {
+   "committee_id": "C00703975",
+   "count": 4,
+   "cycle": 2024,
+   "employer": "OPENAI LP",
+   "total": 5163.07
+  },
+  {
+   "committee_id": "C00188367",
+   "count": 1,
+   "cycle": 2024,
+   "employer": "OPENAI",
+   "total": 1021.57
+  },
+  {
+   "committee_id": "C00438713",
+   "count": 3,
+   "cycle": 2024,
+   "employer": "OPENAI",
+   "total": 9900.0
+  },
+  {
+   "committee_id": "C00793935",
+   "count": 1,
+   "cycle": 2024,
+   "employer": "OPENAI LP",
+   "total": 277.78
+  },
+  {
+   "committee_id": "C00401224",
+   "count": 19,
+   "cycle": 2024,
+   "employer": "OPENAI, LP",
+   "total": 550.0
+  },
+  {
+   "committee_id": "C00840017",
+   "count": 2,
+   "cycle": 2024,
+   "employer": "OPENAI",
+   "total": 550.0
+  },
+  {
+   "committee_id": "C00835587",
+   "count": 7,
+   "cycle": 2024,
+   "employer": "OPENAI",
+   "total": 1750.0
+  },
+  {
+   "committee_id": "C00019380",
+   "count": 1,
+   "cycle": 2024,
+   "employer": "OPENAI",
+   "total": 1021.57
+  },
+  {
+   "committee_id": "C00694323",
+   "count": 5,
+   "cycle": 2024,
+   "employer": "OPENAI",
+   "total": 13.04
+  },
+  {
+   "committee_id": "C00191247",
+   "count": 1,
+   "cycle": 2024,
+   "employer": "OPENAI",
+   "total": 1021.57
+  },
+  {
+   "committee_id": "C00089243",
+   "count": 1,
+   "cycle": 2024,
+   "employer": "OPENAI",
+   "total": 1021.57
+  },
+  {
+   "committee_id": "C00178038",
+   "count": 1,
+   "cycle": 2024,
+   "employer": "OPENAI",
+   "total": 1021.57
+  },
+  {
+   "committee_id": "C00212787",
+   "count": 1,
+   "cycle": 2024,
+   "employer": "OPENAI",
+   "total": 1021.57
+  },
+  {
+   "committee_id": "C00506907",
+   "count": 1,
+   "cycle": 2024,
+   "employer": "OPENAI",
+   "total": 250.0
+  },
+  {
+   "committee_id": "C00005561",
+   "count": 1,
+   "cycle": 2024,
+   "employer": "OPENAI",
+   "total": 1021.57
+  },
+  {
+   "committee_id": "C00190934",
+   "count": 1,
+   "cycle": 2024,
+   "employer": "OPENAI",
+   "total": 1021.57
+  },
+  {
+   "committee_id": "C00401224",
+   "count": 489,
+   "cycle": 2024,
+   "employer": "OPENAI",
+   "total": 18490.52
+  },
+  {
+   "committee_id": "C00114439",
+   "count": 1,
+   "cycle": 2024,
+   "employer": "OPENAI",
+   "total": 1021.56
+  },
+  {
+   "committee_id": "C00431056",
+   "count": 1,
+   "cycle": 2024,
+   "employer": "OPENAI",
+   "total": 3300.0
+  },
+  {
+   "committee_id": "C00736876",
+   "count": 3,
+   "cycle": 2024,
+   "employer": "OPENAI",
+   "total": 750.0
+  },
+  {
+   "committee_id": "C00843029",
+   "count": 1,
+   "cycle": 2024,
+   "employer": "OPENAI",
+   "total": 500.0
+  },
+  {
+   "committee_id": "C00016899",
+   "count": 1,
+   "cycle": 2024,
+   "employer": "OPENAI",
+   "total": 1021.57
+  },
+  {
+   "committee_id": "C00149641",
+   "count": 1,
+   "cycle": 2024,
+   "employer": "OPENAI",
+   "total": 1021.57
+  },
+  {
+   "committee_id": "C00108613",
+   "count": 1,
+   "cycle": 2024,
+   "employer": "OPENAI",
+   "total": 1021.57
+  },
+  {
+   "committee_id": "C00167015",
+   "count": 1,
+   "cycle": 2024,
+   "employer": "OPENAI",
+   "total": 1021.57
+  },
+  {
+   "committee_id": "C00694323",
+   "count": 1,
+   "cycle": 2024,
+   "employer": "OPENAIRWARE",
+   "total": 25.0
+  },
+  {
+   "committee_id": "C00703975",
+   "count": 167,
+   "cycle": 2024,
+   "employer": "OPENAI",
+   "total": 98516.21
+  },
+  {
+   "committee_id": "C00647339",
+   "count": 1,
+   "cycle": 2024,
+   "employer": "OPENAI",
+   "total": 3300.0
+  },
+  {
+   "committee_id": "C00349506",
+   "count": 3,
+   "cycle": 2024,
+   "employer": "OPENAI",
+   "total": 9900.0
+  },
+  {
+   "committee_id": "C00211763",
+   "count": 1,
+   "cycle": 2024,
+   "employer": "OPENAI",
+   "total": 1021.57
+  },
+  {
+   "committee_id": "C00558627",
+   "count": 1,
+   "cycle": 2024,
+   "employer": "OPENAI",
+   "total": 250.0
+  },
+  {
+   "committee_id": "C00834226",
+   "count": 3,
+   "cycle": 2024,
+   "employer": "OPENAI",
+   "total": 7600.0
+  },
+  {
+   "committee_id": "C00648220",
+   "count": 1,
+   "cycle": 2024,
+   "employer": "OPENAI",
+   "total": 2000.0
+  },
+  {
+   "committee_id": "C00208991",
+   "count": 1,
+   "cycle": 2024,
+   "employer": "OPENAI",
+   "total": 1021.57
+  },
+  {
+   "committee_id": "C00010439",
+   "count": 1,
+   "cycle": 2024,
+   "employer": "OPENAI",
+   "total": 1021.57
+  },
+  {
+   "committee_id": "C00434563",
+   "count": 1,
+   "cycle": 2024,
+   "employer": "OPENAI",
+   "total": 3300.0
+  },
+  {
+   "committee_id": "C00162578",
+   "count": 1,
+   "cycle": 2024,
+   "employer": "OPENAI",
+   "total": 1021.56
+  },
+  {
+   "committee_id": "C00010033",
+   "count": 1,
+   "cycle": 2024,
+   "employer": "OPENAI",
+   "total": 1021.57
+  },
+  {
+   "committee_id": "C00775841",
+   "count": 2,
+   "cycle": 2024,
+   "employer": "OPENAI",
+   "total": 9900.0
+  },
+  {
+   "committee_id": "C00878454",
+   "count": 2,
+   "cycle": 2024,
+   "employer": "OPENAI",
+   "total": 600.0
+  },
+  {
+   "committee_id": "C00839597",
+   "count": 4,
+   "cycle": 2024,
+   "employer": "OPENAI",
+   "total": 1700.0
+  },
+  {
+   "committee_id": "C00401224",
+   "count": 7,
+   "cycle": 2024,
+   "employer": "OPENAIR",
+   "total": 74.0
+  },
+  {
+   "committee_id": "C00797670",
+   "count": 2,
+   "cycle": 2024,
+   "employer": "OPENAI",
+   "total": 118.0
+  },
+  {
+   "committee_id": "C00401224",
+   "count": 26,
+   "cycle": 2024,
+   "employer": "OPENAIR ACADEMY",
+   "total": 80.5
+  },
+  {
+   "committee_id": "C00844993",
+   "count": 2,
+   "cycle": 2026,
+   "employer": "OPENAI",
+   "total": 5000.0
+  },
+  {
+   "committee_id": "C00913566",
+   "count": 1,
+   "cycle": 2026,
+   "employer": "OPENAI OPCO LLC",
+   "total": 3500.0
+  },
+  {
+   "committee_id": "C00918425",
+   "count": 1,
+   "cycle": 2026,
+   "employer": "OPENAI OPCO",
+   "total": 300.0
+  },
+  {
+   "committee_id": "C00675108",
+   "count": 1,
+   "cycle": 2026,
+   "employer": "OPENAI",
+   "total": 500.0
+  },
+  {
+   "committee_id": "C00893321",
+   "count": 1,
+   "cycle": 2026,
+   "employer": "OPENAI",
+   "total": 500.0
+  },
+  {
+   "committee_id": "C00852368",
+   "count": 4,
+   "cycle": 2026,
+   "employer": "OPENAI",
+   "total": 10500.0
+  },
+  {
+   "committee_id": "C00653816",
+   "count": 3,
+   "cycle": 2026,
+   "employer": "OPENAI",
+   "total": 5000.0
+  },
+  {
+   "committee_id": "C00895219",
+   "count": 4,
+   "cycle": 2026,
+   "employer": "OPENAI",
+   "total": 16505.0
+  },
+  {
+   "committee_id": "C00948497",
+   "count": 2,
+   "cycle": 2026,
+   "employer": "OPENAI",
+   "total": 12500.0
+  },
+  {
+   "committee_id": "C00196774",
+   "count": 3,
+   "cycle": 2026,
+   "employer": "OPENAI",
+   "total": 1500.0
+  },
+  {
+   "committee_id": "C00706267",
+   "count": 1,
+   "cycle": 2026,
+   "employer": "OPENAI",
+   "total": 3500.0
+  },
+  {
+   "committee_id": "C00838060",
+   "count": 1,
+   "cycle": 2026,
+   "employer": "OPENAI",
+   "total": 500.0
+  },
+  {
+   "committee_id": "C00343871",
+   "count": 2,
+   "cycle": 2026,
+   "employer": "OPENAI",
+   "total": 4000.0
+  },
+  {
+   "committee_id": "C00516666",
+   "count": 4,
+   "cycle": 2026,
+   "employer": "OPENAI",
+   "total": 3500.0
+  },
+  {
+   "committee_id": "C00632133",
+   "count": 1,
+   "cycle": 2026,
+   "employer": "OPENAI",
+   "total": 500.0
+  },
+  {
+   "committee_id": "C00913566",
+   "count": 10,
+   "cycle": 2026,
+   "employer": "OPENAI",
+   "total": 17000.0
+  },
+  {
+   "committee_id": "C00935379",
+   "count": 1,
+   "cycle": 2026,
+   "employer": "OPENAI",
+   "total": 250.0
+  },
+  {
+   "committee_id": "C00849810",
+   "count": 2,
+   "cycle": 2026,
+   "employer": "OPENAI",
+   "total": 4000.0
+  },
+  {
+   "committee_id": "C00787820",
+   "count": 4,
+   "cycle": 2026,
+   "employer": "OPENAI",
+   "total": 10727.27
+  },
+  {
+   "committee_id": "C00912261",
+   "count": 1,
+   "cycle": 2026,
+   "employer": "OPENAI",
+   "total": 300.0
+  },
+  {
+   "committee_id": "C00540500",
+   "count": 1,
+   "cycle": 2026,
+   "employer": "OPENAI",
+   "total": 500.0
+  },
+  {
+   "committee_id": "C00904086",
+   "count": 1,
+   "cycle": 2026,
+   "employer": "OPENAI",
+   "total": 2500.0
+  },
+  {
+   "committee_id": "C00503185",
+   "count": 7,
+   "cycle": 2026,
+   "employer": "OPENAI",
+   "total": 23500.0
+  },
+  {
+   "committee_id": "C00304709",
+   "count": 3,
+   "cycle": 2026,
+   "employer": "OPENAI",
+   "total": 5000.0
+  },
+  {
+   "committee_id": "C00915041",
+   "count": 1,
+   "cycle": 2026,
+   "employer": "OPENAI",
+   "total": 250.0
+  },
+  {
+   "committee_id": "C00438713",
+   "count": 8,
+   "cycle": 2026,
+   "employer": "OPENAI",
+   "total": 9400.0
+  },
+  {
+   "committee_id": "C00154625",
+   "count": 1,
+   "cycle": 2026,
+   "employer": "OPENAI",
+   "total": 3000.0
+  },
+  {
+   "committee_id": "C00958066",
+   "count": 3,
+   "cycle": 2026,
+   "employer": "OPENAI",
+   "total": 1720.0
+  },
+  {
+   "committee_id": "C00816660",
+   "count": 1,
+   "cycle": 2026,
+   "employer": "OPENAI",
+   "total": 500.0
+  },
+  {
+   "committee_id": "C00901678",
+   "count": 2,
+   "cycle": 2026,
+   "employer": "OPENAI",
+   "total": 3727.28
+  },
+  {
+   "committee_id": "C00917096",
+   "count": 2,
+   "cycle": 2026,
+   "employer": "OPENAI",
+   "total": 6227.27
+  },
+  {
+   "committee_id": "C00573949",
+   "count": 1,
+   "cycle": 2026,
+   "employer": "OPENAI",
+   "total": 500.0
+  },
+  {
+   "committee_id": "C00922633",
+   "count": 1,
+   "cycle": 2026,
+   "employer": "OPENAI",
+   "total": 250.0
+  },
+  {
+   "committee_id": "C00909770",
+   "count": 1,
+   "cycle": 2026,
+   "employer": "OPENAI",
+   "total": 250.0
+  },
+  {
+   "committee_id": "C00911784",
+   "count": 1,
+   "cycle": 2026,
+   "employer": "OPENAI",
+   "total": 500.0
+  },
+  {
+   "committee_id": "C00930503",
+   "count": 1,
+   "cycle": 2026,
+   "employer": "OPENAI",
+   "total": 5000.0
+  },
+  {
+   "committee_id": "C00903039",
+   "count": 1,
+   "cycle": 2026,
+   "employer": "OPENAI",
+   "total": 500.0
+  },
+  {
+   "committee_id": "C00893883",
+   "count": 4,
+   "cycle": 2026,
+   "employer": "OPENAI",
+   "total": 15000.0
+  },
+  {
+   "committee_id": "C00411330",
+   "count": 1,
+   "cycle": 2026,
+   "employer": "OPENAI",
+   "total": 500.0
+  },
+  {
+   "committee_id": "C00836502",
+   "count": 1,
+   "cycle": 2026,
+   "employer": "OPENAI",
+   "total": 3500.0
+  },
+  {
+   "committee_id": "C00906891",
+   "count": 1,
+   "cycle": 2026,
+   "employer": "OPENAI, INC.",
+   "total": 501.0
+  },
+  {
+   "committee_id": "C00926949",
+   "count": 1,
+   "cycle": 2026,
+   "employer": "OPENAI",
+   "total": 769.23
+  },
+  {
+   "committee_id": "C00892901",
+   "count": 2,
+   "cycle": 2026,
+   "employer": "OPENAI",
+   "total": 10000.0
+  },
+  {
+   "committee_id": "C00899633",
+   "count": 2,
+   "cycle": 2026,
+   "employer": "OPENAI",
+   "total": 1016.53
+  },
+  {
+   "committee_id": "C00409730",
+   "count": 9,
+   "cycle": 2026,
+   "employer": "OPENAI",
+   "total": 18002.0
+  },
+  {
+   "committee_id": "C00639591",
+   "count": 1,
+   "cycle": 2026,
+   "employer": "OPENAI, LP",
+   "total": 250.0
+  },
+  {
+   "committee_id": "C00789404",
+   "count": 1,
+   "cycle": 2026,
+   "employer": "OPENAI",
+   "total": 3500.0
+  },
+  {
+   "committee_id": "C00815290",
+   "count": 1,
+   "cycle": 2026,
+   "employer": "OPENAI",
+   "total": 3500.0
+  },
+  {
+   "committee_id": "C00896670",
+   "count": 19,
+   "cycle": 2026,
+   "employer": "OPENAI",
+   "total": 50369.23
+  },
+  {
+   "committee_id": "C00660464",
+   "count": 3,
+   "cycle": 2026,
+   "employer": "OPENAI",
+   "total": 7250.0
+  },
+  {
+   "committee_id": "C00933978",
+   "count": 3,
+   "cycle": 2026,
+   "employer": "OPENAI",
+   "total": 4519.23
+  },
+  {
+   "committee_id": "C00799767",
+   "count": 1,
+   "cycle": 2026,
+   "employer": "OPENAI",
+   "total": 500.0
+  },
+  {
+   "committee_id": "C00906024",
+   "count": 2,
+   "cycle": 2026,
+   "employer": "OPENAI",
+   "total": 4500.0
+  },
+  {
+   "committee_id": "C00795211",
+   "count": 3,
+   "cycle": 2026,
+   "employer": "OPENAI",
+   "total": 3769.23
+  },
+  {
+   "committee_id": "C00844993",
+   "count": 1,
+   "cycle": 2026,
+   "employer": "OPENAI INC",
+   "total": 2000.0
+  },
+  {
+   "committee_id": "C00771246",
+   "count": 1,
+   "cycle": 2026,
+   "employer": "OPENAI",
+   "total": 10000.0
+  },
+  {
+   "committee_id": "C00844993",
+   "count": 2,
+   "cycle": 2026,
+   "employer": "OPENAI GROUP PBC",
+   "total": 6227.27
+  },
+  {
+   "committee_id": "C00893230",
+   "count": 1,
+   "cycle": 2026,
+   "employer": "OPENAI",
+   "total": 12000.0
+  },
+  {
+   "committee_id": "C00041269",
+   "count": 1,
+   "cycle": 2026,
+   "employer": "OPENAI",
+   "total": 3500.0
+  },
+  {
+   "committee_id": "C00926964",
+   "count": 1,
+   "cycle": 2026,
+   "employer": "OPENAI",
+   "total": 300.0
+  },
+  {
+   "committee_id": "C00897090",
+   "count": 5,
+   "cycle": 2026,
+   "employer": "OPENAI",
+   "total": 13227.27
+  },
+  {
+   "committee_id": "C00167130",
+   "count": 2,
+   "cycle": 2026,
+   "employer": "OPENAI",
+   "total": 2000.0
+  },
+  {
+   "committee_id": "C00415331",
+   "count": 2,
+   "cycle": 2026,
+   "employer": "OPENAI",
+   "total": 5000.0
+  },
+  {
+   "committee_id": "C00931287",
+   "count": 1,
+   "cycle": 2026,
+   "employer": "OPENAI",
+   "total": 1000.0
+  },
+  {
+   "committee_id": "C00933366",
+   "count": 1,
+   "cycle": 2026,
+   "employer": "OPENAI",
+   "total": 2727.28
+  },
+  {
+   "committee_id": "C00155952",
+   "count": 2,
+   "cycle": 2026,
+   "employer": "OPENAI",
+   "total": 8105.0
+  },
+  {
+   "committee_id": "C00916288",
+   "count": 2,
+   "cycle": 2026,
+   "employer": "OPENAI",
+   "total": 7000.0
+  },
+  {
+   "committee_id": "C00892471",
+   "count": 1,
+   "cycle": 2026,
+   "employer": "OPENAI",
+   "total": 12500000.0
+  },
+  {
+   "committee_id": "C00716720",
+   "count": 1,
+   "cycle": 2026,
+   "employer": "OPENAI",
+   "total": 3500.0
+  },
+  {
+   "committee_id": "C00904532",
+   "count": 1,
+   "cycle": 2026,
+   "employer": "OPENAI",
+   "total": 5000.0
+  },
+  {
+   "committee_id": "C00946483",
+   "count": 1,
+   "cycle": 2026,
+   "employer": "OPENAI",
+   "total": 5000.0
+  },
+  {
+   "committee_id": "C00655613",
+   "count": 4,
+   "cycle": 2026,
+   "employer": "OPENAI",
+   "total": 5500.0
+  },
+  {
+   "committee_id": "C00955609",
+   "count": 1,
+   "cycle": 2026,
+   "employer": "OPENAI",
+   "total": 3500.0
+  },
+  {
+   "committee_id": "C00851790",
+   "count": 1,
+   "cycle": 2026,
+   "employer": "OPENAI LLC",
+   "total": 500.0
+  },
+  {
+   "committee_id": "C00698340",
+   "count": 3,
+   "cycle": 2026,
+   "employer": "OPENAI",
+   "total": 1500.0
+  },
+  {
+   "committee_id": "C00042366",
+   "count": 2,
+   "cycle": 2026,
+   "employer": "OPENAI",
+   "total": 1500.0
+  },
+  {
+   "committee_id": "C00668228",
+   "count": 1,
+   "cycle": 2026,
+   "employer": "OPENAI GROUP PBC",
+   "total": 3500.0
+  },
+  {
+   "committee_id": "C00935437",
+   "count": 2,
+   "cycle": 2026,
+   "employer": "OPENAI",
+   "total": 2269.23
+  },
+  {
+   "committee_id": "C00668228",
+   "count": 1,
+   "cycle": 2026,
+   "employer": "OPENAI OPCO LLC",
+   "total": 500.0
+  },
+  {
+   "committee_id": "C00929968",
+   "count": 1,
+   "cycle": 2026,
+   "employer": "OPENAI",
+   "total": 250.0
+  },
+  {
+   "committee_id": "C00904284",
+   "count": 1,
+   "cycle": 2026,
+   "employer": "OPENAI",
+   "total": 259.38
+  },
+  {
+   "committee_id": "C00902379",
+   "count": 1,
+   "cycle": 2026,
+   "employer": "OPENAI",
+   "total": 3500.0
+  },
+  {
+   "committee_id": "C00941674",
+   "count": 1,
+   "cycle": 2026,
+   "employer": "OPENAI",
+   "total": 500.0
+  },
+  {
+   "committee_id": "C00906883",
+   "count": 1,
+   "cycle": 2026,
+   "employer": "OPENAI",
+   "total": 250.0
+  },
+  {
+   "committee_id": "C00916114",
+   "count": 1,
+   "cycle": 2026,
+   "employer": "OPENAI",
+   "total": 12500000.0
+  },
+  {
+   "committee_id": "C00834291",
+   "count": 2,
+   "cycle": 2026,
+   "employer": "OPENAI OPCO LLC",
+   "total": 750.0
+  },
+  {
+   "committee_id": "C00910091",
+   "count": 1,
+   "cycle": 2026,
+   "employer": "OPENAI",
+   "total": 500.0
+  },
+  {
+   "committee_id": "C00422774",
+   "count": 1,
+   "cycle": 2026,
+   "employer": "OPENAI",
+   "total": 1000.0
+  },
+  {
+   "committee_id": "C00901355",
+   "count": 1,
+   "cycle": 2026,
+   "employer": "OPENAI",
+   "total": 3500.0
+  },
+  {
+   "committee_id": "C00928069",
+   "count": 1,
+   "cycle": 2026,
+   "employer": "OPENAI",
+   "total": 200000.0
+  },
+  {
+   "committee_id": "C00401224",
+   "count": 4,
+   "cycle": 2026,
+   "employer": "OPENAIR ACADEMY",
+   "total": 6.0
+  },
+  {
+   "committee_id": "C00900431",
+   "count": 2,
+   "cycle": 2026,
+   "employer": "OPENAI",
+   "total": 2500.0
+  },
+  {
+   "committee_id": "C00864207",
+   "count": 1,
+   "cycle": 2026,
+   "employer": "OPENAI",
+   "total": 3500.0
+  },
+  {
+   "committee_id": "C00592659",
+   "count": 1,
+   "cycle": 2026,
+   "employer": "OPENAI",
+   "total": 2500.0
+  },
+  {
+   "committee_id": "C00933994",
+   "count": 1,
+   "cycle": 2026,
+   "employer": "OPENAI LLC",
+   "total": 500.0
+  },
+  {
+   "committee_id": "C00930271",
+   "count": 1,
+   "cycle": 2026,
+   "employer": "OPENAI",
+   "total": 500.0
+  },
+  {
+   "committee_id": "C00401224",
+   "count": 384,
+   "cycle": 2026,
+   "employer": "OPENAI",
+   "total": 12844.87
+  },
+  {
+   "committee_id": "C00502294",
+   "count": 1,
+   "cycle": 2026,
+   "employer": "OPENAI",
+   "total": 250.0
+  },
+  {
+   "committee_id": "C00918151",
+   "count": 4,
+   "cycle": 2026,
+   "employer": "OPENAI",
+   "total": 10227.27
+  },
+  {
+   "committee_id": "C00897314",
+   "count": 4,
+   "cycle": 2026,
+   "employer": "OPENAI",
+   "total": 160.0
+  },
+  {
+   "committee_id": "C00949487",
+   "count": 7,
+   "cycle": 2026,
+   "employer": "OPENAI",
+   "total": 245000.0
+  },
+  {
+   "committee_id": "C00654509",
+   "count": 1,
+   "cycle": 2026,
+   "employer": "OPENAI",
+   "total": 500.0
+  },
+  {
+   "committee_id": "C00793760",
+   "count": 3,
+   "cycle": 2026,
+   "employer": "OPENAI",
+   "total": 1800.0
+  },
+  {
+   "committee_id": "C00575050",
+   "count": 1,
+   "cycle": 2026,
+   "employer": "OPENAI LP",
+   "total": 3500.0
+  },
+  {
+   "committee_id": "C00933705",
+   "count": 1,
+   "cycle": 2026,
+   "employer": "OPENAI",
+   "total": 300.0
+  },
+  {
+   "committee_id": "C00806174",
+   "count": 1,
+   "cycle": 2026,
+   "employer": "OPENAI",
+   "total": 1000.0
+  },
+  {
+   "committee_id": "C00401224",
+   "count": 1,
+   "cycle": 2026,
+   "employer": "OPENAIR",
+   "total": 100.0
+  },
+  {
+   "committee_id": "C00940452",
+   "count": 1,
+   "cycle": 2026,
+   "employer": "OPENAI",
+   "total": 250.0
+  },
+  {
+   "committee_id": "C00694323",
+   "count": 5,
+   "cycle": 2026,
+   "employer": "OPENAI",
+   "total": 96.0
+  },
+  {
+   "committee_id": "C00575050",
+   "count": 1,
+   "cycle": 2026,
+   "employer": "OPENAI",
+   "total": 3500.0
+  },
+  {
+   "committee_id": "C00019331",
+   "count": 1,
+   "cycle": 2026,
+   "employer": "OPENAI",
+   "total": 5000.0
+  },
+  {
+   "committee_id": "C00434563",
+   "count": 1,
+   "cycle": 2026,
+   "employer": "OPENAI, INC.",
+   "total": 500.0
+  },
+  {
+   "committee_id": "C00607200",
+   "count": 1,
+   "cycle": 2026,
+   "employer": "OPENAI",
+   "total": 1002.0
+  },
+  {
+   "committee_id": "C00903948",
+   "count": 1,
+   "cycle": 2026,
+   "employer": "OPENAI",
+   "total": 2500.0
+  },
+  {
+   "committee_id": "C00410803",
+   "count": 1,
+   "cycle": 2026,
+   "employer": "OPENAI",
+   "total": 1000.0
+  },
+  {
+   "committee_id": "C00915645",
+   "count": 5,
+   "cycle": 2026,
+   "employer": "OPENAI",
+   "total": 14769.24
+  },
+  {
+   "committee_id": "C00639146",
+   "count": 1,
+   "cycle": 2026,
+   "employer": "OPENAI",
+   "total": 3500.0
+  },
+  {
+   "committee_id": "C00800276",
+   "count": 1,
+   "cycle": 2026,
+   "employer": "OPENAI",
+   "total": 500.0
+  },
+  {
+   "committee_id": "C00532465",
+   "count": 1,
+   "cycle": 2026,
+   "employer": "OPENAI",
+   "total": 3500.0
+  },
+  {
+   "committee_id": "C00099267",
+   "count": 1,
+   "cycle": 2026,
+   "employer": "OPENAI",
+   "total": 6500.0
+  },
+  {
+   "committee_id": "C00696526",
+   "count": 1,
+   "cycle": 2026,
+   "employer": "OPENAI",
+   "total": 3500.0
+  },
+  {
+   "committee_id": "C00932822",
+   "count": 2,
+   "cycle": 2026,
+   "employer": "OPENAI",
+   "total": 3750.0
+  },
+  {
+   "committee_id": "C00916452",
+   "count": 2,
+   "cycle": 2026,
+   "employer": "OPENAI",
+   "total": 4269.23
+  },
+  {
+   "committee_id": "C00878454",
+   "count": 3,
+   "cycle": 2026,
+   "employer": "OPENAI",
+   "total": 1750.0
+  },
+  {
+   "committee_id": "C00908541",
+   "count": 1,
+   "cycle": 2026,
+   "employer": "OPENAI",
+   "total": 250.0
+  },
+  {
+   "committee_id": "C00878454",
+   "count": 1,
+   "cycle": 2026,
+   "employer": "OPENAI FOUNDATION",
+   "total": 2000.0
+  },
+  {
+   "committee_id": "C00902668",
+   "count": 1,
+   "cycle": 2026,
+   "employer": "OPENAI",
+   "total": 500.0
+  },
+  {
+   "committee_id": "C00925750",
+   "count": 2,
+   "cycle": 2026,
+   "employer": "OPENAI",
+   "total": 500.0
+  },
+  {
+   "committee_id": "C00907667",
+   "count": 3,
+   "cycle": 2026,
+   "employer": "OPENAI",
+   "total": 3500.0
+  },
+  {
+   "committee_id": "C00933630",
+   "count": 1,
+   "cycle": 2026,
+   "employer": "OPENAI",
+   "total": 1000.0
+  },
+  {
+   "committee_id": "C00807628",
+   "count": 1,
+   "cycle": 2026,
+   "employer": "OPENAI",
+   "total": 2500.0
+  },
+  {
+   "committee_id": "C00840165",
+   "count": 1,
+   "cycle": 2026,
+   "employer": "OPENAI",
+   "total": 500.0
+  },
+  {
+   "committee_id": "C00786822",
+   "count": 1,
+   "cycle": 2026,
+   "employer": "OPENAI",
+   "total": 3500.0
+  },
+  {
+   "committee_id": "C00687491",
+   "count": 1,
+   "cycle": 2026,
+   "employer": "OPENAI",
+   "total": 500.0
+  },
+  {
+   "committee_id": "C00721449",
+   "count": 1,
+   "cycle": 2026,
+   "employer": "OPENAI",
+   "total": 500.0
+  },
+  {
+   "committee_id": "C00919985",
+   "count": 2,
+   "cycle": 2026,
+   "employer": "OPENAI",
+   "total": 1269.23
+  },
+  {
+   "committee_id": "C00923144",
+   "count": 2,
+   "cycle": 2026,
+   "employer": "OPENAI",
+   "total": 4000.0
+  },
+  {
+   "committee_id": "C00897751",
+   "count": 1,
+   "cycle": 2026,
+   "employer": "OPENAI",
+   "total": 3500.0
+  },
+  {
+   "committee_id": "C00906537",
+   "count": 1,
+   "cycle": 2026,
+   "employer": "OPENAI",
+   "total": 3300.0
+  },
+  {
+   "committee_id": "C00858688",
+   "count": 2,
+   "cycle": 2026,
+   "employer": "OPENAI",
+   "total": 7000.0
+  },
+  {
+   "committee_id": "C00897165",
+   "count": 3,
+   "cycle": 2026,
+   "employer": "OPENAI",
+   "total": 7227.27
+  },
+  {
+   "committee_id": "C00503110",
+   "count": 1,
+   "cycle": 2026,
+   "employer": "OPENAI",
+   "total": 500.0
+  },
+  {
+   "committee_id": "C00504704",
+   "count": 4,
+   "cycle": 2026,
+   "employer": "OPENAI",
+   "total": 14000.0
+  },
+  {
+   "committee_id": "C00435099",
+   "count": 1,
+   "cycle": 2026,
+   "employer": "OPENAI",
+   "total": 1000.0
+  },
+  {
+   "committee_id": "C00856526",
+   "count": 1,
+   "cycle": 2026,
+   "employer": "OPENAI",
+   "total": 500.0
+  },
+  {
+   "committee_id": "C00906511",
+   "count": 1,
+   "cycle": 2026,
+   "employer": "OPENAI",
+   "total": 30.0
+  },
+  {
+   "committee_id": "C00923706",
+   "count": 2,
+   "cycle": 2026,
+   "employer": "OPENAI, LP",
+   "total": 1400.0
+  },
+  {
+   "committee_id": "C00923706",
+   "count": 28,
+   "cycle": 2026,
+   "employer": "OPENAI",
+   "total": 84330.0
+  },
+  {
+   "committee_id": "C00761957",
+   "count": 1,
+   "cycle": 2026,
+   "employer": "OPENAI",
+   "total": 2500.0
+  },
+  {
+   "committee_id": "C00923706",
+   "count": 1,
+   "cycle": 2026,
+   "employer": "OPENAI L.P.",
+   "total": 500.0
+  },
+  {
+   "committee_id": "C00727529",
+   "count": 1,
+   "cycle": 2026,
+   "employer": "OPENAI",
+   "total": 500.0
+  },
+  {
+   "committee_id": "C00933994",
+   "count": 1,
+   "cycle": 2026,
+   "employer": "OPENAI INC",
+   "total": 500.0
+  },
+  {
+   "committee_id": "C00919837",
+   "count": 1,
+   "cycle": 2026,
+   "employer": "OPENAI",
+   "total": 200.0
+  },
+  {
+   "committee_id": "C00913574",
+   "count": 9,
+   "cycle": 2026,
+   "employer": "OPENAI",
+   "total": 13500.0
+  },
+  {
+   "committee_id": "C00913574",
+   "count": 1,
+   "cycle": 2026,
+   "employer": "OPENAI OPCO LLC",
+   "total": 3500.0
+  },
+  {
+   "committee_id": "C00912147",
+   "count": 3,
+   "cycle": 2026,
+   "employer": "OPENAI",
+   "total": 7000.0
+  },
+  {
+   "committee_id": "C00926303",
+   "count": 1,
+   "cycle": 2026,
+   "employer": "OPENAI",
+   "total": 2500.0
+  },
+  {
+   "committee_id": "C00937318",
+   "count": 2,
+   "cycle": 2026,
+   "employer": "OPENAI",
+   "total": 750.0
+  },
+  {
+   "committee_id": "C00750919",
+   "count": 3,
+   "cycle": 2026,
+   "employer": "OPENAI",
+   "total": 13000.0
+  },
+  {
+   "committee_id": "C00843110",
+   "count": 6,
+   "cycle": 2026,
+   "employer": "OPENAI",
+   "total": 500.0
+  },
+  {
+   "committee_id": "C00901348",
+   "count": 2,
+   "cycle": 2026,
+   "employer": "OPENAI",
+   "total": 5000.0
+  },
+  {
+   "committee_id": "C00950329",
+   "count": 1,
+   "cycle": 2026,
+   "employer": "OPENAI",
+   "total": 500.0
+  },
+  {
+   "committee_id": "C00907923",
+   "count": 11,
+   "cycle": 2026,
+   "employer": "OPENAI",
+   "total": 31500.0
+  },
+  {
+   "committee_id": "C00909283",
+   "count": 45,
+   "cycle": 2026,
+   "employer": "OPENAI",
+   "total": 105250.0
+  },
+  {
+   "committee_id": "C00907170",
+   "count": 1,
+   "cycle": 2026,
+   "employer": "OPENAI L.P.",
+   "total": 250.0
+  },
+  {
+   "committee_id": "C00821546",
+   "count": 1,
+   "cycle": 2026,
+   "employer": "OPENAI",
+   "total": 3500.0
+  },
+  {
+   "committee_id": "C00010603",
+   "count": 4,
+   "cycle": 2026,
+   "employer": "OPENAI",
+   "total": 850.0
+  },
+  {
+   "committee_id": "C00484642",
+   "count": 1,
+   "cycle": 2026,
+   "employer": "OPENAI",
+   "total": 100000.0
+  },
+  {
+   "committee_id": "C00720565",
+   "count": 7,
+   "cycle": 2026,
+   "employer": "OPENAI",
+   "total": 19000.0
+  },
+  {
+   "committee_id": "C00010603",
+   "count": 1,
+   "cycle": 2026,
+   "employer": "OPENAI OPCO LLC",
+   "total": 1000.0
+  },
+  {
+   "committee_id": "C00951996",
+   "count": 1,
+   "cycle": 2026,
+   "employer": "OPENAI",
+   "total": 1000.0
+  },
+  {
+   "committee_id": "C00706861",
+   "count": 1,
+   "cycle": 2026,
+   "employer": "OPENAI",
+   "total": 1000.0
+  },
+  {
+   "committee_id": "C00744946",
+   "count": 1,
+   "cycle": 2026,
+   "employer": "OPENAI",
+   "total": 250.0
+  },
+  {
+   "committee_id": "C00392928",
+   "count": 1,
+   "cycle": 2026,
+   "employer": "OPENAI",
+   "total": 10000.0
+  },
+  {
+   "committee_id": "C00856955",
+   "count": 1,
+   "cycle": 2026,
+   "employer": "OPENAI",
+   "total": 500.0
+  },
+  {
+   "committee_id": "C00801431",
+   "count": 1,
+   "cycle": 2026,
+   "employer": "OPENAI",
+   "total": 500.0
+  },
+  {
+   "committee_id": "C00890137",
+   "count": 1,
+   "cycle": 2026,
+   "employer": "OPENAI FOUNDATION",
+   "total": 2000.0
+  },
+  {
+   "committee_id": "C00922799",
+   "count": 1,
+   "cycle": 2026,
+   "employer": "OPENAI",
+   "total": 769.23
+  },
+  {
+   "committee_id": "C00911842",
+   "count": 2,
+   "cycle": 2026,
+   "employer": "OPENAI",
+   "total": 800.0
+  },
+  {
+   "committee_id": "C00835587",
+   "count": 7,
+   "cycle": 2026,
+   "employer": "OPENAI",
+   "total": 400.0
+  },
+  {
+   "committee_id": "C00903815",
+   "count": 3,
+   "cycle": 2026,
+   "employer": "OPENAI",
+   "total": 3250.0
+  },
+  {
+   "committee_id": "C00919084",
+   "count": 11,
+   "cycle": 2026,
+   "employer": "OPENAI",
+   "total": 7810.0
+  },
+  {
+   "committee_id": "C00443689",
+   "count": 8,
+   "cycle": 2026,
+   "employer": "OPENAI",
+   "total": 19000.0
+  },
+  {
+   "committee_id": "C00000935",
+   "count": 1,
+   "cycle": 2026,
+   "employer": "OPENAI",
+   "total": 500.0
+  },
+  {
+   "committee_id": "C00089243",
+   "count": 2,
+   "cycle": 2026,
+   "employer": "OPENAI",
+   "total": 2750.0
+  },
+  {
+   "committee_id": "C00903815",
+   "count": 3,
+   "cycle": 2026,
+   "employer": "OPENAI FOUNDATION",
+   "total": 500.0
+  },
+  {
+   "committee_id": "C00718866",
+   "count": 7,
+   "cycle": 2026,
+   "employer": "OPENAI",
+   "total": 13750.0
+  },
+  {
+   "committee_id": "C00903690",
+   "count": 2,
+   "cycle": 2026,
+   "employer": "OPENAI",
+   "total": 2500.0
+  },
+  {
+   "committee_id": "C00931147",
+   "count": 1,
+   "cycle": 2026,
+   "employer": "OPENAI",
+   "total": 500.0
+  }
+ ],
+ "anthropic": [
+  {
+   "committee_id": "C00780213",
+   "count": 1,
+   "cycle": 2022,
+   "employer": "ANTHROPIC",
+   "total": 250.0
+  },
+  {
+   "committee_id": "C00765164",
+   "count": 1,
+   "cycle": 2022,
+   "employer": "ANTHROPIC",
+   "total": 2900.0
+  },
+  {
+   "committee_id": "C00802058",
+   "count": 5,
+   "cycle": 2022,
+   "employer": "ANTHROPIC",
+   "total": 14500.0
+  },
+  {
+   "committee_id": "C00802058",
+   "count": 2,
+   "cycle": 2022,
+   "employer": "ANTHROPIC PBC",
+   "total": 5800.0
+  },
+  {
+   "committee_id": "C00802058",
+   "count": 2,
+   "cycle": 2022,
+   "employer": "ANTHROPIC, PBC",
+   "total": 5800.0
+  },
+  {
+   "committee_id": "C00808568",
+   "count": 1,
+   "cycle": 2022,
+   "employer": "ANTHROPIC",
+   "total": 2900.0
+  },
+  {
+   "committee_id": "C00787812",
+   "count": 1,
+   "cycle": 2022,
+   "employer": "ANTHROPIC",
+   "total": 1000.0
+  },
+  {
+   "committee_id": "C00781229",
+   "count": 1,
+   "cycle": 2022,
+   "employer": "ANTHROPIC",
+   "total": 1000.0
+  },
+  {
+   "committee_id": "C00401224",
+   "count": 1,
+   "cycle": 2022,
+   "employer": "ANTHROPIC",
+   "total": 50.0
+  },
+  {
+   "committee_id": "C00632133",
+   "count": 1,
+   "cycle": 2024,
+   "employer": "ANTHROPIC",
+   "total": 300.0
+  },
+  {
+   "committee_id": "C00725820",
+   "count": 1,
+   "cycle": 2024,
+   "employer": "ANTHROPIC, INC",
+   "total": 300.0
+  },
+  {
+   "committee_id": "C00031054",
+   "count": 1,
+   "cycle": 2024,
+   "employer": "ANTHROPIC",
+   "total": 3066.66
+  },
+  {
+   "committee_id": "C00607200",
+   "count": 1,
+   "cycle": 2024,
+   "employer": "ANTHROPIC",
+   "total": 300.0
+  },
+  {
+   "committee_id": "C00010603",
+   "count": 2,
+   "cycle": 2024,
+   "employer": "ANTHROPIC",
+   "total": 1500.0
+  },
+  {
+   "committee_id": "C00833608",
+   "count": 1,
+   "cycle": 2024,
+   "employer": "ANTHROPIC",
+   "total": 100.0
+  },
+  {
+   "committee_id": "C00772517",
+   "count": 1,
+   "cycle": 2024,
+   "employer": "ANTHROPIC PBC",
+   "total": 3300.0
+  },
+  {
+   "committee_id": "C00658567",
+   "count": 1,
+   "cycle": 2024,
+   "employer": "ANTHROPIC",
+   "total": 300.0
+  },
+  {
+   "committee_id": "C00264697",
+   "count": 1,
+   "cycle": 2024,
+   "employer": "ANTHROPIC",
+   "total": 300.0
+  },
+  {
+   "committee_id": "C00167130",
+   "count": 1,
+   "cycle": 2024,
+   "employer": "ANTHROPIC",
+   "total": 3066.67
+  },
+  {
+   "committee_id": "C00728360",
+   "count": 2,
+   "cycle": 2024,
+   "employer": "ANTHROPIC",
+   "total": 750.0
+  },
+  {
+   "committee_id": "C00873356",
+   "count": 2,
+   "cycle": 2024,
+   "employer": "ANTHROPIC",
+   "total": 10000.0
+  },
+  {
+   "committee_id": "C00401224",
+   "count": 25,
+   "cycle": 2024,
+   "employer": "ANTHROPIC PBC",
+   "total": 501.0
+  },
+  {
+   "committee_id": "C00856021",
+   "count": 1,
+   "cycle": 2024,
+   "employer": "ANTHROPIC",
+   "total": 428.58
+  },
+  {
+   "committee_id": "C00744946",
+   "count": 19,
+   "cycle": 2024,
+   "employer": "ANTHROPIC",
+   "total": 6131.25
+  },
+  {
+   "committee_id": "C00703975",
+   "count": 3,
+   "cycle": 2024,
+   "employer": "ANTHROPIC PBC",
+   "total": 1600.0
+  },
+  {
+   "committee_id": "C00871368",
+   "count": 2,
+   "cycle": 2024,
+   "employer": "ANTHROPIC",
+   "total": 10307.0
+  },
+  {
+   "committee_id": "C00703975",
+   "count": 51,
+   "cycle": 2024,
+   "employer": "ANTHROPIC",
+   "total": 32166.81
+  },
+  {
+   "committee_id": "C00878934",
+   "count": 1,
+   "cycle": 2024,
+   "employer": "ANTHROPIC",
+   "total": 5000.0
+  },
+  {
+   "committee_id": "C00856955",
+   "count": 1,
+   "cycle": 2024,
+   "employer": "ANTHROPIC",
+   "total": 500.0
+  },
+  {
+   "committee_id": "C00606939",
+   "count": 1,
+   "cycle": 2024,
+   "employer": "ANTHROPIC PBC",
+   "total": 3300.0
+  },
+  {
+   "committee_id": "C00858969",
+   "count": 1,
+   "cycle": 2024,
+   "employer": "ANTHROPIC PBC",
+   "total": 500.0
+  },
+  {
+   "committee_id": "C00878454",
+   "count": 5,
+   "cycle": 2024,
+   "employer": "ANTHROPIC",
+   "total": 7850.0
+  },
+  {
+   "committee_id": "C00606939",
+   "count": 1,
+   "cycle": 2024,
+   "employer": "ANTHROPIC",
+   "total": 300.0
+  },
+  {
+   "committee_id": "C00850677",
+   "count": 1,
+   "cycle": 2024,
+   "employer": "ANTHROPIC",
+   "total": 520.87
+  },
+  {
+   "committee_id": "C00558627",
+   "count": 1,
+   "cycle": 2024,
+   "employer": "ANTHROPIC",
+   "total": 300.0
+  },
+  {
+   "committee_id": "C00795211",
+   "count": 1,
+   "cycle": 2024,
+   "employer": "ANTHROPIC",
+   "total": 300.0
+  },
+  {
+   "committee_id": "C00856112",
+   "count": 3,
+   "cycle": 2024,
+   "employer": "ANTHROPIC",
+   "total": 270.0
+  },
+  {
+   "committee_id": "C00401224",
+   "count": 2,
+   "cycle": 2024,
+   "employer": "ANTHROPIC, PBC",
+   "total": 200.0
+  },
+  {
+   "committee_id": "C00874602",
+   "count": 1,
+   "cycle": 2024,
+   "employer": "ANTHROPIC",
+   "total": 250.0
+  },
+  {
+   "committee_id": "C00838060",
+   "count": 1,
+   "cycle": 2024,
+   "employer": "ANTHROPIC, PBC",
+   "total": 250.0
+  },
+  {
+   "committee_id": "C00401224",
+   "count": 129,
+   "cycle": 2024,
+   "employer": "ANTHROPIC",
+   "total": 6340.59
+  },
+  {
+   "committee_id": "C00897447",
+   "count": 1,
+   "cycle": 2026,
+   "employer": "ANTHROPIC",
+   "total": 512.82
+  },
+  {
+   "committee_id": "C00946111",
+   "count": 480,
+   "cycle": 2026,
+   "employer": "ANTHROPIC",
+   "total": 390689.75
+  },
+  {
+   "committee_id": "C00492025",
+   "count": 1,
+   "cycle": 2026,
+   "employer": "ANTHROPIC PBC",
+   "total": 5000.0
+  },
+  {
+   "committee_id": "C00492025",
+   "count": 4,
+   "cycle": 2026,
+   "employer": "ANTHROPIC",
+   "total": 10000.0
+  },
+  {
+   "committee_id": "C00786392",
+   "count": 1,
+   "cycle": 2026,
+   "employer": "ANTHROPIC PBC",
+   "total": 5000.0
+  },
+  {
+   "committee_id": "C00786392",
+   "count": 4,
+   "cycle": 2026,
+   "employer": "ANTHROPIC",
+   "total": 20000.0
+  },
+  {
+   "committee_id": "C00503185",
+   "count": 12,
+   "cycle": 2026,
+   "employer": "ANTHROPIC",
+   "total": 41000.0
+  },
+  {
+   "committee_id": "C00196774",
+   "count": 4,
+   "cycle": 2026,
+   "employer": "ANTHROPIC",
+   "total": 14000.0
+  },
+  {
+   "committee_id": "C00573758",
+   "count": 10,
+   "cycle": 2026,
+   "employer": "ANTHROPIC",
+   "total": 35000.0
+  },
+  {
+   "committee_id": "C00416743",
+   "count": 2,
+   "cycle": 2026,
+   "employer": "ANTHROPIC PBC",
+   "total": 10000.0
+  },
+  {
+   "committee_id": "C00657833",
+   "count": 1,
+   "cycle": 2026,
+   "employer": "ANTHROPIC PBC",
+   "total": 750.0
+  },
+  {
+   "committee_id": "C00893883",
+   "count": 15,
+   "cycle": 2026,
+   "employer": "ANTHROPIC",
+   "total": 75000.0
+  },
+  {
+   "committee_id": "C00561530",
+   "count": 13,
+   "cycle": 2026,
+   "employer": "ANTHROPIC PBC",
+   "total": 28000.0
+  },
+  {
+   "committee_id": "C00706614",
+   "count": 1,
+   "cycle": 2026,
+   "employer": "ANTHROPIC",
+   "total": 3500.0
+  },
+  {
+   "committee_id": "C00906446",
+   "count": 1,
+   "cycle": 2026,
+   "employer": "ANTHROPIC",
+   "total": 250.0
+  },
+  {
+   "committee_id": "C00498345",
+   "count": 2,
+   "cycle": 2026,
+   "employer": "ANTHROPIC",
+   "total": 1000.0
+  },
+  {
+   "committee_id": "C00570994",
+   "count": 3,
+   "cycle": 2026,
+   "employer": "ANTHROPIC PBC",
+   "total": 7000.0
+  },
+  {
+   "committee_id": "C00903476",
+   "count": 1,
+   "cycle": 2026,
+   "employer": "ANTHROPIC PBC",
+   "total": 5000.0
+  },
+  {
+   "committee_id": "C00438713",
+   "count": 10,
+   "cycle": 2026,
+   "employer": "ANTHROPIC PBC",
+   "total": 35000.0
+  },
+  {
+   "committee_id": "C00570994",
+   "count": 18,
+   "cycle": 2026,
+   "employer": "ANTHROPIC",
+   "total": 56000.0
+  },
+  {
+   "committee_id": "C00893230",
+   "count": 3,
+   "cycle": 2026,
+   "employer": "ANTHROPIC PBC",
+   "total": 25000.0
+  },
+  {
+   "committee_id": "C00928374",
+   "count": 1,
+   "cycle": 2026,
+   "employer": "ANTHROPIC",
+   "total": 100000.0
+  },
+  {
+   "committee_id": "C00492991",
+   "count": 4,
+   "cycle": 2026,
+   "employer": "ANTHROPIC, PBC",
+   "total": 14000.0
+  },
+  {
+   "committee_id": "C00832436",
+   "count": 1,
+   "cycle": 2026,
+   "employer": "ANTHROPIC PBC",
+   "total": 3500.0
+  },
+  {
+   "committee_id": "C00545749",
+   "count": 2,
+   "cycle": 2026,
+   "employer": "ANTHROPIC PBC",
+   "total": 7000.0
+  },
+  {
+   "committee_id": "C00573758",
+   "count": 4,
+   "cycle": 2026,
+   "employer": "ANTHROPIC PBC",
+   "total": 14000.0
+  },
+  {
+   "committee_id": "C00516666",
+   "count": 5,
+   "cycle": 2026,
+   "employer": "ANTHROPIC",
+   "total": 17000.0
+  },
+  {
+   "committee_id": "C00935379",
+   "count": 1,
+   "cycle": 2026,
+   "employer": "ANTHROPIC",
+   "total": 3500.0
+  },
+  {
+   "committee_id": "C00813758",
+   "count": 2,
+   "cycle": 2026,
+   "employer": "ANTHROPIC PBC",
+   "total": 7000.0
+  },
+  {
+   "committee_id": "C00371302",
+   "count": 2,
+   "cycle": 2026,
+   "employer": "ANTHROPIC",
+   "total": 6000.0
+  },
+  {
+   "committee_id": "C00165548",
+   "count": 2,
+   "cycle": 2026,
+   "employer": "ANTHROPIC",
+   "total": 10000.0
+  },
+  {
+   "committee_id": "C00904086",
+   "count": 4,
+   "cycle": 2026,
+   "employer": "ANTHROPIC",
+   "total": 7623.94
+  },
+  {
+   "committee_id": "C00826362",
+   "count": 1,
+   "cycle": 2026,
+   "employer": "ANTHROPIC",
+   "total": 5000.0
+  },
+  {
+   "committee_id": "C00343871",
+   "count": 3,
+   "cycle": 2026,
+   "employer": "ANTHROPIC PBC",
+   "total": 10500.0
+  },
+  {
+   "committee_id": "C00832436",
+   "count": 14,
+   "cycle": 2026,
+   "employer": "ANTHROPIC",
+   "total": 49000.0
+  },
+  {
+   "committee_id": "C00901165",
+   "count": 1,
+   "cycle": 2026,
+   "employer": "ANTHROPIC",
+   "total": 250.0
+  },
+  {
+   "committee_id": "C00838060",
+   "count": 1,
+   "cycle": 2026,
+   "employer": "ANTHROPIC, PBC",
+   "total": 250.0
+  },
+  {
+   "committee_id": "C00545749",
+   "count": 8,
+   "cycle": 2026,
+   "employer": "ANTHROPIC",
+   "total": 28000.0
+  },
+  {
+   "committee_id": "C00296640",
+   "count": 1,
+   "cycle": 2026,
+   "employer": "ANTHROPIC PBC",
+   "total": 2000.0
+  },
+  {
+   "committee_id": "C00304709",
+   "count": 19,
+   "cycle": 2026,
+   "employer": "ANTHROPIC",
+   "total": 50000.0
+  },
+  {
+   "committee_id": "C00908517",
+   "count": 2,
+   "cycle": 2026,
+   "employer": "ANTHROPIC",
+   "total": 30000.0
+  },
+  {
+   "committee_id": "C00343871",
+   "count": 10,
+   "cycle": 2026,
+   "employer": "ANTHROPIC",
+   "total": 35000.0
+  },
+  {
+   "committee_id": "C00958751",
+   "count": 1,
+   "cycle": 2026,
+   "employer": "ANTHROPIC, PBC",
+   "total": 20500.0
+  },
+  {
+   "committee_id": "C00539825",
+   "count": 20,
+   "cycle": 2026,
+   "employer": "ANTHROPIC",
+   "total": 47000.0
+  },
+  {
+   "committee_id": "C00912261",
+   "count": 2,
+   "cycle": 2026,
+   "employer": "ANTHROPIC",
+   "total": 4012.82
+  },
+  {
+   "committee_id": "C00895763",
+   "count": 10,
+   "cycle": 2026,
+   "employer": "ANTHROPIC",
+   "total": 35000.0
+  },
+  {
+   "committee_id": "C00438713",
+   "count": 10,
+   "cycle": 2026,
+   "employer": "ANTHROPIC, PBC",
+   "total": 35000.0
+  },
+  {
+   "committee_id": "C00555888",
+   "count": 10,
+   "cycle": 2026,
+   "employer": "ANTHROPIC",
+   "total": 35000.0
+  },
+  {
+   "committee_id": "C00706267",
+   "count": 1,
+   "cycle": 2026,
+   "employer": "ANTHROPIC",
+   "total": 3500.0
+  },
+  {
+   "committee_id": "C00794727",
+   "count": 4,
+   "cycle": 2026,
+   "employer": "ANTHROPIC",
+   "total": 14000.0
+  },
+  {
+   "committee_id": "C00843391",
+   "count": 10,
+   "cycle": 2026,
+   "employer": "ANTHROPIC, PBC",
+   "total": 35000.0
+  },
+  {
+   "committee_id": "C00787820",
+   "count": 3,
+   "cycle": 2026,
+   "employer": "ANTHROPIC",
+   "total": 4412.82
+  },
+  {
+   "committee_id": "C00929844",
+   "count": 4,
+   "cycle": 2026,
+   "employer": "ANTHROPIC PBC",
+   "total": 14000.0
+  },
+  {
+   "committee_id": "C00927939",
+   "count": 2,
+   "cycle": 2026,
+   "employer": "ANTHROPIC",
+   "total": 35000.0
+  },
+  {
+   "committee_id": "C00948901",
+   "count": 1,
+   "cycle": 2026,
+   "employer": "ANTHROPIC",
+   "total": 3500.0
+  },
+  {
+   "committee_id": "C00895763",
+   "count": 5,
+   "cycle": 2026,
+   "employer": "ANTHROPIC PBC",
+   "total": 12000.0
+  },
+  {
+   "committee_id": "C00916288",
+   "count": 4,
+   "cycle": 2026,
+   "employer": "ANTHROPIC",
+   "total": 11500.0
+  },
+  {
+   "committee_id": "C00503185",
+   "count": 6,
+   "cycle": 2026,
+   "employer": "ANTHROPIC PBC",
+   "total": 14750.0
+  },
+  {
+   "committee_id": "C00775015",
+   "count": 3,
+   "cycle": 2026,
+   "employer": "ANTHROPIC",
+   "total": 7000.0
+  },
+  {
+   "committee_id": "C00729954",
+   "count": 2,
+   "cycle": 2026,
+   "employer": "ANTHROPIC",
+   "total": 7000.0
+  },
+  {
+   "committee_id": "C00675108",
+   "count": 2,
+   "cycle": 2026,
+   "employer": "ANTHROPIC",
+   "total": 7000.0
+  },
+  {
+   "committee_id": "C00957266",
+   "count": 2,
+   "cycle": 2026,
+   "employer": "ANTHROPIC PBC",
+   "total": 10000.0
+  },
+  {
+   "committee_id": "C00492785",
+   "count": 3,
+   "cycle": 2026,
+   "employer": "ANTHROPIC",
+   "total": 7000.0
+  },
+  {
+   "committee_id": "C00105668",
+   "count": 3,
+   "cycle": 2026,
+   "employer": "ANTHROPIC PBC",
+   "total": 14500.0
+  },
+  {
+   "committee_id": "C00438713",
+   "count": 6,
+   "cycle": 2026,
+   "employer": "ANTHROPIC",
+   "total": 24500.0
+  },
+  {
+   "committee_id": "C00913897",
+   "count": 1,
+   "cycle": 2026,
+   "employer": "ANTHROPIC",
+   "total": 2000.0
+  },
+  {
+   "committee_id": "C00657833",
+   "count": 2,
+   "cycle": 2026,
+   "employer": "ANTHROPIC",
+   "total": 7000.0
+  },
+  {
+   "committee_id": "C00914119",
+   "count": 4,
+   "cycle": 2026,
+   "employer": "ANTHROPIC",
+   "total": 8235.04
+  },
+  {
+   "committee_id": "C00577999",
+   "count": 2,
+   "cycle": 2026,
+   "employer": "ANTHROPIC, PBC",
+   "total": 7000.0
+  },
+  {
+   "committee_id": "C00573949",
+   "count": 4,
+   "cycle": 2026,
+   "employer": "ANTHROPIC",
+   "total": 14000.0
+  },
+  {
+   "committee_id": "C00895219",
+   "count": 5,
+   "cycle": 2026,
+   "employer": "ANTHROPIC PBC",
+   "total": 50000.0
+  },
+  {
+   "committee_id": "C00154625",
+   "count": 2,
+   "cycle": 2026,
+   "employer": "ANTHROPIC",
+   "total": 4500.0
+  },
+  {
+   "committee_id": "C00734319",
+   "count": 1,
+   "cycle": 2026,
+   "employer": "ANTHROPIC PBC",
+   "total": 7000.0
+  },
+  {
+   "committee_id": "C00917096",
+   "count": 3,
+   "cycle": 2026,
+   "employer": "ANTHROPIC",
+   "total": 5123.93
+  },
+  {
+   "committee_id": "C00575548",
+   "count": 2,
+   "cycle": 2026,
+   "employer": "ANTHROPIC PBC",
+   "total": 5000.0
+  },
+  {
+   "committee_id": "C00499988",
+   "count": 3,
+   "cycle": 2026,
+   "employer": "ANTHROPIC PBC",
+   "total": 10500.0
+  },
+  {
+   "committee_id": "C00588772",
+   "count": 8,
+   "cycle": 2026,
+   "employer": "ANTHROPIC PBC",
+   "total": 28000.0
+  },
+  {
+   "committee_id": "C00796086",
+   "count": 1,
+   "cycle": 2026,
+   "employer": "ANTHROPIC PBC",
+   "total": 3500.0
+  },
+  {
+   "committee_id": "C00499988",
+   "count": 12,
+   "cycle": 2026,
+   "employer": "ANTHROPIC",
+   "total": 42000.0
+  },
+  {
+   "committee_id": "C00916437",
+   "count": 3,
+   "cycle": 2026,
+   "employer": "ANTHROPIC",
+   "total": 10500.0
+  },
+  {
+   "committee_id": "C00605592",
+   "count": 2,
+   "cycle": 2026,
+   "employer": "ANTHROPIC PBC",
+   "total": 7000.0
+  },
+  {
+   "committee_id": "C00901173",
+   "count": 12,
+   "cycle": 2026,
+   "employer": "ANTHROPIC, PBC",
+   "total": 42000.0
+  },
+  {
+   "committee_id": "C00726042",
+   "count": 1,
+   "cycle": 2026,
+   "employer": "ANTHROPIC PBC",
+   "total": 3500.0
+  },
+  {
+   "committee_id": "C00632133",
+   "count": 2,
+   "cycle": 2026,
+   "employer": "ANTHROPIC",
+   "total": 15000.0
+  },
+  {
+   "committee_id": "C00541888",
+   "count": 6,
+   "cycle": 2026,
+   "employer": "ANTHROPIC, PBC",
+   "total": 18500.0
+  },
+  {
+   "committee_id": "C00933036",
+   "count": 3,
+   "cycle": 2026,
+   "employer": "ANTHROPIC, PBC",
+   "total": 7500.0
+  },
+  {
+   "committee_id": "C00632257",
+   "count": 13,
+   "cycle": 2026,
+   "employer": "ANTHROPIC",
+   "total": 28000.0
+  },
+  {
+   "committee_id": "C00718627",
+   "count": 2,
+   "cycle": 2026,
+   "employer": "ANTHROPIC",
+   "total": 7000.0
+  },
+  {
+   "committee_id": "C00492819",
+   "count": 2,
+   "cycle": 2026,
+   "employer": "ANTHROPIC",
+   "total": 10000.0
+  },
+  {
+   "committee_id": "C00895896",
+   "count": 3,
+   "cycle": 2026,
+   "employer": "ANTHROPIC PBC",
+   "total": 7000.0
+  },
+  {
+   "committee_id": "C00825430",
+   "count": 1,
+   "cycle": 2026,
+   "employer": "ANTHROPIC",
+   "total": 5000.0
+  },
+  {
+   "committee_id": "C00905232",
+   "count": 1,
+   "cycle": 2026,
+   "employer": "ANTHROPIC PBC",
+   "total": 8500.0
+  },
+  {
+   "committee_id": "C00693127",
+   "count": 1,
+   "cycle": 2026,
+   "employer": "ANTHROPIC",
+   "total": 5000.0
+  },
+  {
+   "committee_id": "C00726042",
+   "count": 2,
+   "cycle": 2026,
+   "employer": "ANTHROPIC",
+   "total": 7000.0
+  },
+  {
+   "committee_id": "C00574970",
+   "count": 1,
+   "cycle": 2026,
+   "employer": "ANTHROPIC, PBC",
+   "total": 5000.0
+  },
+  {
+   "committee_id": "C00901173",
+   "count": 6,
+   "cycle": 2026,
+   "employer": "ANTHROPIC",
+   "total": 21000.0
+  },
+  {
+   "committee_id": "C00812586",
+   "count": 1,
+   "cycle": 2026,
+   "employer": "ANTHROPIC",
+   "total": 5000.0
+  },
+  {
+   "committee_id": "C00660795",
+   "count": 1,
+   "cycle": 2026,
+   "employer": "ANTHROPIC",
+   "total": 3500.0
+  },
+  {
+   "committee_id": "C00846501",
+   "count": 1,
+   "cycle": 2026,
+   "employer": "ANTHROPIC",
+   "total": 1857.14
+  },
+  {
+   "committee_id": "C00901678",
+   "count": 1,
+   "cycle": 2026,
+   "employer": "ANTHROPIC PBC",
+   "total": 3500.0
+  },
+  {
+   "committee_id": "C00718239",
+   "count": 2,
+   "cycle": 2026,
+   "employer": "ANTHROPIC",
+   "total": 5357.14
+  },
+  {
+   "committee_id": "C00911784",
+   "count": 2,
+   "cycle": 2026,
+   "employer": "ANTHROPIC",
+   "total": 4611.11
+  },
+  {
+   "committee_id": "C00605592",
+   "count": 5,
+   "cycle": 2026,
+   "employer": "ANTHROPIC",
+   "total": 14500.0
+  },
+  {
+   "committee_id": "C00898957",
+   "count": 2,
+   "cycle": 2026,
+   "employer": "ANTHROPIC",
+   "total": 17000.0
+  },
+  {
+   "committee_id": "C00926121",
+   "count": 1,
+   "cycle": 2026,
+   "employer": "ANTHROPIC",
+   "total": 3500.0
+  },
+  {
+   "committee_id": "C00793703",
+   "count": 3,
+   "cycle": 2026,
+   "employer": "ANTHROPIC",
+   "total": 10500.0
+  },
+  {
+   "committee_id": "C00911784",
+   "count": 1,
+   "cycle": 2026,
+   "employer": "ANTHROPIC PBC",
+   "total": 512.82
+  },
+  {
+   "committee_id": "C00902643",
+   "count": 1,
+   "cycle": 2026,
+   "employer": "ANTHROPIC",
+   "total": 2000.0
+  },
+  {
+   "committee_id": "C00909770",
+   "count": 1,
+   "cycle": 2026,
+   "employer": "ANTHROPIC",
+   "total": 250.0
+  },
+  {
+   "committee_id": "C00806018",
+   "count": 3,
+   "cycle": 2026,
+   "employer": "ANTHROPIC",
+   "total": 7000.0
+  },
+  {
+   "committee_id": "C00588772",
+   "count": 9,
+   "cycle": 2026,
+   "employer": "ANTHROPIC, PBC",
+   "total": 31500.0
+  },
+  {
+   "committee_id": "C00896670",
+   "count": 7,
+   "cycle": 2026,
+   "employer": "ANTHROPIC, PBC",
+   "total": 24500.0
+  },
+  {
+   "committee_id": "C00901678",
+   "count": 3,
+   "cycle": 2026,
+   "employer": "ANTHROPIC",
+   "total": 5512.82
+  },
+  {
+   "committee_id": "C00796086",
+   "count": 8,
+   "cycle": 2026,
+   "employer": "ANTHROPIC",
+   "total": 28000.0
+  },
+  {
+   "committee_id": "C00897090",
+   "count": 1,
+   "cycle": 2026,
+   "employer": "ANTHROPIC",
+   "total": 3500.0
+  },
+  {
+   "committee_id": "C00660464",
+   "count": 17,
+   "cycle": 2026,
+   "employer": "ANTHROPIC",
+   "total": 53900.0
+  },
+  {
+   "committee_id": "C00958066",
+   "count": 3,
+   "cycle": 2026,
+   "employer": "ANTHROPIC",
+   "total": 87800.0
+  },
+  {
+   "committee_id": "C00789404",
+   "count": 5,
+   "cycle": 2026,
+   "employer": "ANTHROPIC",
+   "total": 16500.0
+  },
+  {
+   "committee_id": "C00508010",
+   "count": 1,
+   "cycle": 2026,
+   "employer": "ANTHROPIC PBC",
+   "total": 5000.0
+  },
+  {
+   "committee_id": "C00815290",
+   "count": 3,
+   "cycle": 2026,
+   "employer": "ANTHROPIC PBC",
+   "total": 7000.0
+  },
+  {
+   "committee_id": "C00930503",
+   "count": 6,
+   "cycle": 2026,
+   "employer": "ANTHROPIC PBC",
+   "total": 3154900.0
+  },
+  {
+   "committee_id": "C00836502",
+   "count": 7,
+   "cycle": 2026,
+   "employer": "ANTHROPIC",
+   "total": 24500.0
+  },
+  {
+   "committee_id": "C00893883",
+   "count": 2,
+   "cycle": 2026,
+   "employer": "ANTHROPIC PBC",
+   "total": 10000.0
+  },
+  {
+   "committee_id": "C00714261",
+   "count": 1,
+   "cycle": 2026,
+   "employer": "ANTHROPIC",
+   "total": 1857.14
+  },
+  {
+   "committee_id": "C00926949",
+   "count": 1,
+   "cycle": 2026,
+   "employer": "ANTHROPIC",
+   "total": 3500.0
+  },
+  {
+   "committee_id": "C00563429",
+   "count": 1,
+   "cycle": 2026,
+   "employer": "ANTHROPIC",
+   "total": 5000.0
+  },
+  {
+   "committee_id": "C00933978",
+   "count": 14,
+   "cycle": 2026,
+   "employer": "ANTHROPIC",
+   "total": 49000.0
+  },
+  {
+   "committee_id": "C00544254",
+   "count": 1,
+   "cycle": 2026,
+   "employer": "ANTHROPIC PBC",
+   "total": 5000.0
+  },
+  {
+   "committee_id": "C00492983",
+   "count": 1,
+   "cycle": 2026,
+   "employer": "ANTHROPIC, PBC",
+   "total": 5000.0
+  },
+  {
+   "committee_id": "C00041269",
+   "count": 10,
+   "cycle": 2026,
+   "employer": "ANTHROPIC",
+   "total": 93499.0
+  },
+  {
+   "committee_id": "C00377143",
+   "count": 2,
+   "cycle": 2026,
+   "employer": "ANTHROPIC",
+   "total": 9500.0
+  },
+  {
+   "committee_id": "C00749481",
+   "count": 1,
+   "cycle": 2026,
+   "employer": "ANTHROPIC",
+   "total": 1500.0
+  },
+  {
+   "committee_id": "C00934240",
+   "count": 1,
+   "cycle": 2026,
+   "employer": "ANTHROPIC",
+   "total": 512.82
+  },
+  {
+   "committee_id": "C00815373",
+   "count": 4,
+   "cycle": 2026,
+   "employer": "ANTHROPIC",
+   "total": 6500.0
+  },
+  {
+   "committee_id": "C00822767",
+   "count": 1,
+   "cycle": 2026,
+   "employer": "ANTHROPIC",
+   "total": 3500.0
+  },
+  {
+   "committee_id": "C00155952",
+   "count": 3,
+   "cycle": 2026,
+   "employer": "ANTHROPIC",
+   "total": 12500.0
+  },
+  {
+   "committee_id": "C00809970",
+   "count": 1,
+   "cycle": 2026,
+   "employer": "ANTHROPIC",
+   "total": 5000.0
+  },
+  {
+   "committee_id": "C00492983",
+   "count": 2,
+   "cycle": 2026,
+   "employer": "ANTHROPIC PBC",
+   "total": 10000.0
+  },
+  {
+   "committee_id": "C00571943",
+   "count": 1,
+   "cycle": 2026,
+   "employer": "ANTHROPIC PBC",
+   "total": 5000.0
+  },
+  {
+   "committee_id": "C00815373",
+   "count": 1,
+   "cycle": 2026,
+   "employer": "ANTHROPIC PBC",
+   "total": 500.0
+  },
+  {
+   "committee_id": "C00493700",
+   "count": 1,
+   "cycle": 2026,
+   "employer": "ANTHROPIC PBC",
+   "total": 5000.0
+  },
+  {
+   "committee_id": "C00493700",
+   "count": 2,
+   "cycle": 2026,
+   "employer": "ANTHROPIC",
+   "total": 10000.0
+  },
+  {
+   "committee_id": "C00892901",
+   "count": 1,
+   "cycle": 2026,
+   "employer": "ANTHROPIC PBC",
+   "total": 5000.0
+  },
+  {
+   "committee_id": "C00647354",
+   "count": 1,
+   "cycle": 2026,
+   "employer": "ANTHROPIC",
+   "total": 3000.0
+  },
+  {
+   "committee_id": "C00896928",
+   "count": 4,
+   "cycle": 2026,
+   "employer": "ANTHROPIC",
+   "total": 32500.0
+  },
+  {
+   "committee_id": "C00844993",
+   "count": 7,
+   "cycle": 2026,
+   "employer": "ANTHROPIC PBC",
+   "total": 21512.82
+  },
+  {
+   "committee_id": "C00567693",
+   "count": 1,
+   "cycle": 2026,
+   "employer": "ANTHROPIC",
+   "total": 5000.0
+  },
+  {
+   "committee_id": "C00864207",
+   "count": 6,
+   "cycle": 2026,
+   "employer": "ANTHROPIC",
+   "total": 17000.0
+  },
+  {
+   "committee_id": "C00027466",
+   "count": 32,
+   "cycle": 2026,
+   "employer": "ANTHROPIC",
+   "total": 530115.55
+  },
+  {
+   "committee_id": "C00913566",
+   "count": 12,
+   "cycle": 2026,
+   "employer": "ANTHROPIC",
+   "total": 34250.0
+  },
+  {
+   "committee_id": "C00884692",
+   "count": 2,
+   "cycle": 2026,
+   "employer": "ANTHROPIC",
+   "total": 10000.0
+  },
+  {
+   "committee_id": "C00943977",
+   "count": 1,
+   "cycle": 2026,
+   "employer": "ANTHROPIC PBC",
+   "total": 12000.0
+  },
+  {
+   "committee_id": "C00492983",
+   "count": 1,
+   "cycle": 2026,
+   "employer": "ANTHROPIC",
+   "total": 5000.0
+  },
+  {
+   "committee_id": "C00403592",
+   "count": 1,
+   "cycle": 2026,
+   "employer": "ANTHROPIC PBC",
+   "total": 5000.0
+  },
+  {
+   "committee_id": "C00904466",
+   "count": 10,
+   "cycle": 2026,
+   "employer": "ANTHROPIC",
+   "total": 31500.0
+  },
+  {
+   "committee_id": "C00027466",
+   "count": 4,
+   "cycle": 2026,
+   "employer": "ANTHROPIC PBC",
+   "total": 150300.0
+  },
+  {
+   "committee_id": "C00075820",
+   "count": 5,
+   "cycle": 2026,
+   "employer": "ANTHROPIC PBC",
+   "total": 48900.0
+  },
+  {
+   "committee_id": "C00772624",
+   "count": 1,
+   "cycle": 2026,
+   "employer": "ANTHROPIC",
+   "total": 4500.0
+  },
+  {
+   "committee_id": "C00526301",
+   "count": 1,
+   "cycle": 2026,
+   "employer": "ANTHROPIC PBC",
+   "total": 5000.0
+  },
+  {
+   "committee_id": "C00671891",
+   "count": 1,
+   "cycle": 2026,
+   "employer": "ANTHROPIC",
+   "total": 3500.0
+  },
+  {
+   "committee_id": "C00836304",
+   "count": 1,
+   "cycle": 2026,
+   "employer": "ANTHROPIC",
+   "total": 5000.0
+  },
+  {
+   "committee_id": "C00412791",
+   "count": 1,
+   "cycle": 2026,
+   "employer": "ANTHROPIC PBC",
+   "total": 5000.0
+  },
+  {
+   "committee_id": "C00540500",
+   "count": 4,
+   "cycle": 2026,
+   "employer": "ANTHROPIC PBC",
+   "total": 12000.0
+  },
+  {
+   "committee_id": "C00870949",
+   "count": 1,
+   "cycle": 2026,
+   "employer": "ANTHROPIC",
+   "total": 3500.0
+  },
+  {
+   "committee_id": "C00800623",
+   "count": 6,
+   "cycle": 2026,
+   "employer": "ANTHROPIC",
+   "total": 16600.0
+  },
+  {
+   "committee_id": "C00943977",
+   "count": 2,
+   "cycle": 2026,
+   "employer": "ANTHROPIC",
+   "total": 24000.0
+  },
+  {
+   "committee_id": "C00540500",
+   "count": 6,
+   "cycle": 2026,
+   "employer": "ANTHROPIC",
+   "total": 21000.0
+  },
+  {
+   "committee_id": "C00648220",
+   "count": 1,
+   "cycle": 2026,
+   "employer": "ANTHROPIC",
+   "total": 500.0
+  },
+  {
+   "committee_id": "C00832469",
+   "count": 2,
+   "cycle": 2026,
+   "employer": "ANTHROPIC",
+   "total": 6000.0
+  },
+  {
+   "committee_id": "C00409730",
+   "count": 5,
+   "cycle": 2026,
+   "employer": "ANTHROPIC PBC",
+   "total": 25000.0
+  },
+  {
+   "committee_id": "C00536540",
+   "count": 1,
+   "cycle": 2026,
+   "employer": "ANTHROPIC",
+   "total": 5000.0
+  },
+  {
+   "committee_id": "C00896019",
+   "count": 3,
+   "cycle": 2026,
+   "employer": "ANTHROPIC PBC",
+   "total": 7500.0
+  },
+  {
+   "committee_id": "C00815290",
+   "count": 11,
+   "cycle": 2026,
+   "employer": "ANTHROPIC",
+   "total": 27000.0
+  },
+  {
+   "committee_id": "C00639229",
+   "count": 4,
+   "cycle": 2026,
+   "employer": "ANTHROPIC PBC",
+   "total": 8333.34
+  },
+  {
+   "committee_id": "C00415331",
+   "count": 4,
+   "cycle": 2026,
+   "employer": "ANTHROPIC",
+   "total": 14000.0
+  },
+  {
+   "committee_id": "C00795211",
+   "count": 3,
+   "cycle": 2026,
+   "employer": "ANTHROPIC",
+   "total": 10500.0
+  },
+  {
+   "committee_id": "C00552539",
+   "count": 1,
+   "cycle": 2026,
+   "employer": "ANTHROPIC PBC",
+   "total": 5000.0
+  },
+  {
+   "committee_id": "C00462374",
+   "count": 2,
+   "cycle": 2026,
+   "employer": "ANTHROPIC",
+   "total": 7000.0
+  },
+  {
+   "committee_id": "C00801274",
+   "count": 1,
+   "cycle": 2026,
+   "employer": "ANTHROPIC",
+   "total": 1500.0
+  },
+  {
+   "committee_id": "C00492991",
+   "count": 2,
+   "cycle": 2026,
+   "employer": "ANTHROPIC PBC",
+   "total": 7000.0
+  },
+  {
+   "committee_id": "C00823351",
+   "count": 1,
+   "cycle": 2026,
+   "employer": "ANTHROPIC",
+   "total": 5000.0
+  },
+  {
+   "committee_id": "C00377143",
+   "count": 1,
+   "cycle": 2026,
+   "employer": "ANTHROPIC PBC",
+   "total": 5000.0
+  },
+  {
+   "committee_id": "C00409730",
+   "count": 10,
+   "cycle": 2026,
+   "employer": "ANTHROPIC",
+   "total": 50000.0
+  },
+  {
+   "committee_id": "C00503151",
+   "count": 1,
+   "cycle": 2026,
+   "employer": "ANTHROPIC",
+   "total": 2000.0
+  },
+  {
+   "committee_id": "C00734319",
+   "count": 3,
+   "cycle": 2026,
+   "employer": "ANTHROPIC",
+   "total": 21000.0
+  },
+  {
+   "committee_id": "C00904466",
+   "count": 1,
+   "cycle": 2026,
+   "employer": "ANTHROPIC PBC",
+   "total": 3500.0
+  },
+  {
+   "committee_id": "C00492991",
+   "count": 12,
+   "cycle": 2026,
+   "employer": "ANTHROPIC",
+   "total": 39000.0
+  },
+  {
+   "committee_id": "C00365536",
+   "count": 1,
+   "cycle": 2026,
+   "employer": "ANTHROPIC",
+   "total": 5000.0
+  },
+  {
+   "committee_id": "C00921353",
+   "count": 2,
+   "cycle": 2026,
+   "employer": "ANTHROPIC",
+   "total": 20500.0
+  },
+  {
+   "committee_id": "C00779223",
+   "count": 1,
+   "cycle": 2026,
+   "employer": "ANTHROPIC",
+   "total": 7000.0
+  },
+  {
+   "committee_id": "C00155952",
+   "count": 3,
+   "cycle": 2026,
+   "employer": "ANTHROPIC PBC",
+   "total": 9000.0
+  },
+  {
+   "committee_id": "C00571976",
+   "count": 5,
+   "cycle": 2026,
+   "employer": "ANTHROPIC",
+   "total": 25000.0
+  },
+  {
+   "committee_id": "C00908293",
+   "count": 1,
+   "cycle": 2026,
+   "employer": "ANTHROPIC PBC",
+   "total": 1000.0
+  },
+  {
+   "committee_id": "C00649772",
+   "count": 5,
+   "cycle": 2026,
+   "employer": "ANTHROPIC",
+   "total": 16000.0
+  },
+  {
+   "committee_id": "C00813758",
+   "count": 5,
+   "cycle": 2026,
+   "employer": "ANTHROPIC",
+   "total": 17500.0
+  },
+  {
+   "committee_id": "C00904532",
+   "count": 1,
+   "cycle": 2026,
+   "employer": "ANTHROPIC, PBC",
+   "total": 5000.0
+  },
+  {
+   "committee_id": "C00933986",
+   "count": 4,
+   "cycle": 2026,
+   "employer": "ANTHROPIC",
+   "total": 23600.0
+  },
+  {
+   "committee_id": "C00852368",
+   "count": 2,
+   "cycle": 2026,
+   "employer": "ANTHROPIC",
+   "total": 4012.82
+  },
+  {
+   "committee_id": "C00445023",
+   "count": 18,
+   "cycle": 2026,
+   "employer": "ANTHROPIC",
+   "total": 63000.0
+  },
+  {
+   "committee_id": "C00829705",
+   "count": 2,
+   "cycle": 2026,
+   "employer": "ANTHROPIC",
+   "total": 60123.0
+  },
+  {
+   "committee_id": "C00910950",
+   "count": 1,
+   "cycle": 2026,
+   "employer": "ANTHROPIC",
+   "total": 1000.0
+  },
+  {
+   "committee_id": "C00571976",
+   "count": 1,
+   "cycle": 2026,
+   "employer": "ANTHROPIC PBC",
+   "total": 5000.0
+  },
+  {
+   "committee_id": "C00909655",
+   "count": 1,
+   "cycle": 2026,
+   "employer": "ANTHROPIC",
+   "total": 10000.0
+  },
+  {
+   "committee_id": "C00660464",
+   "count": 4,
+   "cycle": 2026,
+   "employer": "ANTHROPIC PBC",
+   "total": 14000.0
+  },
+  {
+   "committee_id": "C00608695",
+   "count": 4,
+   "cycle": 2026,
+   "employer": "ANTHROPIC PBC",
+   "total": 13666.66
+  },
+  {
+   "committee_id": "C00907378",
+   "count": 4,
+   "cycle": 2026,
+   "employer": "ANTHROPIC PBC",
+   "total": 34000.0
+  },
+  {
+   "committee_id": "C00369033",
+   "count": 4,
+   "cycle": 2026,
+   "employer": "ANTHROPIC",
+   "total": 7000.0
+  },
+  {
+   "committee_id": "C00957266",
+   "count": 9,
+   "cycle": 2026,
+   "employer": "ANTHROPIC",
+   "total": 45000.0
+  },
+  {
+   "committee_id": "C00818062",
+   "count": 2,
+   "cycle": 2026,
+   "employer": "ANTHROPIC PBC",
+   "total": 18400.0
+  },
+  {
+   "committee_id": "C00896670",
+   "count": 13,
+   "cycle": 2026,
+   "employer": "ANTHROPIC PBC",
+   "total": 42250.0
+  },
+  {
+   "committee_id": "C00571976",
+   "count": 1,
+   "cycle": 2026,
+   "employer": "ANTHROPIC, PBC",
+   "total": 5000.0
+  },
+  {
+   "committee_id": "C00800623",
+   "count": 1,
+   "cycle": 2026,
+   "employer": "ANTHROPIC PBC",
+   "total": 2900.0
+  },
+  {
+   "committee_id": "C00075820",
+   "count": 18,
+   "cycle": 2026,
+   "employer": "ANTHROPIC",
+   "total": 158463.22
+  },
+  {
+   "committee_id": "C00896928",
+   "count": 2,
+   "cycle": 2026,
+   "employer": "ANTHROPIC PBC",
+   "total": 16000.0
+  },
+  {
+   "committee_id": "C00832469",
+   "count": 1,
+   "cycle": 2026,
+   "employer": "ANTHROPIC PBC",
+   "total": 2000.0
+  },
+  {
+   "committee_id": "C00864488",
+   "count": 1,
+   "cycle": 2026,
+   "employer": "ANTHROPIC",
+   "total": 2500.0
+  },
+  {
+   "committee_id": "C00933986",
+   "count": 1,
+   "cycle": 2026,
+   "employer": "ANTHROPIC PBC",
+   "total": 7000.0
+  },
+  {
+   "committee_id": "C00938670",
+   "count": 1,
+   "cycle": 2026,
+   "employer": "ANTHROPIC",
+   "total": 250.0
+  },
+  {
+   "committee_id": "C00896670",
+   "count": 49,
+   "cycle": 2026,
+   "employer": "ANTHROPIC",
+   "total": 128612.82
+  },
+  {
+   "committee_id": "C00857615",
+   "count": 1,
+   "cycle": 2026,
+   "employer": "ANTHROPIC PBC",
+   "total": 1500.0
+  },
+  {
+   "committee_id": "C00748186",
+   "count": 1,
+   "cycle": 2026,
+   "employer": "ANTHROPIC",
+   "total": 5000.0
+  },
+  {
+   "committee_id": "C00904532",
+   "count": 4,
+   "cycle": 2026,
+   "employer": "ANTHROPIC",
+   "total": 20000.0
+  },
+  {
+   "committee_id": "C00410308",
+   "count": 4,
+   "cycle": 2026,
+   "employer": "ANTHROPIC PBC",
+   "total": 20000.0
+  },
+  {
+   "committee_id": "C00633156",
+   "count": 1,
+   "cycle": 2026,
+   "employer": "ANTHROPIC PBC",
+   "total": 5000.0
+  },
+  {
+   "committee_id": "C00764886",
+   "count": 1,
+   "cycle": 2026,
+   "employer": "ANTHROPIC",
+   "total": 1750.0
+  },
+  {
+   "committee_id": "C00906024",
+   "count": 5,
+   "cycle": 2026,
+   "employer": "ANTHROPIC",
+   "total": 17500.0
+  },
+  {
+   "committee_id": "C00938720",
+   "count": 1,
+   "cycle": 2026,
+   "employer": "ANTHROPIC",
+   "total": 500.0
+  },
+  {
+   "committee_id": "C00455717",
+   "count": 2,
+   "cycle": 2026,
+   "employer": "ANTHROPIC",
+   "total": 10000.0
+  },
+  {
+   "committee_id": "C00896019",
+   "count": 10,
+   "cycle": 2026,
+   "employer": "ANTHROPIC",
+   "total": 32000.0
+  },
+  {
+   "committee_id": "C00331694",
+   "count": 1,
+   "cycle": 2026,
+   "employer": "ANTHROPIC",
+   "total": 3500.0
+  },
+  {
+   "committee_id": "C00445023",
+   "count": 3,
+   "cycle": 2026,
+   "employer": "ANTHROPIC PBC",
+   "total": 7500.0
+  },
+  {
+   "committee_id": "C00629212",
+   "count": 1,
+   "cycle": 2026,
+   "employer": "ANTHROPIC PBC",
+   "total": 5000.0
+  },
+  {
+   "committee_id": "C00416743",
+   "count": 5,
+   "cycle": 2026,
+   "employer": "ANTHROPIC",
+   "total": 25000.0
+  },
+  {
+   "committee_id": "C00866947",
+   "count": 1,
+   "cycle": 2026,
+   "employer": "ANTHROPIC",
+   "total": 3500.0
+  },
+  {
+   "committee_id": "C00041269",
+   "count": 1,
+   "cycle": 2026,
+   "employer": "ANTHROPIC PBC",
+   "total": 10000.0
+  },
+  {
+   "committee_id": "C00679191",
+   "count": 10,
+   "cycle": 2026,
+   "employer": "ANTHROPIC",
+   "total": 42000.0
+  },
+  {
+   "committee_id": "C00503052",
+   "count": 1,
+   "cycle": 2026,
+   "employer": "ANTHROPIC",
+   "total": 3500.0
+  },
+  {
+   "committee_id": "C00105668",
+   "count": 2,
+   "cycle": 2026,
+   "employer": "ANTHROPIC AI",
+   "total": 295.0
+  },
+  {
+   "committee_id": "C00539825",
+   "count": 3,
+   "cycle": 2026,
+   "employer": "ANTHROPIC PBC",
+   "total": 7000.0
+  },
+  {
+   "committee_id": "C00832576",
+   "count": 1,
+   "cycle": 2026,
+   "employer": "ANTHROPIC PBC",
+   "total": 5000.0
+  },
+  {
+   "committee_id": "C00904532",
+   "count": 3,
+   "cycle": 2026,
+   "employer": "ANTHROPIC PBC",
+   "total": 15000.0
+  },
+  {
+   "committee_id": "C00869719",
+   "count": 5,
+   "cycle": 2026,
+   "employer": "ANTHROPIC",
+   "total": 64500.0
+  },
+  {
+   "committee_id": "C00580043",
+   "count": 1,
+   "cycle": 2026,
+   "employer": "ANTHROPIC",
+   "total": 9000.0
+  },
+  {
+   "committee_id": "C00629311",
+   "count": 1,
+   "cycle": 2026,
+   "employer": "ANTHROPIC PBC",
+   "total": 5000.0
+  },
+  {
+   "committee_id": "C00497073",
+   "count": 1,
+   "cycle": 2026,
+   "employer": "ANTHROPIC PBC",
+   "total": 5000.0
+  },
+  {
+   "committee_id": "C00689208",
+   "count": 2,
+   "cycle": 2026,
+   "employer": "ANTHROPIC",
+   "total": 10000.0
+  },
+  {
+   "committee_id": "C00679191",
+   "count": 2,
+   "cycle": 2026,
+   "employer": "ANTHROPIC PBC",
+   "total": 8500.0
+  },
+  {
+   "committee_id": "C00769109",
+   "count": 6,
+   "cycle": 2026,
+   "employer": "ANTHROPIC",
+   "total": 14500.0
+  },
+  {
+   "committee_id": "C00542621",
+   "count": 1,
+   "cycle": 2026,
+   "employer": "ANTHROPIC",
+   "total": 5000.0
+  },
+  {
+   "committee_id": "C00652164",
+   "count": 3,
+   "cycle": 2026,
+   "employer": "ANTHROPIC",
+   "total": 15000.0
+  },
+  {
+   "committee_id": "C00696591",
+   "count": 1,
+   "cycle": 2026,
+   "employer": "ANTHROPIC",
+   "total": 5000.0
+  },
+  {
+   "committee_id": "C00556506",
+   "count": 2,
+   "cycle": 2026,
+   "employer": "ANTHROPIC PBC",
+   "total": 6500.0
+  },
+  {
+   "committee_id": "C00851998",
+   "count": 3,
+   "cycle": 2026,
+   "employer": "ANTHROPIC",
+   "total": 10800.0
+  },
+  {
+   "committee_id": "C00789404",
+   "count": 1,
+   "cycle": 2026,
+   "employer": "ANTHROPIC PBC",
+   "total": 3500.0
+  },
+  {
+   "committee_id": "C00517235",
+   "count": 1,
+   "cycle": 2026,
+   "employer": "ANTHROPIC",
+   "total": 5000.0
+  },
+  {
+   "committee_id": "C00946483",
+   "count": 1,
+   "cycle": 2026,
+   "employer": "ANTHROPIC PBC",
+   "total": 5000.0
+  },
+  {
+   "committee_id": "C00946483",
+   "count": 9,
+   "cycle": 2026,
+   "employer": "ANTHROPIC",
+   "total": 41500.0
+  },
+  {
+   "committee_id": "C00654475",
+   "count": 1,
+   "cycle": 2026,
+   "employer": "ANTHROPIC PBC",
+   "total": 5000.0
+  },
+  {
+   "committee_id": "C00869719",
+   "count": 2,
+   "cycle": 2026,
+   "employer": "ANTHROPIC PBC",
+   "total": 21500.0
+  },
+  {
+   "committee_id": "C00834507",
+   "count": 2,
+   "cycle": 2026,
+   "employer": "ANTHROPIC PBC",
+   "total": 7500.0
+  },
+  {
+   "committee_id": "C00896688",
+   "count": 5,
+   "cycle": 2026,
+   "employer": "ANTHROPIC",
+   "total": 25000.0
+  },
+  {
+   "committee_id": "C00845792",
+   "count": 1,
+   "cycle": 2026,
+   "employer": "ANTHROPIC PBC",
+   "total": 2000.0
+  },
+  {
+   "committee_id": "C00689836",
+   "count": 2,
+   "cycle": 2026,
+   "employer": "ANTHROPIC",
+   "total": 30000.0
+  },
+  {
+   "committee_id": "C00791897",
+   "count": 1,
+   "cycle": 2026,
+   "employer": "ANTHROPIC PBC",
+   "total": 3500.0
+  },
+  {
+   "committee_id": "C00042366",
+   "count": 1,
+   "cycle": 2026,
+   "employer": "ANTHROPIC PBC",
+   "total": 13000.0
+  },
+  {
+   "committee_id": "C00896688",
+   "count": 2,
+   "cycle": 2026,
+   "employer": "ANTHROPIC PBC",
+   "total": 10000.0
+  },
+  {
+   "committee_id": "C00492058",
+   "count": 1,
+   "cycle": 2026,
+   "employer": "ANTHROPIC",
+   "total": 3000.0
+  },
+  {
+   "committee_id": "C00871244",
+   "count": 1,
+   "cycle": 2026,
+   "employer": "ANTHROPIC",
+   "total": 2500.0
+  },
+  {
+   "committee_id": "C00851790",
+   "count": 4,
+   "cycle": 2026,
+   "employer": "ANTHROPIC PBC",
+   "total": 13000.0
+  },
+  {
+   "committee_id": "C00823930",
+   "count": 2,
+   "cycle": 2026,
+   "employer": "ANTHROPIC PBC",
+   "total": 16000.0
+  },
+  {
+   "committee_id": "C00845792",
+   "count": 1,
+   "cycle": 2026,
+   "employer": "ANTHROPIC",
+   "total": 50000.0
+  },
+  {
+   "committee_id": "C00893388",
+   "count": 6,
+   "cycle": 2026,
+   "employer": "ANTHROPIC",
+   "total": 30000.0
+  },
+  {
+   "committee_id": "C00959171",
+   "count": 1,
+   "cycle": 2026,
+   "employer": "ANTHROPIC",
+   "total": 10000.0
+  },
+  {
+   "committee_id": "C00698340",
+   "count": 2,
+   "cycle": 2026,
+   "employer": "ANTHROPIC",
+   "total": 24000.0
+  },
+  {
+   "committee_id": "C00838250",
+   "count": 5,
+   "cycle": 2026,
+   "employer": "ANTHROPIC",
+   "total": 35000.0
+  },
+  {
+   "committee_id": "C00652727",
+   "count": 2,
+   "cycle": 2026,
+   "employer": "ANTHROPIC",
+   "total": 7000.0
+  },
+  {
+   "committee_id": "C00042366",
+   "count": 23,
+   "cycle": 2026,
+   "employer": "ANTHROPIC",
+   "total": 353400.0
+  },
+  {
+   "committee_id": "C00823930",
+   "count": 5,
+   "cycle": 2026,
+   "employer": "ANTHROPIC",
+   "total": 38500.0
+  },
+  {
+   "committee_id": "C00814129",
+   "count": 5,
+   "cycle": 2026,
+   "employer": "ANTHROPIC",
+   "total": 29500.0
+  },
+  {
+   "committee_id": "C00589309",
+   "count": 3,
+   "cycle": 2026,
+   "employer": "ANTHROPIC PBC",
+   "total": 13000.0
+  },
+  {
+   "committee_id": "C00589309",
+   "count": 3,
+   "cycle": 2026,
+   "employer": "ANTHROPIC",
+   "total": 8500.0
+  },
+  {
+   "committee_id": "C00834507",
+   "count": 2,
+   "cycle": 2026,
+   "employer": "ANTHROPIC",
+   "total": 10000.0
+  },
+  {
+   "committee_id": "C00791897",
+   "count": 7,
+   "cycle": 2026,
+   "employer": "ANTHROPIC",
+   "total": 24500.0
+  },
+  {
+   "committee_id": "C00941468",
+   "count": 1,
+   "cycle": 2026,
+   "employer": "ANTHROPIC",
+   "total": 516.53
+  },
+  {
+   "committee_id": "C00904284",
+   "count": 4,
+   "cycle": 2026,
+   "employer": "ANTHROPIC",
+   "total": 6000.0
+  },
+  {
+   "committee_id": "C00935437",
+   "count": 3,
+   "cycle": 2026,
+   "employer": "ANTHROPIC",
+   "total": 8000.0
+  },
+  {
+   "committee_id": "C00668228",
+   "count": 5,
+   "cycle": 2026,
+   "employer": "ANTHROPIC PBC",
+   "total": 16500.0
+  },
+  {
+   "committee_id": "C00902379",
+   "count": 1,
+   "cycle": 2026,
+   "employer": "ANTHROPIC PBC",
+   "total": 1000.0
+  },
+  {
+   "committee_id": "C00409219",
+   "count": 5,
+   "cycle": 2026,
+   "employer": "ANTHROPIC",
+   "total": 17000.0
+  },
+  {
+   "committee_id": "C00902379",
+   "count": 4,
+   "cycle": 2026,
+   "employer": "ANTHROPIC",
+   "total": 11012.82
+  },
+  {
+   "committee_id": "C00902379",
+   "count": 2,
+   "cycle": 2026,
+   "employer": "ANTHROPIC, PBC",
+   "total": 7000.0
+  },
+  {
+   "committee_id": "C00929968",
+   "count": 2,
+   "cycle": 2026,
+   "employer": "ANTHROPIC PBC",
+   "total": 7000.0
+  },
+  {
+   "committee_id": "C00923193",
+   "count": 1,
+   "cycle": 2026,
+   "employer": "ANTHROPIC PBC",
+   "total": 3500.0
+  },
+  {
+   "committee_id": "C00929968",
+   "count": 8,
+   "cycle": 2026,
+   "employer": "ANTHROPIC",
+   "total": 28000.0
+  },
+  {
+   "committee_id": "C00929968",
+   "count": 1,
+   "cycle": 2026,
+   "employer": "ANTHROPICAI",
+   "total": 3500.0
+  },
+  {
+   "committee_id": "C00583153",
+   "count": 1,
+   "cycle": 2026,
+   "employer": "ANTHROPIC",
+   "total": 5000.0
+  },
+  {
+   "committee_id": "C00716720",
+   "count": 10,
+   "cycle": 2026,
+   "employer": "ANTHROPIC",
+   "total": 32000.0
+  },
+  {
+   "committee_id": "C00903252",
+   "count": 1,
+   "cycle": 2026,
+   "employer": "ANTHROPIC",
+   "total": 3500.0
+  },
+  {
+   "committee_id": "C00504522",
+   "count": 1,
+   "cycle": 2026,
+   "employer": "ANTHROPIC PBC",
+   "total": 3500.0
+  },
+  {
+   "committee_id": "C00829812",
+   "count": 6,
+   "cycle": 2026,
+   "employer": "ANTHROPIC",
+   "total": 21000.0
+  },
+  {
+   "committee_id": "C00957605",
+   "count": 1,
+   "cycle": 2026,
+   "employer": "ANTHROPIC",
+   "total": 17500.0
+  },
+  {
+   "committee_id": "C00912089",
+   "count": 1,
+   "cycle": 2026,
+   "employer": "ANTHROPIC",
+   "total": 1500.0
+  },
+  {
+   "committee_id": "C00918581",
+   "count": 1,
+   "cycle": 2026,
+   "employer": "ANTHROPIC",
+   "total": 250.0
+  },
+  {
+   "committee_id": "C00906883",
+   "count": 1,
+   "cycle": 2026,
+   "employer": "ANTHROPIC",
+   "total": 3500.0
+  },
+  {
+   "committee_id": "C00719294",
+   "count": 1,
+   "cycle": 2026,
+   "employer": "ANTHROPIC",
+   "total": 3500.0
+  },
+  {
+   "committee_id": "C00943142",
+   "count": 1,
+   "cycle": 2026,
+   "employer": "ANTHROPIC",
+   "total": 3500.0
+  },
+  {
+   "committee_id": "C00937441",
+   "count": 2,
+   "cycle": 2026,
+   "employer": "ANTHROPIC",
+   "total": 4012.82
+  },
+  {
+   "committee_id": "C00401224",
+   "count": 1,
+   "cycle": 2026,
+   "employer": "ANTHROPIC,PBC",
+   "total": 50.0
+  },
+  {
+   "committee_id": "C00834291",
+   "count": 1,
+   "cycle": 2026,
+   "employer": "ANTHROPIC",
+   "total": 3500.0
+  },
+  {
+   "committee_id": "C00179408",
+   "count": 3,
+   "cycle": 2026,
+   "employer": "ANTHROPIC",
+   "total": 18500.0
+  },
+  {
+   "committee_id": "C00821058",
+   "count": 2,
+   "cycle": 2026,
+   "employer": "ANTHROPIC",
+   "total": 10000.0
+  },
+  {
+   "committee_id": "C00875278",
+   "count": 3,
+   "cycle": 2026,
+   "employer": "ANTHROPIC",
+   "total": 15000.0
+  },
+  {
+   "committee_id": "C00401224",
+   "count": 1,
+   "cycle": 2026,
+   "employer": "ODE WITH ANTHROPIC",
+   "total": 50.0
+  },
+  {
+   "committee_id": "C00928069",
+   "count": 6,
+   "cycle": 2026,
+   "employer": "ANTHROPIC PBC",
+   "total": 790000.0
+  },
+  {
+   "committee_id": "C00919100",
+   "count": 2,
+   "cycle": 2026,
+   "employer": "ANTHROPIC",
+   "total": 7000.0
+  },
+  {
+   "committee_id": "C00422774",
+   "count": 4,
+   "cycle": 2026,
+   "employer": "ANTHROPIC",
+   "total": 20000.0
+  },
+  {
+   "committee_id": "C00211763",
+   "count": 1,
+   "cycle": 2026,
+   "employer": "ANTHROPIC PBC",
+   "total": 8000.0
+  },
+  {
+   "committee_id": "C00919100",
+   "count": 1,
+   "cycle": 2026,
+   "employer": "ANTHROPIC, PBC",
+   "total": 500.0
+  },
+  {
+   "committee_id": "C00226928",
+   "count": 8,
+   "cycle": 2026,
+   "employer": "ANTHROPIC PBC",
+   "total": 28000.0
+  },
+  {
+   "committee_id": "C00923862",
+   "count": 1,
+   "cycle": 2026,
+   "employer": "ANTHROPIC",
+   "total": 3500.0
+  },
+  {
+   "committee_id": "C00401224",
+   "count": 1,
+   "cycle": 2026,
+   "employer": "ANTHROPIC/WORKWELL",
+   "total": 10.0
+  },
+  {
+   "committee_id": "C00556506",
+   "count": 2,
+   "cycle": 2026,
+   "employer": "ANTHROPIC, PBC.",
+   "total": 5000.0
+  },
+  {
+   "committee_id": "C00915645",
+   "count": 1,
+   "cycle": 2026,
+   "employer": "ANTHROPIC PBC",
+   "total": 3500.0
+  },
+  {
+   "committee_id": "C00178038",
+   "count": 2,
+   "cycle": 2026,
+   "employer": "ANTHROPIC",
+   "total": 11000.0
+  },
+  {
+   "committee_id": "C00592089",
+   "count": 1,
+   "cycle": 2026,
+   "employer": "ANTHROPIC PBC",
+   "total": 3000.0
+  },
+  {
+   "committee_id": "C00912865",
+   "count": 3,
+   "cycle": 2026,
+   "employer": "ANTHROPIC",
+   "total": 15000.0
+  },
+  {
+   "committee_id": "C00430991",
+   "count": 8,
+   "cycle": 2026,
+   "employer": "ANTHROPIC PBC",
+   "total": 28000.0
+  },
+  {
+   "committee_id": "C00556506",
+   "count": 2,
+   "cycle": 2026,
+   "employer": "ANTHROPIC, PBC",
+   "total": 7000.0
+  },
+  {
+   "committee_id": "C00955609",
+   "count": 10,
+   "cycle": 2026,
+   "employer": "ANTHROPIC",
+   "total": 35000.0
+  },
+  {
+   "committee_id": "C00844159",
+   "count": 1,
+   "cycle": 2026,
+   "employer": "ANTHROPIC, PBC",
+   "total": 2000.0
+  },
+  {
+   "committee_id": "C00179408",
+   "count": 1,
+   "cycle": 2026,
+   "employer": "ANTHROPIC PBC",
+   "total": 8500.0
+  },
+  {
+   "committee_id": "C00487207",
+   "count": 5,
+   "cycle": 2026,
+   "employer": "ANTHROPIC",
+   "total": 60000.0
+  },
+  {
+   "committee_id": "C00919985",
+   "count": 6,
+   "cycle": 2026,
+   "employer": "ANTHROPIC",
+   "total": 11279.49
+  },
+  {
+   "committee_id": "C00750307",
+   "count": 2,
+   "cycle": 2026,
+   "employer": "ANTHROPIC",
+   "total": 10000.0
+  },
+  {
+   "committee_id": "C00797175",
+   "count": 4,
+   "cycle": 2026,
+   "employer": "ANTHROPIC",
+   "total": 10500.0
+  },
+  {
+   "committee_id": "C00104471",
+   "count": 3,
+   "cycle": 2026,
+   "employer": "ANTHROPIC PBC",
+   "total": 30000.0
+  },
+  {
+   "committee_id": "C00821058",
+   "count": 1,
+   "cycle": 2026,
+   "employer": "ANTHROPIC PBC",
+   "total": 5000.0
+  },
+  {
+   "committee_id": "C00933366",
+   "count": 4,
+   "cycle": 2026,
+   "employer": "ANTHROPIC",
+   "total": 8123.93
+  },
+  {
+   "committee_id": "C00812602",
+   "count": 1,
+   "cycle": 2026,
+   "employer": "ANTHROPIC PBC",
+   "total": 10000.0
+  },
+  {
+   "committee_id": "C00665638",
+   "count": 1,
+   "cycle": 2026,
+   "employer": "ANTHROPIC",
+   "total": 1857.15
+  },
+  {
+   "committee_id": "C00401224",
+   "count": 5,
+   "cycle": 2026,
+   "employer": "ANTHROPIC, PBC",
+   "total": 449.99
+  },
+  {
+   "committee_id": "C00178038",
+   "count": 1,
+   "cycle": 2026,
+   "employer": "ANTHROPIC PBC",
+   "total": 3000.0
+  },
+  {
+   "committee_id": "C00543983",
+   "count": 1,
+   "cycle": 2026,
+   "employer": "ANTHROPIC",
+   "total": 3500.0
+  },
+  {
+   "committee_id": "C00806174",
+   "count": 2,
+   "cycle": 2026,
+   "employer": "ANTHROPIC",
+   "total": 7000.0
+  },
+  {
+   "committee_id": "C00789164",
+   "count": 1,
+   "cycle": 2026,
+   "employer": "ANTHROPIC",
+   "total": 5000.0
+  },
+  {
+   "committee_id": "C00606939",
+   "count": 2,
+   "cycle": 2026,
+   "employer": "ANTHROPIC PBC",
+   "total": 7000.0
+  },
+  {
+   "committee_id": "C00918151",
+   "count": 2,
+   "cycle": 2026,
+   "employer": "ANTHROPIC",
+   "total": 4012.82
+  },
+  {
+   "committee_id": "C00609255",
+   "count": 3,
+   "cycle": 2026,
+   "employer": "ANTHROPIC",
+   "total": 51000.0
+  },
+  {
+   "committee_id": "C00401224",
+   "count": 8,
+   "cycle": 2026,
+   "employer": "ANTHROPIC PBC",
+   "total": 496.0
+  },
+  {
+   "committee_id": "C00806174",
+   "count": 1,
+   "cycle": 2026,
+   "employer": "ANTHROPIC PBC",
+   "total": 2500.0
+  },
+  {
+   "committee_id": "C00719294",
+   "count": 1,
+   "cycle": 2026,
+   "employer": "ANTHROPIC PBC",
+   "total": 500.0
+  },
+  {
+   "committee_id": "C00191247",
+   "count": 1,
+   "cycle": 2026,
+   "employer": "ANTHROPIC",
+   "total": 1111.11
+  },
+  {
+   "committee_id": "C00864207",
+   "count": 1,
+   "cycle": 2026,
+   "employer": "ANTHROPIC PBC",
+   "total": 3500.0
+  },
+  {
+   "committee_id": "C00897751",
+   "count": 2,
+   "cycle": 2026,
+   "employer": "ANTHROPIC PBC",
+   "total": 7000.0
+  },
+  {
+   "committee_id": "C00401224",
+   "count": 218,
+   "cycle": 2026,
+   "employer": "ANTHROPIC",
+   "total": 11325.57
+  },
+  {
+   "committee_id": "C00720078",
+   "count": 5,
+   "cycle": 2026,
+   "employer": "ANTHROPIC PBC",
+   "total": 7787.12
+  },
+  {
+   "committee_id": "C00607416",
+   "count": 1,
+   "cycle": 2026,
+   "employer": "ANTHROPIC",
+   "total": 500.0
+  },
+  {
+   "committee_id": "C00433060",
+   "count": 1,
+   "cycle": 2026,
+   "employer": "ANTHROPIC",
+   "total": 5000.0
+  },
+  {
+   "committee_id": "C00343574",
+   "count": 2,
+   "cycle": 2026,
+   "employer": "ANTHROPIC PBC",
+   "total": 10000.0
+  },
+  {
+   "committee_id": "C00902684",
+   "count": 1,
+   "cycle": 2026,
+   "employer": "ANTHROPIC",
+   "total": 3500.0
+  },
+  {
+   "committee_id": "C00614776",
+   "count": 4,
+   "cycle": 2026,
+   "employer": "ANTHROPIC",
+   "total": 14000.0
+  },
+  {
+   "committee_id": "C00475392",
+   "count": 2,
+   "cycle": 2026,
+   "employer": "ANTHROPIC PBC",
+   "total": 7000.0
+  },
+  {
+   "committee_id": "C00532465",
+   "count": 5,
+   "cycle": 2026,
+   "employer": "ANTHROPIC PBC",
+   "total": 17500.0
+  },
+  {
+   "committee_id": "C00475392",
+   "count": 1,
+   "cycle": 2026,
+   "employer": "ANTHROPIC",
+   "total": 3000.0
+  },
+  {
+   "committee_id": "C00793760",
+   "count": 1,
+   "cycle": 2026,
+   "employer": "ANTHROPIC",
+   "total": 2500.0
+  },
+  {
+   "committee_id": "C00696526",
+   "count": 2,
+   "cycle": 2026,
+   "employer": "ANTHROPIC PBC",
+   "total": 7000.0
+  },
+  {
+   "committee_id": "C00903948",
+   "count": 3,
+   "cycle": 2026,
+   "employer": "ANTHROPIC",
+   "total": 4512.82
+  },
+  {
+   "committee_id": "C00957308",
+   "count": 1,
+   "cycle": 2026,
+   "employer": "ANTHROPIC",
+   "total": 3500.0
+  },
+  {
+   "committee_id": "C00932822",
+   "count": 2,
+   "cycle": 2026,
+   "employer": "ANTHROPIC",
+   "total": 4611.11
+  },
+  {
+   "committee_id": "C00413914",
+   "count": 4,
+   "cycle": 2026,
+   "employer": "ANTHROPIC PBC",
+   "total": 14000.0
+  },
+  {
+   "committee_id": "C00238907",
+   "count": 6,
+   "cycle": 2026,
+   "employer": "ANTHROPIC PBC",
+   "total": 20500.0
+  },
+  {
+   "committee_id": "C00800276",
+   "count": 5,
+   "cycle": 2026,
+   "employer": "ANTHROPIC",
+   "total": 14111.11
+  },
+  {
+   "committee_id": "C00912899",
+   "count": 1,
+   "cycle": 2026,
+   "employer": "ANTHROPIC",
+   "total": 3500.0
+  },
+  {
+   "committee_id": "C00878454",
+   "count": 2,
+   "cycle": 2026,
+   "employer": "ANTHROPIC PBC",
+   "total": 7000.0
+  },
+  {
+   "committee_id": "C00834028",
+   "count": 1,
+   "cycle": 2026,
+   "employer": "ANTHROPIC",
+   "total": 3500.0
+  },
+  {
+   "committee_id": "C00614776",
+   "count": 4,
+   "cycle": 2026,
+   "employer": "ANTHROPIC PBC",
+   "total": 14000.0
+  },
+  {
+   "committee_id": "C00878454",
+   "count": 6,
+   "cycle": 2026,
+   "employer": "ANTHROPIC",
+   "total": 19500.0
+  },
+  {
+   "committee_id": "C00441014",
+   "count": 2,
+   "cycle": 2026,
+   "employer": "ANTHROPIC",
+   "total": 7000.0
+  },
+  {
+   "committee_id": "C00532465",
+   "count": 20,
+   "cycle": 2026,
+   "employer": "ANTHROPIC",
+   "total": 64100.0
+  },
+  {
+   "committee_id": "C00434563",
+   "count": 1,
+   "cycle": 2026,
+   "employer": "ANTHROPIC PBC",
+   "total": 2500.0
+  },
+  {
+   "committee_id": "C00842765",
+   "count": 10,
+   "cycle": 2026,
+   "employer": "ANTHROPIC",
+   "total": 35000.0
+  },
+  {
+   "committee_id": "C00911941",
+   "count": 1,
+   "cycle": 2026,
+   "employer": "ANTHROPIC, PBC",
+   "total": 3500.0
+  },
+  {
+   "committee_id": "C00367862",
+   "count": 9,
+   "cycle": 2026,
+   "employer": "ANTHROPIC",
+   "total": 31500.0
+  },
+  {
+   "committee_id": "C00367862",
+   "count": 1,
+   "cycle": 2026,
+   "employer": "ANTHROPIC, MACHINE LEARNING",
+   "total": 3500.0
+  },
+  {
+   "committee_id": "C00257642",
+   "count": 2,
+   "cycle": 2026,
+   "employer": "ANTHROPIC PBC",
+   "total": 7000.0
+  },
+  {
+   "committee_id": "C00834028",
+   "count": 2,
+   "cycle": 2026,
+   "employer": "ANTHROPIC PBC",
+   "total": 7000.0
+  },
+  {
+   "committee_id": "C00459297",
+   "count": 8,
+   "cycle": 2026,
+   "employer": "ANTHROPIC",
+   "total": 28000.0
+  },
+  {
+   "committee_id": "C00409581",
+   "count": 2,
+   "cycle": 2026,
+   "employer": "ANTHROPIC",
+   "total": 7000.0
+  },
+  {
+   "committee_id": "C00916452",
+   "count": 6,
+   "cycle": 2026,
+   "employer": "ANTHROPIC",
+   "total": 15123.93
+  },
+  {
+   "committee_id": "C00696526",
+   "count": 2,
+   "cycle": 2026,
+   "employer": "ANTHROPIC",
+   "total": 7000.0
+  },
+  {
+   "committee_id": "C00902668",
+   "count": 3,
+   "cycle": 2026,
+   "employer": "ANTHROPIC PBC",
+   "total": 7250.0
+  },
+  {
+   "committee_id": "C00566562",
+   "count": 1,
+   "cycle": 2026,
+   "employer": "ANTHROPIC",
+   "total": 5000.0
+  },
+  {
+   "committee_id": "C00532465",
+   "count": 1,
+   "cycle": 2026,
+   "employer": "ANTHROPIC, PBC",
+   "total": 3500.0
+  },
+  {
+   "committee_id": "C00930123",
+   "count": 5,
+   "cycle": 2026,
+   "employer": "ANTHROPIC PBC",
+   "total": 4300.0
+  },
+  {
+   "committee_id": "C00469023",
+   "count": 1,
+   "cycle": 2026,
+   "employer": "ANTHROPIC",
+   "total": 7000.0
+  },
+  {
+   "committee_id": "C00238907",
+   "count": 8,
+   "cycle": 2026,
+   "employer": "ANTHROPIC",
+   "total": 26500.0
+  },
+  {
+   "committee_id": "C00930123",
+   "count": 10,
+   "cycle": 2026,
+   "employer": "ANTHROPIC",
+   "total": 35000.0
+  },
+  {
+   "committee_id": "C00911941",
+   "count": 1,
+   "cycle": 2026,
+   "employer": "ANTHROPIC",
+   "total": 3500.0
+  },
+  {
+   "committee_id": "C00902668",
+   "count": 4,
+   "cycle": 2026,
+   "employer": "ANTHROPIC",
+   "total": 14000.0
+  },
+  {
+   "committee_id": "C00413914",
+   "count": 6,
+   "cycle": 2026,
+   "employer": "ANTHROPIC",
+   "total": 21000.0
+  },
+  {
+   "committee_id": "C00903252",
+   "count": 1,
+   "cycle": 2026,
+   "employer": "ANTHROPIC PBC",
+   "total": 3500.0
+  },
+  {
+   "committee_id": "C00571703",
+   "count": 1,
+   "cycle": 2026,
+   "employer": "ANTHROPIC",
+   "total": 250000.0
+  },
+  {
+   "committee_id": "C00524314",
+   "count": 2,
+   "cycle": 2026,
+   "employer": "ANTHROPIC PBC",
+   "total": 10000.0
+  },
+  {
+   "committee_id": "C00510164",
+   "count": 2,
+   "cycle": 2026,
+   "employer": "ANTHROPIC",
+   "total": 5357.14
+  },
+  {
+   "committee_id": "C00257642",
+   "count": 11,
+   "cycle": 2026,
+   "employer": "ANTHROPIC",
+   "total": 37500.0
+  },
+  {
+   "committee_id": "C00510461",
+   "count": 1,
+   "cycle": 2026,
+   "employer": "ANTHROPIC PBC",
+   "total": 3000.0
+  },
+  {
+   "committee_id": "C00763649",
+   "count": 5,
+   "cycle": 2026,
+   "employer": "ANTHROPIC",
+   "total": 15500.0
+  },
+  {
+   "committee_id": "C00815415",
+   "count": 4,
+   "cycle": 2026,
+   "employer": "ANTHROPIC",
+   "total": 12357.14
+  },
+  {
+   "committee_id": "C00851980",
+   "count": 12,
+   "cycle": 2026,
+   "employer": "ANTHROPIC",
+   "total": 35400.0
+  },
+  {
+   "committee_id": "C00592089",
+   "count": 4,
+   "cycle": 2026,
+   "employer": "ANTHROPIC",
+   "total": 12330.58
+  },
+  {
+   "committee_id": "C00913301",
+   "count": 1,
+   "cycle": 2026,
+   "employer": "ANTHROPIC",
+   "total": 25.0
+  },
+  {
+   "committee_id": "C00793976",
+   "count": 3,
+   "cycle": 2026,
+   "employer": "ANTHROPIC",
+   "total": 10500.0
+  },
+  {
+   "committee_id": "C00840165",
+   "count": 1,
+   "cycle": 2026,
+   "employer": "ANTHROPIC",
+   "total": 2500.0
+  },
+  {
+   "committee_id": "C00510461",
+   "count": 2,
+   "cycle": 2026,
+   "employer": "ANTHROPIC",
+   "total": 6500.0
+  },
+  {
+   "committee_id": "C00434191",
+   "count": 5,
+   "cycle": 2026,
+   "employer": "ANTHROPIC",
+   "total": 14000.0
+  },
+  {
+   "committee_id": "C00851980",
+   "count": 3,
+   "cycle": 2026,
+   "employer": "ANTHROPIC PBC",
+   "total": 10300.0
+  },
+  {
+   "committee_id": "C00551275",
+   "count": 4,
+   "cycle": 2026,
+   "employer": "ANTHROPIC",
+   "total": 14000.0
+  },
+  {
+   "committee_id": "C00904458",
+   "count": 9,
+   "cycle": 2026,
+   "employer": "ANTHROPIC",
+   "total": 21000.0
+  },
+  {
+   "committee_id": "C00853473",
+   "count": 2,
+   "cycle": 2026,
+   "employer": "ANTHROPIC",
+   "total": 4012.82
+  },
+  {
+   "committee_id": "C00859892",
+   "count": 1,
+   "cycle": 2026,
+   "employer": "ANTHROPIC PBC",
+   "total": 7000.0
+  },
+  {
+   "committee_id": "C00812602",
+   "count": 2,
+   "cycle": 2026,
+   "employer": "ANTHROPIC",
+   "total": 20000.0
+  },
+  {
+   "committee_id": "C00942581",
+   "count": 1,
+   "cycle": 2026,
+   "employer": "ANTHROPIC",
+   "total": 3500.0
+  },
+  {
+   "committee_id": "C00897751",
+   "count": 16,
+   "cycle": 2026,
+   "employer": "ANTHROPIC",
+   "total": 53500.0
+  },
+  {
+   "committee_id": "C00955609",
+   "count": 2,
+   "cycle": 2026,
+   "employer": "ANTHROPIC PBC",
+   "total": 7000.0
+  },
+  {
+   "committee_id": "C00721449",
+   "count": 4,
+   "cycle": 2026,
+   "employer": "ANTHROPIC",
+   "total": 10750.0
+  },
+  {
+   "committee_id": "C00832147",
+   "count": 1,
+   "cycle": 2026,
+   "employer": "ANTHROPIC PBC",
+   "total": 5000.0
+  },
+  {
+   "committee_id": "C00918391",
+   "count": 3,
+   "cycle": 2026,
+   "employer": "ANTHROPIC",
+   "total": 7512.82
+  },
+  {
+   "committee_id": "C00919985",
+   "count": 1,
+   "cycle": 2026,
+   "employer": "ANTHROPIC, PBC",
+   "total": 3500.0
+  },
+  {
+   "committee_id": "C00708636",
+   "count": 1,
+   "cycle": 2026,
+   "employer": "ANTHROPIC",
+   "total": 5000.0
+  },
+  {
+   "committee_id": "C00765198",
+   "count": 1,
+   "cycle": 2026,
+   "employer": "ANTHROPIC PBC",
+   "total": 5000.0
+  },
+  {
+   "committee_id": "C00858688",
+   "count": 4,
+   "cycle": 2026,
+   "employer": "ANTHROPIC PBC",
+   "total": 14000.0
+  },
+  {
+   "committee_id": "C00928390",
+   "count": 2,
+   "cycle": 2026,
+   "employer": "ANTHROPIC",
+   "total": 105000.0
+  },
+  {
+   "committee_id": "C00897165",
+   "count": 6,
+   "cycle": 2026,
+   "employer": "ANTHROPIC",
+   "total": 16012.82
+  },
+  {
+   "committee_id": "C00001305",
+   "count": 2,
+   "cycle": 2026,
+   "employer": "ANTHROPIC",
+   "total": 1000.0
+  },
+  {
+   "committee_id": "C00558825",
+   "count": 2,
+   "cycle": 2026,
+   "employer": "ANTHROPIC",
+   "total": 6000.0
+  },
+  {
+   "committee_id": "C00663609",
+   "count": 1,
+   "cycle": 2026,
+   "employer": "ANTHROPIC PBC",
+   "total": 5000.0
+  },
+  {
+   "committee_id": "C00556506",
+   "count": 12,
+   "cycle": 2026,
+   "employer": "ANTHROPIC",
+   "total": 37000.0
+  },
+  {
+   "committee_id": "C00548818",
+   "count": 2,
+   "cycle": 2026,
+   "employer": "ANTHROPIC PBC",
+   "total": 50000.0
+  },
+  {
+   "committee_id": "C00766790",
+   "count": 3,
+   "cycle": 2026,
+   "employer": "ANTHROPIC",
+   "total": 28000.0
+  },
+  {
+   "committee_id": "C00326801",
+   "count": 1,
+   "cycle": 2026,
+   "employer": "ANTHROPIC",
+   "total": 2500.0
+  },
+  {
+   "committee_id": "C00766790",
+   "count": 1,
+   "cycle": 2026,
+   "employer": "ANTHROPIC PBC",
+   "total": 7000.0
+  },
+  {
+   "committee_id": "C00720078",
+   "count": 10,
+   "cycle": 2026,
+   "employer": "ANTHROPIC",
+   "total": 28000.0
+  },
+  {
+   "committee_id": "C00820787",
+   "count": 3,
+   "cycle": 2026,
+   "employer": "ANTHROPIC",
+   "total": 15000.0
+  },
+  {
+   "committee_id": "C00915645",
+   "count": 10,
+   "cycle": 2026,
+   "employer": "ANTHROPIC",
+   "total": 35000.0
+  },
+  {
+   "committee_id": "C00016899",
+   "count": 2,
+   "cycle": 2026,
+   "employer": "ANTHROPIC",
+   "total": 11500.0
+  },
+  {
+   "committee_id": "C00540732",
+   "count": 12,
+   "cycle": 2026,
+   "employer": "ANTHROPIC",
+   "total": 41500.0
+  },
+  {
+   "committee_id": "C00540732",
+   "count": 2,
+   "cycle": 2026,
+   "employer": "ANTHROPIC PBC",
+   "total": 7000.0
+  },
+  {
+   "committee_id": "C00379479",
+   "count": 1,
+   "cycle": 2026,
+   "employer": "ANTHROPIC PBC",
+   "total": 5000.0
+  },
+  {
+   "committee_id": "C00721449",
+   "count": 4,
+   "cycle": 2026,
+   "employer": "ANTHROPIC PBC",
+   "total": 10500.0
+  },
+  {
+   "committee_id": "C00540732",
+   "count": 2,
+   "cycle": 2026,
+   "employer": "ANTHROPIC, PBC",
+   "total": 7000.0
+  },
+  {
+   "committee_id": "C00854471",
+   "count": 3,
+   "cycle": 2026,
+   "employer": "ANTHROPIC",
+   "total": 10500.0
+  },
+  {
+   "committee_id": "C00697441",
+   "count": 5,
+   "cycle": 2026,
+   "employer": "ANTHROPIC",
+   "total": 250.0
+  },
+  {
+   "committee_id": "C00766790",
+   "count": 2,
+   "cycle": 2026,
+   "employer": "ANTHROPIC, PBC",
+   "total": 24000.0
+  },
+  {
+   "committee_id": "C00913491",
+   "count": 1,
+   "cycle": 2026,
+   "employer": "ANTHROPIC",
+   "total": 512.82
+  },
+  {
+   "committee_id": "C00504704",
+   "count": 3,
+   "cycle": 2026,
+   "employer": "ANTHROPIC",
+   "total": 7000.0
+  },
+  {
+   "committee_id": "C00379479",
+   "count": 1,
+   "cycle": 2026,
+   "employer": "ANTHROPIC, PBC",
+   "total": 5000.0
+  },
+  {
+   "committee_id": "C00435099",
+   "count": 1,
+   "cycle": 2026,
+   "employer": "ANTHROPIC",
+   "total": 3500.0
+  },
+  {
+   "committee_id": "C00435099",
+   "count": 3,
+   "cycle": 2026,
+   "employer": "ANTHROPIC PBC",
+   "total": 10500.0
+  },
+  {
+   "committee_id": "C00806620",
+   "count": 3,
+   "cycle": 2026,
+   "employer": "ANTHROPIC",
+   "total": 25500.0
+  },
+  {
+   "committee_id": "C00806620",
+   "count": 1,
+   "cycle": 2026,
+   "employer": "ANTHROPIC PBC",
+   "total": 8500.0
+  },
+  {
+   "committee_id": "C00923706",
+   "count": 2,
+   "cycle": 2026,
+   "employer": "ANTHROPIC, PBC",
+   "total": 7000.0
+  },
+  {
+   "committee_id": "C00923706",
+   "count": 1,
+   "cycle": 2026,
+   "employer": "ANTHROPIC FELLOWS PROGRAM",
+   "total": 3500.0
+  },
+  {
+   "committee_id": "C00802298",
+   "count": 4,
+   "cycle": 2026,
+   "employer": "ANTHROPIC",
+   "total": 10000.0
+  },
+  {
+   "committee_id": "C00547240",
+   "count": 1,
+   "cycle": 2026,
+   "employer": "ANTHROPIC",
+   "total": 250.0
+  },
+  {
+   "committee_id": "C00923706",
+   "count": 62,
+   "cycle": 2026,
+   "employer": "ANTHROPIC",
+   "total": 203500.0
+  },
+  {
+   "committee_id": "C00909804",
+   "count": 1,
+   "cycle": 2026,
+   "employer": "ANTHROPIC",
+   "total": 400.0
+  },
+  {
+   "committee_id": "C00923706",
+   "count": 15,
+   "cycle": 2026,
+   "employer": "ANTHROPIC PBC",
+   "total": 49000.0
+  },
+  {
+   "committee_id": "C00578302",
+   "count": 1,
+   "cycle": 2026,
+   "employer": "ANTHROPIC PBC",
+   "total": 250.0
+  },
+  {
+   "committee_id": "C00896746",
+   "count": 1,
+   "cycle": 2026,
+   "employer": "ANTHROPIC",
+   "total": 13000.0
+  },
+  {
+   "committee_id": "C00693796",
+   "count": 1,
+   "cycle": 2026,
+   "employer": "ANTHROPIC PBC",
+   "total": 1500.0
+  },
+  {
+   "committee_id": "C00693796",
+   "count": 1,
+   "cycle": 2026,
+   "employer": "ANTHROPIC",
+   "total": 5000.0
+  },
+  {
+   "committee_id": "C00564187",
+   "count": 2,
+   "cycle": 2026,
+   "employer": "ANTHROPIC",
+   "total": 10000.0
+  },
+  {
+   "committee_id": "C00440362",
+   "count": 1,
+   "cycle": 2026,
+   "employer": "ANTHROPIC",
+   "total": 3500.0
+  },
+  {
+   "committee_id": "C00380675",
+   "count": 1,
+   "cycle": 2026,
+   "employer": "ANTHROPIC PBC",
+   "total": 5000.0
+  },
+  {
+   "committee_id": "C00765727",
+   "count": 3,
+   "cycle": 2026,
+   "employer": "ANTHROPIC",
+   "total": 15000.0
+  },
+  {
+   "committee_id": "C00922377",
+   "count": 3,
+   "cycle": 2026,
+   "employer": "ANTHROPIC",
+   "total": 7512.82
+  },
+  {
+   "committee_id": "C00692715",
+   "count": 1,
+   "cycle": 2026,
+   "employer": "ANTHROPIC",
+   "total": 5000.0
+  },
+  {
+   "committee_id": "C00817379",
+   "count": 3,
+   "cycle": 2026,
+   "employer": "ANTHROPIC",
+   "total": 25500.0
+  },
+  {
+   "committee_id": "C00487207",
+   "count": 2,
+   "cycle": 2026,
+   "employer": "ANTHROPIC PBC",
+   "total": 24000.0
+  },
+  {
+   "committee_id": "C00772228",
+   "count": 5,
+   "cycle": 2026,
+   "employer": "ANTHROPIC",
+   "total": 40000.0
+  },
+  {
+   "committee_id": "C00898825",
+   "count": 1,
+   "cycle": 2026,
+   "employer": "ANTHROPIC PBC",
+   "total": 8500.0
+  },
+  {
+   "committee_id": "C00439521",
+   "count": 2,
+   "cycle": 2026,
+   "employer": "ANTHROPIC",
+   "total": 10000.0
+  },
+  {
+   "committee_id": "C00913574",
+   "count": 4,
+   "cycle": 2026,
+   "employer": "ANTHROPIC",
+   "total": 6250.0
+  },
+  {
+   "committee_id": "C00915140",
+   "count": 5,
+   "cycle": 2026,
+   "employer": "ANTHROPIC",
+   "total": 41500.0
+  },
+  {
+   "committee_id": "C00782698",
+   "count": 1,
+   "cycle": 2026,
+   "employer": "ANTHROPIC",
+   "total": 2000.0
+  },
+  {
+   "committee_id": "C00898825",
+   "count": 5,
+   "cycle": 2026,
+   "employer": "ANTHROPIC",
+   "total": 42500.0
+  },
+  {
+   "committee_id": "C00955807",
+   "count": 1,
+   "cycle": 2026,
+   "employer": "ANTHROPIC PBC",
+   "total": 12000.0
+  },
+  {
+   "committee_id": "C00772228",
+   "count": 1,
+   "cycle": 2026,
+   "employer": "ANTHROPIC PBC",
+   "total": 10000.0
+  },
+  {
+   "committee_id": "C00838649",
+   "count": 1,
+   "cycle": 2026,
+   "employer": "ANTHROPIC",
+   "total": 5000.0
+  },
+  {
+   "committee_id": "C00673715",
+   "count": 2,
+   "cycle": 2026,
+   "employer": "ANTHROPIC",
+   "total": 100000.0
+  },
+  {
+   "committee_id": "C00732826",
+   "count": 4,
+   "cycle": 2026,
+   "employer": "ANTHROPIC",
+   "total": 14000.0
+  },
+  {
+   "committee_id": "C00955807",
+   "count": 3,
+   "cycle": 2026,
+   "employer": "ANTHROPIC",
+   "total": 24000.0
+  },
+  {
+   "committee_id": "C00550970",
+   "count": 3,
+   "cycle": 2026,
+   "employer": "ANTHROPIC",
+   "total": 15000.0
+  },
+  {
+   "committee_id": "C00926303",
+   "count": 3,
+   "cycle": 2026,
+   "employer": "ANTHROPIC",
+   "total": 4412.82
+  },
+  {
+   "committee_id": "C00771238",
+   "count": 1,
+   "cycle": 2026,
+   "employer": "ANTHROPIC PBC",
+   "total": 5000.0
+  },
+  {
+   "committee_id": "C00817338",
+   "count": 3,
+   "cycle": 2026,
+   "employer": "ANTHROPIC",
+   "total": 13500.0
+  },
+  {
+   "committee_id": "C00750919",
+   "count": 2,
+   "cycle": 2026,
+   "employer": "ANTHROPIC PBC",
+   "total": 27000.0
+  },
+  {
+   "committee_id": "C00750919",
+   "count": 16,
+   "cycle": 2026,
+   "employer": "ANTHROPIC",
+   "total": 185999.0
+  },
+  {
+   "committee_id": "C00592659",
+   "count": 1,
+   "cycle": 2026,
+   "employer": "ANTHROPIC",
+   "total": 3500.0
+  },
+  {
+   "committee_id": "C00894220",
+   "count": 3,
+   "cycle": 2026,
+   "employer": "ANTHROPIC PBC",
+   "total": 15000.0
+  },
+  {
+   "committee_id": "C00655613",
+   "count": 1,
+   "cycle": 2026,
+   "employer": "ANTHROPIC",
+   "total": 2500.0
+  },
+  {
+   "committee_id": "C00896225",
+   "count": 2,
+   "cycle": 2026,
+   "employer": "ANTHROPIC",
+   "total": 7000.0
+  },
+  {
+   "committee_id": "C00916296",
+   "count": 1,
+   "cycle": 2026,
+   "employer": "ANTHROPIC",
+   "total": 17000.0
+  },
+  {
+   "committee_id": "C00768762",
+   "count": 2,
+   "cycle": 2026,
+   "employer": "ANTHROPIC PBC",
+   "total": 24000.0
+  },
+  {
+   "committee_id": "C00494112",
+   "count": 3,
+   "cycle": 2026,
+   "employer": "ANTHROPIC",
+   "total": 15000.0
+  },
+  {
+   "committee_id": "C00833319",
+   "count": 1,
+   "cycle": 2026,
+   "employer": "ANTHROPIC PBC",
+   "total": 8500.0
+  },
+  {
+   "committee_id": "C00842369",
+   "count": 1,
+   "cycle": 2026,
+   "employer": "ANTHROPIC",
+   "total": 8000.0
+  },
+  {
+   "committee_id": "C00509729",
+   "count": 1,
+   "cycle": 2026,
+   "employer": "ANTHROPIC",
+   "total": 3500.0
+  },
+  {
+   "committee_id": "C00901348",
+   "count": 2,
+   "cycle": 2026,
+   "employer": "ANTHROPIC",
+   "total": 1623.93
+  },
+  {
+   "committee_id": "C00436386",
+   "count": 2,
+   "cycle": 2026,
+   "employer": "ANTHROPIC",
+   "total": 7000.0
+  },
+  {
+   "committee_id": "C00842369",
+   "count": 2,
+   "cycle": 2026,
+   "employer": "ANTHROPIC PBC",
+   "total": 17000.0
+  },
+  {
+   "committee_id": "C00624049",
+   "count": 1,
+   "cycle": 2026,
+   "employer": "ANTHROPIC PBC",
+   "total": 8500.0
+  },
+  {
+   "committee_id": "C00308676",
+   "count": 4,
+   "cycle": 2026,
+   "employer": "ANTHROPIC PBC",
+   "total": 14000.0
+  },
+  {
+   "committee_id": "C00461822",
+   "count": 1,
+   "cycle": 2026,
+   "employer": "ANTHROPIC",
+   "total": 3500.0
+  },
+  {
+   "committee_id": "C00468314",
+   "count": 10,
+   "cycle": 2026,
+   "employer": "ANTHROPIC",
+   "total": 741.68
+  },
+  {
+   "committee_id": "C00764373",
+   "count": 1,
+   "cycle": 2026,
+   "employer": "ANTHROPIC",
+   "total": 7000.0
+  },
+  {
+   "committee_id": "C00458315",
+   "count": 6,
+   "cycle": 2026,
+   "employer": "ANTHROPIC",
+   "total": 20000.0
+  },
+  {
+   "committee_id": "C00616268",
+   "count": 3,
+   "cycle": 2026,
+   "employer": "ANTHROPIC",
+   "total": 30000.0
+  },
+  {
+   "committee_id": "C00624049",
+   "count": 2,
+   "cycle": 2026,
+   "employer": "ANTHROPIC",
+   "total": 17000.0
+  },
+  {
+   "committee_id": "C00308676",
+   "count": 2,
+   "cycle": 2026,
+   "employer": "ANTHROPIC",
+   "total": 5000.0
+  },
+  {
+   "committee_id": "C00929828",
+   "count": 1,
+   "cycle": 2026,
+   "employer": "ANTHROPIC",
+   "total": 5000.0
+  },
+  {
+   "committee_id": "C00907923",
+   "count": 7,
+   "cycle": 2026,
+   "employer": "ANTHROPIC",
+   "total": 21000.0
+  },
+  {
+   "committee_id": "C00907923",
+   "count": 2,
+   "cycle": 2026,
+   "employer": "ANTHROPIC PBC",
+   "total": 7000.0
+  },
+  {
+   "committee_id": "C00909283",
+   "count": 13,
+   "cycle": 2026,
+   "employer": "ANTHROPIC PBC",
+   "total": 45500.0
+  },
+  {
+   "committee_id": "C00558213",
+   "count": 4,
+   "cycle": 2026,
+   "employer": "ANTHROPIC PBC",
+   "total": 14000.0
+  },
+  {
+   "committee_id": "C00909283",
+   "count": 5,
+   "cycle": 2026,
+   "employer": "ANTHROPIC, PBC",
+   "total": 14000.0
+  },
+  {
+   "committee_id": "C00774703",
+   "count": 6,
+   "cycle": 2026,
+   "employer": "ANTHROPIC",
+   "total": 58500.0
+  },
+  {
+   "committee_id": "C00878702",
+   "count": 2,
+   "cycle": 2026,
+   "employer": "ANTHROPIC",
+   "total": 20000.0
+  },
+  {
+   "committee_id": "C00909283",
+   "count": 49,
+   "cycle": 2026,
+   "employer": "ANTHROPIC",
+   "total": 144299.0
+  },
+  {
+   "committee_id": "C00774703",
+   "count": 1,
+   "cycle": 2026,
+   "employer": "ANTHROPIC PBC",
+   "total": 9000.0
+  },
+  {
+   "committee_id": "C00832949",
+   "count": 10,
+   "cycle": 2026,
+   "employer": "ANTHROPIC",
+   "total": 100000.0
+  },
+  {
+   "committee_id": "C00955781",
+   "count": 2,
+   "cycle": 2026,
+   "employer": "ANTHROPIC",
+   "total": 10000.0
+  },
+  {
+   "committee_id": "C00838896",
+   "count": 2,
+   "cycle": 2026,
+   "employer": "ANTHROPIC",
+   "total": 25000.0
+  },
+  {
+   "committee_id": "C00786822",
+   "count": 5,
+   "cycle": 2026,
+   "employer": "ANTHROPIC",
+   "total": 17500.0
+  },
+  {
+   "committee_id": "C00728667",
+   "count": 4,
+   "cycle": 2026,
+   "employer": "ANTHROPIC",
+   "total": 16000.0
+  },
+  {
+   "committee_id": "C00010603",
+   "count": 12,
+   "cycle": 2026,
+   "employer": "ANTHROPIC",
+   "total": 1200.0
+  },
+  {
+   "committee_id": "C00896092",
+   "count": 1,
+   "cycle": 2026,
+   "employer": "ANTHROPIC PBC",
+   "total": 5000.0
+  },
+  {
+   "committee_id": "C00592154",
+   "count": 1,
+   "cycle": 2026,
+   "employer": "ANTHROPIC",
+   "total": 3500.0
+  },
+  {
+   "committee_id": "C00833319",
+   "count": 2,
+   "cycle": 2026,
+   "employer": "ANTHROPIC, PBC",
+   "total": 16500.0
+  },
+  {
+   "committee_id": "C00838896",
+   "count": 1,
+   "cycle": 2026,
+   "employer": "ANTHROPIC PBC",
+   "total": 25000.0
+  },
+  {
+   "committee_id": "C00773416",
+   "count": 4,
+   "cycle": 2026,
+   "employer": "ANTHROPIC",
+   "total": 30000.0
+  },
+  {
+   "committee_id": "C00931717",
+   "count": 4,
+   "cycle": 2026,
+   "employer": "ANTHROPIC",
+   "total": 34000.0
+  },
+  {
+   "committee_id": "C00716720",
+   "count": 4,
+   "cycle": 2026,
+   "employer": "ANTHROPIC PBC",
+   "total": 14000.0
+  },
+  {
+   "committee_id": "C00787317",
+   "count": 1,
+   "cycle": 2026,
+   "employer": "ANTHROPIC PBC",
+   "total": 5000.0
+  },
+  {
+   "committee_id": "C00832501",
+   "count": 1,
+   "cycle": 2026,
+   "employer": "ANTHROPIC PBC",
+   "total": 5000.0
+  },
+  {
+   "committee_id": "C00785816",
+   "count": 1,
+   "cycle": 2026,
+   "employer": "ANTHROPIC PBC",
+   "total": 5000.0
+  },
+  {
+   "committee_id": "C00816611",
+   "count": 3,
+   "cycle": 2026,
+   "employer": "ANTHROPIC",
+   "total": 15500.0
+  },
+  {
+   "committee_id": "C00830182",
+   "count": 1,
+   "cycle": 2026,
+   "employer": "ANTHROPIC PBC",
+   "total": 5000.0
+  },
+  {
+   "committee_id": "C00896092",
+   "count": 5,
+   "cycle": 2026,
+   "employer": "ANTHROPIC",
+   "total": 25000.0
+  },
+  {
+   "committee_id": "C00436022",
+   "count": 1,
+   "cycle": 2026,
+   "employer": "ANTHROPIC",
+   "total": 5000.0
+  },
+  {
+   "committee_id": "C00839886",
+   "count": 1,
+   "cycle": 2026,
+   "employer": "ANTHROPIC PBC",
+   "total": 5000.0
+  },
+  {
+   "committee_id": "C00451583",
+   "count": 4,
+   "cycle": 2026,
+   "employer": "ANTHROPIC PBC",
+   "total": 20000.0
+  },
+  {
+   "committee_id": "C00583161",
+   "count": 2,
+   "cycle": 2026,
+   "employer": "ANTHROPIC",
+   "total": 17000.0
+  },
+  {
+   "committee_id": "C00867978",
+   "count": 2,
+   "cycle": 2026,
+   "employer": "ANTHROPIC PBC",
+   "total": 10000.0
+  },
+  {
+   "committee_id": "C00888388",
+   "count": 3,
+   "cycle": 2026,
+   "employer": "ANTHROPIC",
+   "total": 25780.99
+  },
+  {
+   "committee_id": "C00939488",
+   "count": 1,
+   "cycle": 2026,
+   "employer": "ANTHROPIC PBC",
+   "total": 3500.0
+  },
+  {
+   "committee_id": "C00757344",
+   "count": 1,
+   "cycle": 2026,
+   "employer": "ANTHROPIC PBC",
+   "total": 5000.0
+  },
+  {
+   "committee_id": "C00826230",
+   "count": 2,
+   "cycle": 2026,
+   "employer": "ANTHROPIC",
+   "total": 35000.0
+  },
+  {
+   "committee_id": "C00888388",
+   "count": 2,
+   "cycle": 2026,
+   "employer": "ANTHROPIC PBC",
+   "total": 9500.0
+  },
+  {
+   "committee_id": "C00941526",
+   "count": 1,
+   "cycle": 2026,
+   "employer": "ANTHROPIC",
+   "total": 3500.0
+  },
+  {
+   "committee_id": "C00687582",
+   "count": 5,
+   "cycle": 2026,
+   "employer": "ANTHROPIC",
+   "total": 25000.0
+  },
+  {
+   "committee_id": "C00868091",
+   "count": 2,
+   "cycle": 2026,
+   "employer": "ANTHROPIC",
+   "total": 32000.0
+  },
+  {
+   "committee_id": "C00773903",
+   "count": 4,
+   "cycle": 2026,
+   "employer": "ANTHROPIC",
+   "total": 34000.0
+  },
+  {
+   "committee_id": "C00765552",
+   "count": 1,
+   "cycle": 2026,
+   "employer": "ANTHROPIC",
+   "total": 1500.0
+  },
+  {
+   "committee_id": "C00776526",
+   "count": 1,
+   "cycle": 2026,
+   "employer": "ANTHROPIC PBC",
+   "total": 8500.0
+  },
+  {
+   "committee_id": "C00871152",
+   "count": 8,
+   "cycle": 2026,
+   "employer": "ANTHROPIC",
+   "total": 90913.22
+  },
+  {
+   "committee_id": "C00839886",
+   "count": 1,
+   "cycle": 2026,
+   "employer": "ANTHROPIC",
+   "total": 5000.0
+  },
+  {
+   "committee_id": "C00868117",
+   "count": 2,
+   "cycle": 2026,
+   "employer": "ANTHROPIC PBC",
+   "total": 24000.0
+  },
+  {
+   "committee_id": "C00859058",
+   "count": 4,
+   "cycle": 2026,
+   "employer": "ANTHROPIC",
+   "total": 40330.58
+  },
+  {
+   "committee_id": "C00868117",
+   "count": 3,
+   "cycle": 2026,
+   "employer": "ANTHROPIC",
+   "total": 36000.0
+  },
+  {
+   "committee_id": "C00867978",
+   "count": 3,
+   "cycle": 2026,
+   "employer": "ANTHROPIC",
+   "total": 15000.0
+  },
+  {
+   "committee_id": "C00714527",
+   "count": 1,
+   "cycle": 2026,
+   "employer": "ANTHROPIC",
+   "total": 12000.0
+  },
+  {
+   "committee_id": "C00714501",
+   "count": 1,
+   "cycle": 2026,
+   "employer": "ANTHROPIC",
+   "total": 5000.0
+  },
+  {
+   "committee_id": "C00859058",
+   "count": 1,
+   "cycle": 2026,
+   "employer": "ANTHROPIC PBC",
+   "total": 10000.0
+  },
+  {
+   "committee_id": "C00798025",
+   "count": 1,
+   "cycle": 2026,
+   "employer": "ANTHROPIC PBC",
+   "total": 5000.0
+  },
+  {
+   "committee_id": "C00787317",
+   "count": 6,
+   "cycle": 2026,
+   "employer": "ANTHROPIC",
+   "total": 30000.0
+  },
+  {
+   "committee_id": "C00365270",
+   "count": 1,
+   "cycle": 2026,
+   "employer": "ANTHROPIC PBC",
+   "total": 5000.0
+  },
+  {
+   "committee_id": "C00410092",
+   "count": 1,
+   "cycle": 2026,
+   "employer": "ANTHROPIC",
+   "total": 5000.0
+  },
+  {
+   "committee_id": "C00757344",
+   "count": 1,
+   "cycle": 2026,
+   "employer": "ANTHROPIC",
+   "total": 5000.0
+  },
+  {
+   "committee_id": "C00720029",
+   "count": 2,
+   "cycle": 2026,
+   "employer": "ANTHROPIC",
+   "total": 550.0
+  },
+  {
+   "committee_id": "C00816025",
+   "count": 2,
+   "cycle": 2026,
+   "employer": "ANTHROPIC",
+   "total": 20000.0
+  },
+  {
+   "committee_id": "C00958561",
+   "count": 1,
+   "cycle": 2026,
+   "employer": "ANTHROPIC PBC",
+   "total": 250.0
+  },
+  {
+   "committee_id": "C00798025",
+   "count": 3,
+   "cycle": 2026,
+   "employer": "ANTHROPIC",
+   "total": 15000.0
+  },
+  {
+   "committee_id": "C00832501",
+   "count": 9,
+   "cycle": 2026,
+   "employer": "ANTHROPIC",
+   "total": 43500.0
+  },
+  {
+   "committee_id": "C00776526",
+   "count": 8,
+   "cycle": 2026,
+   "employer": "ANTHROPIC",
+   "total": 66500.0
+  },
+  {
+   "committee_id": "C00816611",
+   "count": 2,
+   "cycle": 2026,
+   "employer": "ANTHROPIC PBC",
+   "total": 14500.0
+  },
+  {
+   "committee_id": "C00921379",
+   "count": 4,
+   "cycle": 2026,
+   "employer": "ANTHROPIC",
+   "total": 7000.0
+  },
+  {
+   "committee_id": "C00787002",
+   "count": 1,
+   "cycle": 2026,
+   "employer": "ANTHROPIC",
+   "total": 5000.0
+  },
+  {
+   "committee_id": "C00900043",
+   "count": 3,
+   "cycle": 2026,
+   "employer": "ANTHROPIC",
+   "total": 36000.0
+  },
+  {
+   "committee_id": "C00652644",
+   "count": 1,
+   "cycle": 2026,
+   "employer": "ANTHROPIC",
+   "total": 500.0
+  },
+  {
+   "committee_id": "C00770297",
+   "count": 2,
+   "cycle": 2026,
+   "employer": "ANTHROPIC",
+   "total": 10000.0
+  },
+  {
+   "committee_id": "C00311639",
+   "count": 4,
+   "cycle": 2026,
+   "employer": "ANTHROPIC",
+   "total": 14000.0
+  },
+  {
+   "committee_id": "C00856955",
+   "count": 1,
+   "cycle": 2026,
+   "employer": "ANTHROPIC",
+   "total": 2500.0
+  },
+  {
+   "committee_id": "C00770255",
+   "count": 1,
+   "cycle": 2026,
+   "employer": "ANTHROPIC",
+   "total": 5000.0
+  },
+  {
+   "committee_id": "C00573709",
+   "count": 1,
+   "cycle": 2026,
+   "employer": "ANTHROPIC PBC",
+   "total": 5000.0
+  },
+  {
+   "committee_id": "C00764126",
+   "count": 2,
+   "cycle": 2026,
+   "employer": "ANTHROPIC",
+   "total": 17000.0
+  },
+  {
+   "committee_id": "C00893776",
+   "count": 1,
+   "cycle": 2026,
+   "employer": "ANTHROPIC",
+   "total": 3500.0
+  },
+  {
+   "committee_id": "C00903815",
+   "count": 3,
+   "cycle": 2026,
+   "employer": "ANTHROPIC PBC",
+   "total": 7000.0
+  },
+  {
+   "committee_id": "C00852012",
+   "count": 6,
+   "cycle": 2026,
+   "employer": "ANTHROPIC",
+   "total": 72800.0
+  },
+  {
+   "committee_id": "C00903815",
+   "count": 10,
+   "cycle": 2026,
+   "employer": "ANTHROPIC",
+   "total": 21625.0
+  },
+  {
+   "committee_id": "C00744599",
+   "count": 6,
+   "cycle": 2026,
+   "employer": "ANTHROPIC",
+   "total": 43000.0
+  },
+  {
+   "committee_id": "C00573709",
+   "count": 2,
+   "cycle": 2026,
+   "employer": "ANTHROPIC",
+   "total": 10000.0
+  },
+  {
+   "committee_id": "C00871368",
+   "count": 1,
+   "cycle": 2026,
+   "employer": "ANTHROPIC PBC",
+   "total": 25000.0
+  },
+  {
+   "committee_id": "C00957589",
+   "count": 1,
+   "cycle": 2026,
+   "employer": "ANTHROPIC",
+   "total": 47800.0
+  },
+  {
+   "committee_id": "C00744599",
+   "count": 2,
+   "cycle": 2026,
+   "employer": "ANTHROPIC PBC",
+   "total": 17000.0
+  },
+  {
+   "committee_id": "C00903690",
+   "count": 5,
+   "cycle": 2026,
+   "employer": "ANTHROPIC PBC",
+   "total": 17500.0
+  },
+  {
+   "committee_id": "C00896332",
+   "count": 1,
+   "cycle": 2026,
+   "employer": "ANTHROPIC PBC",
+   "total": 12000.0
+  },
+  {
+   "committee_id": "C00619486",
+   "count": 4,
+   "cycle": 2026,
+   "employer": "ANTHROPIC",
+   "total": 30500.0
+  },
+  {
+   "committee_id": "C00890137",
+   "count": 1,
+   "cycle": 2026,
+   "employer": "ANTHROPIC PBC",
+   "total": 7000.0
+  },
+  {
+   "committee_id": "C00788448",
+   "count": 1,
+   "cycle": 2026,
+   "employer": "ANTHROPIC",
+   "total": 7000.0
+  },
+  {
+   "committee_id": "C00483487",
+   "count": 4,
+   "cycle": 2026,
+   "employer": "ANTHROPIC",
+   "total": 20000.0
+  },
+  {
+   "committee_id": "C00897918",
+   "count": 5,
+   "cycle": 2026,
+   "employer": "ANTHROPIC PBC",
+   "total": 54500.0
+  },
+  {
+   "committee_id": "C00718866",
+   "count": 23,
+   "cycle": 2026,
+   "employer": "ANTHROPIC",
+   "total": 71500.0
+  },
+  {
+   "committee_id": "C00801431",
+   "count": 2,
+   "cycle": 2026,
+   "employer": "ANTHROPIC",
+   "total": 3000.0
+  },
+  {
+   "committee_id": "C00890137",
+   "count": 4,
+   "cycle": 2026,
+   "employer": "ANTHROPIC",
+   "total": 32500.0
+  },
+  {
+   "committee_id": "C00888156",
+   "count": 1,
+   "cycle": 2026,
+   "employer": "ANTHROPIC PBC",
+   "total": 8500.0
+  },
+  {
+   "committee_id": "C00753913",
+   "count": 1,
+   "cycle": 2026,
+   "employer": "ANTHROPIC",
+   "total": 5000.0
+  },
+  {
+   "committee_id": "C00922799",
+   "count": 5,
+   "cycle": 2026,
+   "employer": "ANTHROPIC",
+   "total": 12012.82
+  },
+  {
+   "committee_id": "C00443689",
+   "count": 6,
+   "cycle": 2026,
+   "employer": "ANTHROPIC",
+   "total": 21000.0
+  },
+  {
+   "committee_id": "C00392928",
+   "count": 1,
+   "cycle": 2026,
+   "employer": "ANTHROPIC PBC",
+   "total": 10000.0
+  },
+  {
+   "committee_id": "C00896332",
+   "count": 3,
+   "cycle": 2026,
+   "employer": "ANTHROPIC",
+   "total": 36000.0
+  },
+  {
+   "committee_id": "C00871368",
+   "count": 2,
+   "cycle": 2026,
+   "employer": "ANTHROPIC",
+   "total": 900000.0
+  },
+  {
+   "committee_id": "C00888156",
+   "count": 3,
+   "cycle": 2026,
+   "employer": "ANTHROPIC",
+   "total": 25500.0
+  },
+  {
+   "committee_id": "C00678839",
+   "count": 1,
+   "cycle": 2026,
+   "employer": "ANTHROPIC",
+   "total": 500.0
+  },
+  {
+   "committee_id": "C00768762",
+   "count": 2,
+   "cycle": 2026,
+   "employer": "ANTHROPIC",
+   "total": 24000.0
+  },
+  {
+   "committee_id": "C00703058",
+   "count": 1,
+   "cycle": 2026,
+   "employer": "ANTHROPIC PBC",
+   "total": 1500.0
+  },
+  {
+   "committee_id": "C00817874",
+   "count": 3,
+   "cycle": 2026,
+   "employer": "ANTHROPIC",
+   "total": 50000.0
+  },
+  {
+   "committee_id": "C00571000",
+   "count": 7,
+   "cycle": 2026,
+   "employer": "ANTHROPIC",
+   "total": 35000.0
+  },
+  {
+   "committee_id": "C00167015",
+   "count": 2,
+   "cycle": 2026,
+   "employer": "ANTHROPIC PBC",
+   "total": 17000.0
+  },
+  {
+   "committee_id": "C00843763",
+   "count": 7,
+   "cycle": 2026,
+   "employer": "ANTHROPIC",
+   "total": 28000.0
+  },
+  {
+   "committee_id": "C00000935",
+   "count": 1,
+   "cycle": 2026,
+   "employer": "ANTHROPIC, PBC",
+   "total": 44300.0
+  },
+  {
+   "committee_id": "C00736975",
+   "count": 2,
+   "cycle": 2026,
+   "employer": "ANTHROPIC",
+   "total": 50000.0
+  },
+  {
+   "committee_id": "C00823997",
+   "count": 1,
+   "cycle": 2026,
+   "employer": "ANTHROPIC",
+   "total": 25000.0
+  },
+  {
+   "committee_id": "C00747840",
+   "count": 1,
+   "cycle": 2026,
+   "employer": "ANTHROPIC PBC",
+   "total": 8000.0
+  },
+  {
+   "committee_id": "C00768408",
+   "count": 1,
+   "cycle": 2026,
+   "employer": "ANTHROPIC PBC",
+   "total": 5000.0
+  },
+  {
+   "committee_id": "C00747840",
+   "count": 2,
+   "cycle": 2026,
+   "employer": "ANTHROPIC",
+   "total": 17000.0
+  },
+  {
+   "committee_id": "C00720011",
+   "count": 3,
+   "cycle": 2026,
+   "employer": "ANTHROPIC",
+   "total": 12000.0
+  },
+  {
+   "committee_id": "C00852012",
+   "count": 1,
+   "cycle": 2026,
+   "employer": "ANTHROPIC PBC",
+   "total": 18200.0
+  },
+  {
+   "committee_id": "C00858373",
+   "count": 2,
+   "cycle": 2026,
+   "employer": "ANTHROPIC PBC",
+   "total": 22000.0
+  },
+  {
+   "committee_id": "C00921528",
+   "count": 2,
+   "cycle": 2026,
+   "employer": "ANTHROPIC",
+   "total": 4012.82
+  },
+  {
+   "committee_id": "C00768408",
+   "count": 6,
+   "cycle": 2026,
+   "employer": "ANTHROPIC",
+   "total": 30000.0
+  },
+  {
+   "committee_id": "C00678854",
+   "count": 3,
+   "cycle": 2026,
+   "employer": "ANTHROPIC PBC",
+   "total": 25000.0
+  },
+  {
+   "committee_id": "C00089243",
+   "count": 6,
+   "cycle": 2026,
+   "employer": "ANTHROPIC",
+   "total": 58000.0
+  },
+  {
+   "committee_id": "C00443689",
+   "count": 1,
+   "cycle": 2026,
+   "employer": "ANTHROPIC PBC",
+   "total": 3500.0
+  },
+  {
+   "committee_id": "C00957274",
+   "count": 1,
+   "cycle": 2026,
+   "employer": "ANTHROPIC",
+   "total": 2000.0
+  },
+  {
+   "committee_id": "C00031054",
+   "count": 3,
+   "cycle": 2026,
+   "employer": "ANTHROPIC",
+   "total": 20000.0
+  },
+  {
+   "committee_id": "C00918029",
+   "count": 2,
+   "cycle": 2026,
+   "employer": "ANTHROPIC",
+   "total": 4012.82
+  },
+  {
+   "committee_id": "C00000935",
+   "count": 3,
+   "cycle": 2026,
+   "employer": "ANTHROPIC PBC",
+   "total": 45000.0
+  },
+  {
+   "committee_id": "C00868091",
+   "count": 1,
+   "cycle": 2026,
+   "employer": "ANTHROPIC PBC",
+   "total": 15000.0
+  },
+  {
+   "committee_id": "C00831669",
+   "count": 3,
+   "cycle": 2026,
+   "employer": "ANTHROPIC, PBC",
+   "total": 24000.0
+  },
+  {
+   "committee_id": "C00089243",
+   "count": 2,
+   "cycle": 2026,
+   "employer": "ANTHROPIC PBC",
+   "total": 20000.0
+  },
+  {
+   "committee_id": "C00678854",
+   "count": 1,
+   "cycle": 2026,
+   "employer": "ANTHROPIC",
+   "total": 7000.0
+  },
+  {
+   "committee_id": "C00703058",
+   "count": 1,
+   "cycle": 2026,
+   "employer": "ANTHROPIC",
+   "total": 1857.15
+  },
+  {
+   "committee_id": "C00753913",
+   "count": 1,
+   "cycle": 2026,
+   "employer": "ANTHROPIC PBC",
+   "total": 500.0
+  },
+  {
+   "committee_id": "C00368696",
+   "count": 3,
+   "cycle": 2026,
+   "employer": "ANTHROPIC",
+   "total": 15000.0
+  },
+  {
+   "committee_id": "C00720011",
+   "count": 2,
+   "cycle": 2026,
+   "employer": "ANTHROPIC PBC",
+   "total": 4500.0
+  },
+  {
+   "committee_id": "C00392928",
+   "count": 10,
+   "cycle": 2026,
+   "employer": "ANTHROPIC",
+   "total": 83500.0
+  },
+  {
+   "committee_id": "C00903658",
+   "count": 1,
+   "cycle": 2026,
+   "employer": "ANTHROPIC PBC",
+   "total": 15000.0
+  },
+  {
+   "committee_id": "C00409003",
+   "count": 2,
+   "cycle": 2026,
+   "employer": "ANTHROPIC",
+   "total": 8000.0
+  },
+  {
+   "committee_id": "C00919084",
+   "count": 13,
+   "cycle": 2026,
+   "employer": "ANTHROPIC",
+   "total": 36000.0
+  },
+  {
+   "committee_id": "C00897918",
+   "count": 21,
+   "cycle": 2026,
+   "employer": "ANTHROPIC",
+   "total": 432892.55
+  },
+  {
+   "committee_id": "C00000935",
+   "count": 5,
+   "cycle": 2026,
+   "employer": "ANTHROPIC",
+   "total": 84800.0
+  },
+  {
+   "committee_id": "C00903690",
+   "count": 11,
+   "cycle": 2026,
+   "employer": "ANTHROPIC",
+   "total": 36000.0
+  },
+  {
+   "committee_id": "C00920488",
+   "count": 1,
+   "cycle": 2026,
+   "employer": "ANTHROPIC",
+   "total": 250.0
+  }
+ ]
+}
