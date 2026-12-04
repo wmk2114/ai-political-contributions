@@ -1,0 +1,7902 @@
+{
+ "generated": "2026-12-04",
+ "method": "Itemized Schedule A records in data/contributions.csv, excluding the conduit-side record of each earmarked gift (filed by ActBlue, WinRed, Zinc Collective or Democracy Engine with memo text beginning 'EARMARKED FOR'). Each gift counted once. Headline totals on the site remain the FEC by-employer aggregates.",
+ "reconciliation": {
+  "openai": {
+   "raw_rows": 2357,
+   "raw_total": 28536954.92,
+   "refined_rows": 1179,
+   "refined_total": 27576331.18,
+   "refined_gifts": 1179,
+   "aggregate_total": 27568413.73,
+   "aggregate_count": 1979,
+   "diff_vs_aggregate": 7917.45,
+   "diff_pct_vs_aggregate": 0.029,
+   "excluded_conduit_side_rows": 1178,
+   "excluded_conduit_side_dollars": 960623.74
+  },
+  "anthropic": {
+   "raw_rows": 4394,
+   "raw_total": 22520503.11,
+   "refined_rows": 3077,
+   "refined_total": 17796655.08,
+   "refined_gifts": 3077,
+   "aggregate_total": 17810468.43,
+   "aggregate_count": 3385,
+   "diff_vs_aggregate": -13813.35,
+   "diff_pct_vs_aggregate": -0.078,
+   "excluded_conduit_side_rows": 1317,
+   "excluded_conduit_side_dollars": 4723848.03
+  }
+ },
+ "top_donors": {
+  "openai": [
+   {
+    "name": "Greg Brockman",
+    "total": 25000000.0,
+    "gifts": 2,
+    "employers": [
+     "OPENAI"
+    ],
+    "cycles": {
+     "2026": 25000000.0
+    },
+    "top_recipients": [
+     {
+      "committee_id": "C00892471",
+      "name": "Maga Inc.",
+      "type": "Hybrid PAC (with Non-Contribution Account) - Nonqualified",
+      "party": "Unknown / nonpartisan",
+      "total": 12500000.0,
+      "gifts": 1
+     },
+     {
+      "committee_id": "C00916114",
+      "name": "Leading The Future",
+      "type": "Super PAC (Independent Expenditure-Only)",
+      "party": "Unknown / nonpartisan",
+      "total": 12500000.0,
+      "gifts": 1
+     }
+    ],
+    "recipient_count": 2
+   },
+   {
+    "name": "Sam Altman",
+    "total": 691178.43,
+    "gifts": 83,
+    "employers": [
+     "OPENAI"
+    ],
+    "cycles": {
+     "2022": 337400.0,
+     "2024": 315478.43,
+     "2026": 38300.0
+    },
+    "top_recipients": [
+     {
+      "committee_id": "C00010603",
+      "name": "Dnc Services Corp / Democratic National Committee",
+      "type": "Party - Qualified",
+      "party": "DEMOCRATIC PARTY",
+      "total": 351300.0,
+      "gifts": 8
+     },
+     {
+      "committee_id": "C00744946",
+      "name": "Harris Victory Fund",
+      "type": "PAC - Nonqualified",
+      "party": "Unknown / nonpartisan",
+      "total": 200000.0,
+      "gifts": 2
+     },
+     {
+      "committee_id": "C00694323",
+      "name": "Winred",
+      "type": "Hybrid PAC (with Non-Contribution Account) - Nonqualified",
+      "party": "Unknown / nonpartisan",
+      "total": 17500.0,
+      "gifts": 5
+     },
+     {
+      "committee_id": "C00658476",
+      "name": "Democratic Grassroots Victory Fund",
+      "type": "PAC - Nonqualified",
+      "party": "Unknown / nonpartisan",
+      "total": 10000.0,
+      "gifts": 1
+     },
+     {
+      "committee_id": "C00155952",
+      "name": "Democratic Party Of Virginia",
+      "type": "Party - Qualified",
+      "party": "DEMOCRATIC PARTY",
+      "total": 7621.56,
+      "gifts": 2
+     },
+     {
+      "committee_id": "C00438713",
+      "name": "Friends Of Mark Warner",
+      "type": "Senate",
+      "party": "DEMOCRATIC PARTY",
+      "total": 7000.0,
+      "gifts": 4
+     },
+     {
+      "committee_id": "C00895219",
+      "name": "Mark Warner Victory Fund",
+      "type": "PAC - Nonqualified",
+      "party": "Unknown / nonpartisan",
+      "total": 7000.0,
+      "gifts": 1
+     },
+     {
+      "committee_id": "C00703975",
+      "name": "Fight For The People Pac",
+      "type": "PAC - Nonqualified",
+      "party": "DEMOCRATIC PARTY",
+      "total": 6600.0,
+      "gifts": 2
+     },
+     {
+      "committee_id": "C00775841",
+      "name": "One Virginia Fund",
+      "type": "PAC - Nonqualified",
+      "party": "Unknown / nonpartisan",
+      "total": 6600.0,
+      "gifts": 1
+     },
+     {
+      "committee_id": "C00574889",
+      "name": "Tammy For Illinois",
+      "type": "Senate",
+      "party": "DEMOCRATIC PARTY",
+      "total": 5800.0,
+      "gifts": 2
+     }
+    ],
+    "recipient_count": 64
+   },
+   {
+    "name": "Juan Felipe Cer\u00f3n Uribe",
+    "total": 435000.0,
+    "gifts": 11,
+    "employers": [
+     "OPENAI"
+    ],
+    "cycles": {
+     "2026": 435000.0
+    },
+    "top_recipients": [
+     {
+      "committee_id": "C00928069",
+      "name": "Dream Nyc",
+      "type": "Super PAC (Independent Expenditure-Only)",
+      "party": "Unknown / nonpartisan",
+      "total": 200000.0,
+      "gifts": 1
+     },
+     {
+      "committee_id": "C00949487",
+      "name": "Guardrails Alliance",
+      "type": "Super PAC (Independent Expenditure-Only)",
+      "party": "Unknown / nonpartisan",
+      "total": 200000.0,
+      "gifts": 1
+     },
+     {
+      "committee_id": "C00909283",
+      "name": "Scott Wiener For Congress",
+      "type": "House",
+      "party": "DEMOCRATIC PARTY",
+      "total": 14000.0,
+      "gifts": 3
+     },
+     {
+      "committee_id": "C00896670",
+      "name": "Manny Rutinel For Congress",
+      "type": "House",
+      "party": "DEMOCRATIC PARTY",
+      "total": 7000.0,
+      "gifts": 2
+     },
+     {
+      "committee_id": "C00907923",
+      "name": "Build The Barn Pac",
+      "type": "Hybrid PAC (with Non-Contribution Account) - Nonqualified",
+      "party": "DEMOCRATIC PARTY",
+      "total": 7000.0,
+      "gifts": 2
+     },
+     {
+      "committee_id": "C00923706",
+      "name": "Alex Bores For Ny",
+      "type": "House",
+      "party": "DEMOCRATIC PARTY",
+      "total": 7000.0,
+      "gifts": 2
+     }
+    ],
+    "recipient_count": 6
+   },
+   {
+    "name": "Todor Markov",
+    "total": 122800.0,
+    "gifts": 14,
+    "employers": [
+     "OPENAI",
+     "OPENAI, LP"
+    ],
+    "cycles": {
+     "2022": 12800.0,
+     "2024": 92500.0,
+     "2026": 17500.0
+    },
+    "top_recipients": [
+     {
+      "committee_id": "C00744946",
+      "name": "Harris Victory Fund",
+      "type": "PAC - Nonqualified",
+      "party": "Unknown / nonpartisan",
+      "total": 44600.0,
+      "gifts": 1
+     },
+     {
+      "committee_id": "C00010603",
+      "name": "Dnc Services Corp / Democratic National Committee",
+      "type": "Party - Qualified",
+      "party": "DEMOCRATIC PARTY",
+      "total": 41300.0,
+      "gifts": 1
+     },
+     {
+      "committee_id": "C00781229",
+      "name": "Guarding Against Pandemics Pac",
+      "type": "Hybrid PAC (with Non-Contribution Account) - Qualified",
+      "party": "Unknown / nonpartisan",
+      "total": 10000.0,
+      "gifts": 2
+     },
+     {
+      "committee_id": "C00909283",
+      "name": "Scott Wiener For Congress",
+      "type": "House",
+      "party": "DEMOCRATIC PARTY",
+      "total": 7000.0,
+      "gifts": 3
+     },
+     {
+      "committee_id": "C00923706",
+      "name": "Alex Bores For Ny",
+      "type": "House",
+      "party": "DEMOCRATIC PARTY",
+      "total": 7000.0,
+      "gifts": 2
+     },
+     {
+      "committee_id": "C00896670",
+      "name": "Manny Rutinel For Congress",
+      "type": "House",
+      "party": "DEMOCRATIC PARTY",
+      "total": 3500.0,
+      "gifts": 2
+     },
+     {
+      "committee_id": "C00703975",
+      "name": "Fight For The People Pac",
+      "type": "PAC - Nonqualified",
+      "party": "DEMOCRATIC PARTY",
+      "total": 3300.0,
+      "gifts": 1
+     },
+     {
+      "committee_id": "C00843391",
+      "name": "Lisa Blunt Rochester For Senate",
+      "type": "Senate",
+      "party": "DEMOCRATIC PARTY",
+      "total": 3300.0,
+      "gifts": 1
+     },
+     {
+      "committee_id": "C00736876",
+      "name": "Warnock For Georgia",
+      "type": "Senate",
+      "party": "DEMOCRATIC PARTY",
+      "total": 2800.0,
+      "gifts": 1
+     }
+    ],
+    "recipient_count": 9
+   },
+   {
+    "name": "Leo Gao",
+    "total": 121500.0,
+    "gifts": 31,
+    "employers": [
+     "OPENAI",
+     "OPENAI GROUP PBC"
+    ],
+    "cycles": {
+     "2026": 121500.0
+    },
+    "top_recipients": [
+     {
+      "committee_id": "C00504704",
+      "name": "Cramer For Senate",
+      "type": "Senate",
+      "party": "REPUBLICAN PARTY",
+      "total": 14000.0,
+      "gifts": 4
+     },
+     {
+      "committee_id": "C00392928",
+      "name": "San Francisco Democratic County Central Committee",
+      "type": "Party - Qualified",
+      "party": "DEMOCRATIC PARTY",
+      "total": 10000.0,
+      "gifts": 1
+     },
+     {
+      "committee_id": "C00694323",
+      "name": "Winred",
+      "type": "Hybrid PAC (with Non-Contribution Account) - Nonqualified",
+      "party": "Unknown / nonpartisan",
+      "total": 7000.0,
+      "gifts": 1
+     },
+     {
+      "committee_id": "C00896670",
+      "name": "Manny Rutinel For Congress",
+      "type": "House",
+      "party": "DEMOCRATIC PARTY",
+      "total": 7000.0,
+      "gifts": 2
+     },
+     {
+      "committee_id": "C00907923",
+      "name": "Build The Barn Pac",
+      "type": "Hybrid PAC (with Non-Contribution Account) - Nonqualified",
+      "party": "DEMOCRATIC PARTY",
+      "total": 7000.0,
+      "gifts": 2
+     },
+     {
+      "committee_id": "C00909283",
+      "name": "Scott Wiener For Congress",
+      "type": "House",
+      "party": "DEMOCRATIC PARTY",
+      "total": 7000.0,
+      "gifts": 2
+     },
+     {
+      "committee_id": "C00923706",
+      "name": "Alex Bores For Ny",
+      "type": "House",
+      "party": "DEMOCRATIC PARTY",
+      "total": 7000.0,
+      "gifts": 2
+     },
+     {
+      "committee_id": "C00946483",
+      "name": "American Dream For All Pac",
+      "type": "PAC - Qualified",
+      "party": "Unknown / nonpartisan",
+      "total": 5000.0,
+      "gifts": 1
+     },
+     {
+      "committee_id": "C00949487",
+      "name": "Guardrails Alliance",
+      "type": "Super PAC (Independent Expenditure-Only)",
+      "party": "Unknown / nonpartisan",
+      "total": 5000.0,
+      "gifts": 1
+     },
+     {
+      "committee_id": "C00343871",
+      "name": "Schiff For Senate",
+      "type": "Senate",
+      "party": "DEMOCRATIC PARTY",
+      "total": 3500.0,
+      "gifts": 1
+     }
+    ],
+    "recipient_count": 24
+   },
+   {
+    "name": "David Farhi",
+    "total": 100000.0,
+    "gifts": 1,
+    "employers": [
+     "OPENAI"
+    ],
+    "cycles": {
+     "2026": 100000.0
+    },
+    "top_recipients": [
+     {
+      "committee_id": "C00484642",
+      "name": "Smp",
+      "type": "Super PAC (Independent Expenditure-Only)",
+      "party": "Unknown / nonpartisan",
+      "total": 100000.0,
+      "gifts": 1
+     }
+    ],
+    "recipient_count": 1
+   },
+   {
+    "name": "Dillon Bowen",
+    "total": 86000.0,
+    "gifts": 21,
+    "employers": [
+     "OPENAI"
+    ],
+    "cycles": {
+     "2026": 86000.0
+    },
+    "top_recipients": [
+     {
+      "committee_id": "C00949487",
+      "name": "Guardrails Alliance",
+      "type": "Super PAC (Independent Expenditure-Only)",
+      "party": "Unknown / nonpartisan",
+      "total": 20000.0,
+      "gifts": 1
+     },
+     {
+      "committee_id": "C00771246",
+      "name": "Johnson Leadership Fund",
+      "type": "PAC - Nonqualified",
+      "party": "Unknown / nonpartisan",
+      "total": 10000.0,
+      "gifts": 1
+     },
+     {
+      "committee_id": "C00896670",
+      "name": "Manny Rutinel For Congress",
+      "type": "House",
+      "party": "DEMOCRATIC PARTY",
+      "total": 7000.0,
+      "gifts": 2
+     },
+     {
+      "committee_id": "C00907923",
+      "name": "Build The Barn Pac",
+      "type": "Hybrid PAC (with Non-Contribution Account) - Nonqualified",
+      "party": "DEMOCRATIC PARTY",
+      "total": 7000.0,
+      "gifts": 2
+     },
+     {
+      "committee_id": "C00909283",
+      "name": "Scott Wiener For Congress",
+      "type": "House",
+      "party": "DEMOCRATIC PARTY",
+      "total": 7000.0,
+      "gifts": 2
+     },
+     {
+      "committee_id": "C00304709",
+      "name": "Adam Smith For Congress Committee",
+      "type": "House",
+      "party": "DEMOCRATIC PARTY",
+      "total": 5000.0,
+      "gifts": 3
+     },
+     {
+      "committee_id": "C00415331",
+      "name": "Clarke For Congress",
+      "type": "House",
+      "party": "DEMOCRATIC PARTY",
+      "total": 5000.0,
+      "gifts": 2
+     },
+     {
+      "committee_id": "C00893883",
+      "name": "Americans For Responsible Innovation Ltd. Political Action Committee (Ari Pac)",
+      "type": "PAC - Qualified",
+      "party": "Unknown / nonpartisan",
+      "total": 5000.0,
+      "gifts": 2
+     },
+     {
+      "committee_id": "C00930503",
+      "name": "Public First",
+      "type": "Super PAC (Independent Expenditure-Only)",
+      "party": "Unknown / nonpartisan",
+      "total": 5000.0,
+      "gifts": 1
+     },
+     {
+      "committee_id": "C00706267",
+      "name": "Ashley For Iowa",
+      "type": "Senate",
+      "party": "REPUBLICAN PARTY",
+      "total": 3500.0,
+      "gifts": 1
+     }
+    ],
+    "recipient_count": 14
+   },
+   {
+    "name": "Jason Wolfe",
+    "total": 85000.0,
+    "gifts": 29,
+    "employers": [
+     "OPENAI"
+    ],
+    "cycles": {
+     "2024": 1000.0,
+     "2026": 84000.0
+    },
+    "top_recipients": [
+     {
+      "committee_id": "C00909283",
+      "name": "Scott Wiener For Congress",
+      "type": "House",
+      "party": "DEMOCRATIC PARTY",
+      "total": 7000.0,
+      "gifts": 2
+     },
+     {
+      "committee_id": "C00923706",
+      "name": "Alex Bores For Ny",
+      "type": "House",
+      "party": "DEMOCRATIC PARTY",
+      "total": 7000.0,
+      "gifts": 2
+     },
+     {
+      "committee_id": "C00949487",
+      "name": "Guardrails Alliance",
+      "type": "Super PAC (Independent Expenditure-Only)",
+      "party": "Unknown / nonpartisan",
+      "total": 5000.0,
+      "gifts": 1
+     },
+     {
+      "committee_id": "C00660464",
+      "name": "Chris Pappas For Senate",
+      "type": "Senate",
+      "party": "DEMOCRATIC PARTY",
+      "total": 3750.0,
+      "gifts": 2
+     },
+     {
+      "committee_id": "C00933978",
+      "name": "Alaskans For Mary",
+      "type": "Senate",
+      "party": "DEMOCRATIC PARTY",
+      "total": 3750.0,
+      "gifts": 2
+     },
+     {
+      "committee_id": "C00896670",
+      "name": "Manny Rutinel For Congress",
+      "type": "House",
+      "party": "DEMOCRATIC PARTY",
+      "total": 3500.0,
+      "gifts": 1
+     },
+     {
+      "committee_id": "C00897165",
+      "name": "Rebecca Bennett For Congress",
+      "type": "House",
+      "party": "DEMOCRATIC PARTY",
+      "total": 3500.0,
+      "gifts": 1
+     },
+     {
+      "committee_id": "C00901355",
+      "name": "Osborn For Senate",
+      "type": "Senate",
+      "party": "INDEPENDENT",
+      "total": 3500.0,
+      "gifts": 1
+     },
+     {
+      "committee_id": "C00902379",
+      "name": "Villegas For Congress",
+      "type": "House",
+      "party": "DEMOCRATIC PARTY",
+      "total": 3500.0,
+      "gifts": 1
+     },
+     {
+      "committee_id": "C00913566",
+      "name": "Cooper For North Carolina",
+      "type": "Senate",
+      "party": "DEMOCRATIC PARTY",
+      "total": 3500.0,
+      "gifts": 1
+     }
+    ],
+    "recipient_count": 25
+   },
+   {
+    "name": "Miles Brundage",
+    "total": 72700.0,
+    "gifts": 17,
+    "employers": [
+     "OPENAI"
+    ],
+    "cycles": {
+     "2022": 12700.0,
+     "2024": 56500.0,
+     "2026": 3500.0
+    },
+    "top_recipients": [
+     {
+      "committee_id": "C00010603",
+      "name": "Dnc Services Corp / Democratic National Committee",
+      "type": "Party - Qualified",
+      "party": "DEMOCRATIC PARTY",
+      "total": 41300.0,
+      "gifts": 2
+     },
+     {
+      "committee_id": "C00802058",
+      "name": "Carrick Flynn For Oregon",
+      "type": "House",
+      "party": "DEMOCRATIC PARTY",
+      "total": 5800.0,
+      "gifts": 2
+     },
+     {
+      "committee_id": "C00896670",
+      "name": "Manny Rutinel For Congress",
+      "type": "House",
+      "party": "DEMOCRATIC PARTY",
+      "total": 3500.0,
+      "gifts": 1
+     },
+     {
+      "committee_id": "C00431056",
+      "name": "Bob Casey For Senate Inc",
+      "type": "Senate",
+      "party": "DEMOCRATIC PARTY",
+      "total": 3300.0,
+      "gifts": 1
+     },
+     {
+      "committee_id": "C00545830",
+      "name": "Casey Keystone Victory Fund",
+      "type": "PAC - Nonqualified",
+      "party": "Unknown / nonpartisan",
+      "total": 3300.0,
+      "gifts": 1
+     },
+     {
+      "committee_id": "C00575209",
+      "name": "Angie Craig For Congress",
+      "type": "House",
+      "party": "DEMOCRATIC PARTY",
+      "total": 3300.0,
+      "gifts": 1
+     },
+     {
+      "committee_id": "C00703975",
+      "name": "Fight For The People Pac",
+      "type": "PAC - Nonqualified",
+      "party": "DEMOCRATIC PARTY",
+      "total": 3300.0,
+      "gifts": 3
+     },
+     {
+      "committee_id": "C00777771",
+      "name": "Workers First Pac",
+      "type": "Hybrid PAC (with Non-Contribution Account) - Nonqualified",
+      "party": "DEMOCRATIC PARTY",
+      "total": 2900.0,
+      "gifts": 1
+     },
+     {
+      "committee_id": "C00864512",
+      "name": "Dunn'S Democracy Defenders",
+      "type": "PAC - Qualified",
+      "party": "DEMOCRATIC PARTY",
+      "total": 2000.0,
+      "gifts": 1
+     },
+     {
+      "committee_id": "C00575548",
+      "name": "Catherine Cortez Masto For Senate",
+      "type": "Senate",
+      "party": "DEMOCRATIC PARTY",
+      "total": 1000.0,
+      "gifts": 1
+     }
+    ],
+    "recipient_count": 13
+   },
+   {
+    "name": "Anna Makanju",
+    "total": 72590.68,
+    "gifts": 52,
+    "employers": [
+     "OPENAI",
+     "OPENAI FOUNDATION",
+     "OPENAI GROUP PBC"
+    ],
+    "cycles": {
+     "2022": 2835.0,
+     "2024": 4012.5,
+     "2026": 65743.18
+    },
+    "top_recipients": [
+     {
+      "committee_id": "C00787820",
+      "name": "Christina Bohannan For Congress",
+      "type": "House",
+      "party": "DEMOCRATIC PARTY",
+      "total": 6227.27,
+      "gifts": 2
+     },
+     {
+      "committee_id": "C00844993",
+      "name": "Cooke For Congress",
+      "type": "House",
+      "party": "DEMOCRATIC PARTY",
+      "total": 6227.27,
+      "gifts": 2
+     },
+     {
+      "committee_id": "C00897090",
+      "name": "Mendoza For Congress",
+      "type": "House",
+      "party": "DEMOCRATIC PARTY",
+      "total": 6227.27,
+      "gifts": 2
+     },
+     {
+      "committee_id": "C00918151",
+      "name": "Paige For Pa",
+      "type": "House",
+      "party": "DEMOCRATIC PARTY",
+      "total": 6227.27,
+      "gifts": 2
+     },
+     {
+      "committee_id": "C00019331",
+      "name": "Democratic Party Of Wisconsin Federal",
+      "type": "Party - Qualified",
+      "party": "DEMOCRATIC PARTY",
+      "total": 5000.0,
+      "gifts": 1
+     },
+     {
+      "committee_id": "C00903815",
+      "name": "Eric Chung For Michigan",
+      "type": "House",
+      "party": "DEMOCRATIC PARTY",
+      "total": 3750.0,
+      "gifts": 6
+     },
+     {
+      "committee_id": "C00653816",
+      "name": "Committee To Elect Jared Golden",
+      "type": "House",
+      "party": "DEMOCRATIC PARTY",
+      "total": 3500.0,
+      "gifts": 2
+     },
+     {
+      "committee_id": "C00655613",
+      "name": "Susie Lee For Congress",
+      "type": "House",
+      "party": "DEMOCRATIC PARTY",
+      "total": 3500.0,
+      "gifts": 2
+     },
+     {
+      "committee_id": "C00852368",
+      "name": "Friends Of Janelle Stelson",
+      "type": "House",
+      "party": "DEMOCRATIC PARTY",
+      "total": 3500.0,
+      "gifts": 1
+     },
+     {
+      "committee_id": "C00901348",
+      "name": "Bob Harvie For Congress",
+      "type": "House",
+      "party": "DEMOCRATIC PARTY",
+      "total": 3500.0,
+      "gifts": 1
+     }
+    ],
+    "recipient_count": 27
+   },
+   {
+    "name": "Jason Kwon",
+    "total": 72409.09,
+    "gifts": 21,
+    "employers": [
+     "OPENAI"
+    ],
+    "cycles": {
+     "2024": 41409.09,
+     "2026": 31000.0
+    },
+    "top_recipients": [
+     {
+      "committee_id": "C00694323",
+      "name": "Winred",
+      "type": "Hybrid PAC (with Non-Contribution Account) - Nonqualified",
+      "party": "Unknown / nonpartisan",
+      "total": 10209.09,
+      "gifts": 3
+     },
+     {
+      "committee_id": "C00409730",
+      "name": "New Democrat Coalition Action Fund",
+      "type": "PAC - Qualified",
+      "party": "Unknown / nonpartisan",
+      "total": 10000.0,
+      "gifts": 2
+     },
+     {
+      "committee_id": "C00438713",
+      "name": "Friends Of Mark Warner",
+      "type": "Senate",
+      "party": "DEMOCRATIC PARTY",
+      "total": 6800.0,
+      "gifts": 3
+     },
+     {
+      "committee_id": "C00834218",
+      "name": "Elissa Slotkin For Michigan",
+      "type": "Senate",
+      "party": "DEMOCRATIC PARTY",
+      "total": 6600.0,
+      "gifts": 3
+     },
+     {
+      "committee_id": "C00834226",
+      "name": "Slotkin Victory Fund",
+      "type": "PAC - Nonqualified",
+      "party": "Unknown / nonpartisan",
+      "total": 6600.0,
+      "gifts": 1
+     },
+     {
+      "committee_id": "C00031054",
+      "name": "Michigan Democratic State Central Committee",
+      "type": "Party - Qualified",
+      "party": "DEMOCRATIC PARTY",
+      "total": 5000.0,
+      "gifts": 1
+     },
+     {
+      "committee_id": "C00443689",
+      "name": "People For Ben",
+      "type": "Senate",
+      "party": "DEMOCRATIC PARTY",
+      "total": 3500.0,
+      "gifts": 1
+     },
+     {
+      "committee_id": "C00575050",
+      "name": "Lahood For Congress",
+      "type": "House",
+      "party": "REPUBLICAN PARTY",
+      "total": 3500.0,
+      "gifts": 1
+     },
+     {
+      "committee_id": "C00720565",
+      "name": "Lujan Victory Fund",
+      "type": "PAC - Nonqualified",
+      "party": "Unknown / nonpartisan",
+      "total": 3500.0,
+      "gifts": 1
+     },
+     {
+      "committee_id": "C00895219",
+      "name": "Mark Warner Victory Fund",
+      "type": "PAC - Nonqualified",
+      "party": "Unknown / nonpartisan",
+      "total": 3500.0,
+      "gifts": 1
+     }
+    ],
+    "recipient_count": 14
+   },
+   {
+    "name": "Ramanathan Guha",
+    "total": 39300.0,
+    "gifts": 8,
+    "employers": [
+     "OPENAI"
+    ],
+    "cycles": {
+     "2024": 3300.0,
+     "2026": 36000.0
+    },
+    "top_recipients": [
+     {
+      "committee_id": "C00893230",
+      "name": "Liccardo Victory Fund",
+      "type": "PAC - Nonqualified",
+      "party": "Unknown / nonpartisan",
+      "total": 12000.0,
+      "gifts": 1
+     },
+     {
+      "committee_id": "C00858688",
+      "name": "Liccardo For Congress",
+      "type": "House",
+      "party": "DEMOCRATIC PARTY",
+      "total": 10300.0,
+      "gifts": 3
+     },
+     {
+      "committee_id": "C00892901",
+      "name": "Innovation For Good Pac",
+      "type": "PAC - Qualified",
+      "party": "Unknown / nonpartisan",
+      "total": 10000.0,
+      "gifts": 2
+     },
+     {
+      "committee_id": "C00503185",
+      "name": "Ro For Congress Inc",
+      "type": "House",
+      "party": "DEMOCRATIC PARTY",
+      "total": 7000.0,
+      "gifts": 2
+     }
+    ],
+    "recipient_count": 4
+   },
+   {
+    "name": "Julie Steele",
+    "total": 37000.0,
+    "gifts": 14,
+    "employers": [
+     "OPENAI"
+    ],
+    "cycles": {
+     "2026": 37000.0
+    },
+    "top_recipients": [
+     {
+      "committee_id": "C00893883",
+      "name": "Americans For Responsible Innovation Ltd. Political Action Committee (Ari Pac)",
+      "type": "PAC - Qualified",
+      "party": "Unknown / nonpartisan",
+      "total": 10000.0,
+      "gifts": 2
+     },
+     {
+      "committee_id": "C00896670",
+      "name": "Manny Rutinel For Congress",
+      "type": "House",
+      "party": "DEMOCRATIC PARTY",
+      "total": 7000.0,
+      "gifts": 3
+     },
+     {
+      "committee_id": "C00909283",
+      "name": "Scott Wiener For Congress",
+      "type": "House",
+      "party": "DEMOCRATIC PARTY",
+      "total": 7000.0,
+      "gifts": 2
+     },
+     {
+      "committee_id": "C00923706",
+      "name": "Alex Bores For Ny",
+      "type": "House",
+      "party": "DEMOCRATIC PARTY",
+      "total": 7000.0,
+      "gifts": 5
+     },
+     {
+      "committee_id": "C00949487",
+      "name": "Guardrails Alliance",
+      "type": "Super PAC (Independent Expenditure-Only)",
+      "party": "Unknown / nonpartisan",
+      "total": 5000.0,
+      "gifts": 1
+     },
+     {
+      "committee_id": "C00422774",
+      "name": "Advancing Democracy And Mobilization Pac",
+      "type": "PAC - Qualified",
+      "party": "Unknown / nonpartisan",
+      "total": 1000.0,
+      "gifts": 1
+     }
+    ],
+    "recipient_count": 6
+   },
+   {
+    "name": "Christopher Lehane",
+    "total": 36930.0,
+    "gifts": 18,
+    "employers": [
+     "OPENAI"
+    ],
+    "cycles": {
+     "2024": 9900.0,
+     "2026": 27030.0
+    },
+    "top_recipients": [
+     {
+      "committee_id": "C00443689",
+      "name": "People For Ben",
+      "type": "Senate",
+      "party": "DEMOCRATIC PARTY",
+      "total": 5000.0,
+      "gifts": 2
+     },
+     {
+      "committee_id": "C00720565",
+      "name": "Lujan Victory Fund",
+      "type": "PAC - Nonqualified",
+      "party": "Unknown / nonpartisan",
+      "total": 5000.0,
+      "gifts": 1
+     },
+     {
+      "committee_id": "C00895219",
+      "name": "Mark Warner Victory Fund",
+      "type": "PAC - Nonqualified",
+      "party": "Unknown / nonpartisan",
+      "total": 3505.0,
+      "gifts": 1
+     },
+     {
+      "committee_id": "C00716720",
+      "name": "Hickenlooper For Colorado",
+      "type": "Senate",
+      "party": "DEMOCRATIC PARTY",
+      "total": 3500.0,
+      "gifts": 1
+     },
+     {
+      "committee_id": "C00923144",
+      "name": "Mills For Maine",
+      "type": "Senate",
+      "party": "DEMOCRATIC PARTY",
+      "total": 3500.0,
+      "gifts": 1
+     },
+     {
+      "committee_id": "C00343871",
+      "name": "Schiff For Senate",
+      "type": "Senate",
+      "party": "DEMOCRATIC PARTY",
+      "total": 3300.0,
+      "gifts": 1
+     },
+     {
+      "committee_id": "C00349506",
+      "name": "Friends Of Maria",
+      "type": "Senate",
+      "party": "DEMOCRATIC PARTY",
+      "total": 3300.0,
+      "gifts": 1
+     },
+     {
+      "committee_id": "C00843391",
+      "name": "Lisa Blunt Rochester For Senate",
+      "type": "Senate",
+      "party": "DEMOCRATIC PARTY",
+      "total": 3300.0,
+      "gifts": 1
+     },
+     {
+      "committee_id": "C00438713",
+      "name": "Friends Of Mark Warner",
+      "type": "Senate",
+      "party": "DEMOCRATIC PARTY",
+      "total": 2000.0,
+      "gifts": 2
+     },
+     {
+      "committee_id": "C00903690",
+      "name": "Angie Craig For Minnesota",
+      "type": "Senate",
+      "party": "DEMOCRATIC PARTY",
+      "total": 2000.0,
+      "gifts": 1
+     }
+    ],
+    "recipient_count": 13
+   },
+   {
+    "name": "Gabriel Wu",
+    "total": 33600.0,
+    "gifts": 13,
+    "employers": [
+     "OPENAI"
+    ],
+    "cycles": {
+     "2026": 33600.0
+    },
+    "top_recipients": [
+     {
+      "committee_id": "C00907923",
+      "name": "Build The Barn Pac",
+      "type": "Hybrid PAC (with Non-Contribution Account) - Nonqualified",
+      "party": "DEMOCRATIC PARTY",
+      "total": 7000.0,
+      "gifts": 3
+     },
+     {
+      "committee_id": "C00909283",
+      "name": "Scott Wiener For Congress",
+      "type": "House",
+      "party": "DEMOCRATIC PARTY",
+      "total": 7000.0,
+      "gifts": 2
+     },
+     {
+      "committee_id": "C00923706",
+      "name": "Alex Bores For Ny",
+      "type": "House",
+      "party": "DEMOCRATIC PARTY",
+      "total": 7000.0,
+      "gifts": 2
+     },
+     {
+      "committee_id": "C00904532",
+      "name": "The Ai Policy Network Inc Aipn Pac Inc",
+      "type": "PAC - Nonqualified",
+      "party": "Unknown / nonpartisan",
+      "total": 5000.0,
+      "gifts": 1
+     },
+     {
+      "committee_id": "C00949487",
+      "name": "Guardrails Alliance",
+      "type": "Super PAC (Independent Expenditure-Only)",
+      "party": "Unknown / nonpartisan",
+      "total": 5000.0,
+      "gifts": 1
+     },
+     {
+      "committee_id": "C00718866",
+      "name": "Jon Ossoff For Senate",
+      "type": "Senate",
+      "party": "DEMOCRATIC PARTY",
+      "total": 1000.0,
+      "gifts": 1
+     },
+     {
+      "committee_id": "C00750919",
+      "name": "Ossoff Victory Fund",
+      "type": "PAC - Nonqualified",
+      "party": "Unknown / nonpartisan",
+      "total": 1000.0,
+      "gifts": 1
+     },
+     {
+      "committee_id": "C00896670",
+      "name": "Manny Rutinel For Congress",
+      "type": "House",
+      "party": "DEMOCRATIC PARTY",
+      "total": 600.0,
+      "gifts": 2
+     }
+    ],
+    "recipient_count": 8
+   },
+   {
+    "name": "Chan Park",
+    "total": 27750.0,
+    "gifts": 17,
+    "employers": [
+     "OPENAI"
+    ],
+    "cycles": {
+     "2026": 27750.0
+    },
+    "top_recipients": [
+     {
+      "committee_id": "C00443689",
+      "name": "People For Ben",
+      "type": "Senate",
+      "party": "DEMOCRATIC PARTY",
+      "total": 3500.0,
+      "gifts": 2
+     },
+     {
+      "committee_id": "C00720565",
+      "name": "Lujan Victory Fund",
+      "type": "PAC - Nonqualified",
+      "party": "Unknown / nonpartisan",
+      "total": 3500.0,
+      "gifts": 2
+     },
+     {
+      "committee_id": "C00409730",
+      "name": "New Democrat Coalition Action Fund",
+      "type": "PAC - Qualified",
+      "party": "Unknown / nonpartisan",
+      "total": 3000.0,
+      "gifts": 2
+     },
+     {
+      "committee_id": "C00438713",
+      "name": "Friends Of Mark Warner",
+      "type": "Senate",
+      "party": "DEMOCRATIC PARTY",
+      "total": 2500.0,
+      "gifts": 1
+     },
+     {
+      "committee_id": "C00761957",
+      "name": "In Our Hands",
+      "type": "PAC - Qualified",
+      "party": "Unknown / nonpartisan",
+      "total": 2500.0,
+      "gifts": 1
+     },
+     {
+      "committee_id": "C00895219",
+      "name": "Mark Warner Victory Fund",
+      "type": "PAC - Nonqualified",
+      "party": "Unknown / nonpartisan",
+      "total": 2500.0,
+      "gifts": 1
+     },
+     {
+      "committee_id": "C00913566",
+      "name": "Cooper For North Carolina",
+      "type": "Senate",
+      "party": "DEMOCRATIC PARTY",
+      "total": 2500.0,
+      "gifts": 1
+     },
+     {
+      "committee_id": "C00913574",
+      "name": "Cooper Victory Fund",
+      "type": "PAC - Nonqualified",
+      "party": "Unknown / nonpartisan",
+      "total": 2500.0,
+      "gifts": 1
+     },
+     {
+      "committee_id": "C00042366",
+      "name": "Dscc",
+      "type": "Party - Qualified",
+      "party": "DEMOCRATIC PARTY",
+      "total": 1500.0,
+      "gifts": 2
+     },
+     {
+      "committee_id": "C00516666",
+      "name": "Grace For New York",
+      "type": "House",
+      "party": "DEMOCRATIC PARTY",
+      "total": 1500.0,
+      "gifts": 1
+     }
+    ],
+    "recipient_count": 13
+   },
+   {
+    "name": "David Robinson",
+    "total": 26300.0,
+    "gifts": 10,
+    "employers": [
+     "OPENAI",
+     "OPENAI INC"
+    ],
+    "cycles": {
+     "2024": 3300.0,
+     "2026": 23000.0
+    },
+    "top_recipients": [
+     {
+      "committee_id": "C00923706",
+      "name": "Alex Bores For Ny",
+      "type": "House",
+      "party": "DEMOCRATIC PARTY",
+      "total": 7000.0,
+      "gifts": 2
+     },
+     {
+      "committee_id": "C00703975",
+      "name": "Fight For The People Pac",
+      "type": "PAC - Nonqualified",
+      "party": "DEMOCRATIC PARTY",
+      "total": 3300.0,
+      "gifts": 1
+     },
+     {
+      "committee_id": "C00154625",
+      "name": "Kaptur For Congress",
+      "type": "House",
+      "party": "DEMOCRATIC PARTY",
+      "total": 3000.0,
+      "gifts": 1
+     },
+     {
+      "committee_id": "C00787820",
+      "name": "Christina Bohannan For Congress",
+      "type": "House",
+      "party": "DEMOCRATIC PARTY",
+      "total": 3000.0,
+      "gifts": 1
+     },
+     {
+      "committee_id": "C00852368",
+      "name": "Friends Of Janelle Stelson",
+      "type": "House",
+      "party": "DEMOCRATIC PARTY",
+      "total": 3000.0,
+      "gifts": 1
+     },
+     {
+      "committee_id": "C00897090",
+      "name": "Mendoza For Congress",
+      "type": "House",
+      "party": "DEMOCRATIC PARTY",
+      "total": 3000.0,
+      "gifts": 1
+     },
+     {
+      "committee_id": "C00844993",
+      "name": "Cooke For Congress",
+      "type": "House",
+      "party": "DEMOCRATIC PARTY",
+      "total": 2000.0,
+      "gifts": 1
+     },
+     {
+      "committee_id": "C00935437",
+      "name": "Bill Hill For Alaskans",
+      "type": "House",
+      "party": "INDEPENDENT",
+      "total": 1500.0,
+      "gifts": 1
+     },
+     {
+      "committee_id": "C00893321",
+      "name": "Josh Weil For Senate",
+      "type": "Senate",
+      "party": "DEMOCRATIC PARTY",
+      "total": 500.0,
+      "gifts": 1
+     }
+    ],
+    "recipient_count": 9
+   },
+   {
+    "name": "Olivia Watkins",
+    "total": 24500.0,
+    "gifts": 8,
+    "employers": [
+     "OPENAI"
+    ],
+    "cycles": {
+     "2026": 24500.0
+    },
+    "top_recipients": [
+     {
+      "committee_id": "C00909283",
+      "name": "Scott Wiener For Congress",
+      "type": "House",
+      "party": "DEMOCRATIC PARTY",
+      "total": 7000.0,
+      "gifts": 2
+     },
+     {
+      "committee_id": "C00912147",
+      "name": "Dr. Jasmeet Bains For Congress",
+      "type": "House",
+      "party": "DEMOCRATIC PARTY",
+      "total": 7000.0,
+      "gifts": 3
+     },
+     {
+      "committee_id": "C00915645",
+      "name": "Josh Turek For Iowa",
+      "type": "Senate",
+      "party": "DEMOCRATIC PARTY",
+      "total": 7000.0,
+      "gifts": 2
+     },
+     {
+      "committee_id": "C00923706",
+      "name": "Alex Bores For Ny",
+      "type": "House",
+      "party": "DEMOCRATIC PARTY",
+      "total": 3500.0,
+      "gifts": 1
+     }
+    ],
+    "recipient_count": 4
+   },
+   {
+    "name": "Justin Oswald",
+    "total": 20550.0,
+    "gifts": 37,
+    "employers": [
+     "OPENAI",
+     "OPENAI LLC",
+     "OPENAI, INC.",
+     "OPENAI OPCO LLC",
+     "OPENAI INC"
+    ],
+    "cycles": {
+     "2026": 20550.0
+    },
+    "top_recipients": [
+     {
+      "committee_id": "C00409730",
+      "name": "New Democrat Coalition Action Fund",
+      "type": "PAC - Qualified",
+      "party": "Unknown / nonpartisan",
+      "total": 2000.0,
+      "gifts": 2
+     },
+     {
+      "committee_id": "C00516666",
+      "name": "Grace For New York",
+      "type": "House",
+      "party": "DEMOCRATIC PARTY",
+      "total": 2000.0,
+      "gifts": 3
+     },
+     {
+      "committee_id": "C00913566",
+      "name": "Cooper For North Carolina",
+      "type": "Senate",
+      "party": "DEMOCRATIC PARTY",
+      "total": 1000.0,
+      "gifts": 1
+     },
+     {
+      "committee_id": "C00913574",
+      "name": "Cooper Victory Fund",
+      "type": "PAC - Nonqualified",
+      "party": "Unknown / nonpartisan",
+      "total": 1000.0,
+      "gifts": 1
+     },
+     {
+      "committee_id": "C00933994",
+      "name": "Adrian Boafo For Congress",
+      "type": "House",
+      "party": "DEMOCRATIC PARTY",
+      "total": 1000.0,
+      "gifts": 2
+     },
+     {
+      "committee_id": "C00793760",
+      "name": "Josh Riley For Congress",
+      "type": "House",
+      "party": "DEMOCRATIC PARTY",
+      "total": 800.0,
+      "gifts": 2
+     },
+     {
+      "committee_id": "C00343871",
+      "name": "Schiff For Senate",
+      "type": "Senate",
+      "party": "DEMOCRATIC PARTY",
+      "total": 500.0,
+      "gifts": 1
+     },
+     {
+      "committee_id": "C00434563",
+      "name": "Martin Heinrich For Senate",
+      "type": "Senate",
+      "party": "DEMOCRATIC PARTY",
+      "total": 500.0,
+      "gifts": 1
+     },
+     {
+      "committee_id": "C00503110",
+      "name": "Scott Peters For Congress",
+      "type": "House",
+      "party": "DEMOCRATIC PARTY",
+      "total": 500.0,
+      "gifts": 1
+     },
+     {
+      "committee_id": "C00573949",
+      "name": "Josh For Jersey",
+      "type": "House",
+      "party": "DEMOCRATIC PARTY",
+      "total": 500.0,
+      "gifts": 1
+     }
+    ],
+    "recipient_count": 32
+   },
+   {
+    "name": "Francis Song",
+    "total": 20500.0,
+    "gifts": 5,
+    "employers": [
+     "OPENAI"
+    ],
+    "cycles": {
+     "2026": 20500.0
+    },
+    "top_recipients": [
+     {
+      "committee_id": "C00750919",
+      "name": "Ossoff Victory Fund",
+      "type": "PAC - Nonqualified",
+      "party": "Unknown / nonpartisan",
+      "total": 10000.0,
+      "gifts": 1
+     },
+     {
+      "committee_id": "C00718866",
+      "name": "Jon Ossoff For Senate",
+      "type": "Senate",
+      "party": "DEMOCRATIC PARTY",
+      "total": 7000.0,
+      "gifts": 3
+     },
+     {
+      "committee_id": "C00041269",
+      "name": "Georgia Federal Elections Committee",
+      "type": "Party - Qualified",
+      "party": "DEMOCRATIC PARTY",
+      "total": 3500.0,
+      "gifts": 1
+     }
+    ],
+    "recipient_count": 3
+   },
+   {
+    "name": "Charles Porch",
+    "total": 20000.0,
+    "gifts": 3,
+    "employers": [
+     "OPENAI"
+    ],
+    "cycles": {
+     "2026": 20000.0
+    },
+    "top_recipients": [
+     {
+      "committee_id": "C00948497",
+      "name": "Talarico Victory Fund",
+      "type": "PAC - Nonqualified",
+      "party": "Unknown / nonpartisan",
+      "total": 10000.0,
+      "gifts": 1
+     },
+     {
+      "committee_id": "C00099267",
+      "name": "Texas Democratic Party",
+      "type": "Party - Qualified",
+      "party": "DEMOCRATIC PARTY",
+      "total": 6500.0,
+      "gifts": 1
+     },
+     {
+      "committee_id": "C00919084",
+      "name": "Talarico For Texas",
+      "type": "Senate",
+      "party": "DEMOCRATIC PARTY",
+      "total": 3500.0,
+      "gifts": 1
+     }
+    ],
+    "recipient_count": 3
+   },
+   {
+    "name": "Adrien Ecoffet",
+    "total": 18500.0,
+    "gifts": 6,
+    "employers": [
+     "OPENAI"
+    ],
+    "cycles": {
+     "2026": 18500.0
+    },
+    "top_recipients": [
+     {
+      "committee_id": "C00909283",
+      "name": "Scott Wiener For Congress",
+      "type": "House",
+      "party": "DEMOCRATIC PARTY",
+      "total": 7000.0,
+      "gifts": 2
+     },
+     {
+      "committee_id": "C00923706",
+      "name": "Alex Bores For Ny",
+      "type": "House",
+      "party": "DEMOCRATIC PARTY",
+      "total": 7000.0,
+      "gifts": 2
+     },
+     {
+      "committee_id": "C00503185",
+      "name": "Ro For Congress Inc",
+      "type": "House",
+      "party": "DEMOCRATIC PARTY",
+      "total": 3500.0,
+      "gifts": 1
+     },
+     {
+      "committee_id": "C00438713",
+      "name": "Friends Of Mark Warner",
+      "type": "Senate",
+      "party": "DEMOCRATIC PARTY",
+      "total": 1000.0,
+      "gifts": 1
+     }
+    ],
+    "recipient_count": 4
+   },
+   {
+    "name": "Girish Sastry",
+    "total": 18300.0,
+    "gifts": 13,
+    "employers": [
+     "OPENAI"
+    ],
+    "cycles": {
+     "2022": 12500.0,
+     "2024": 5800.0
+    },
+    "top_recipients": [
+     {
+      "committee_id": "C00802058",
+      "name": "Carrick Flynn For Oregon",
+      "type": "House",
+      "party": "DEMOCRATIC PARTY",
+      "total": 5800.0,
+      "gifts": 2
+     },
+     {
+      "committee_id": "C00238865",
+      "name": "Friends Of Rosa Delauro",
+      "type": "House",
+      "party": "DEMOCRATIC PARTY",
+      "total": 2900.0,
+      "gifts": 1
+     },
+     {
+      "committee_id": "C00687582",
+      "name": "Giddy Up Pac",
+      "type": "PAC - Qualified",
+      "party": "Unknown / nonpartisan",
+      "total": 2500.0,
+      "gifts": 1
+     },
+     {
+      "committee_id": "C00703975",
+      "name": "Fight For The People Pac",
+      "type": "PAC - Nonqualified",
+      "party": "DEMOCRATIC PARTY",
+      "total": 2000.0,
+      "gifts": 1
+     },
+     {
+      "committee_id": "C00744946",
+      "name": "Harris Victory Fund",
+      "type": "PAC - Nonqualified",
+      "party": "Unknown / nonpartisan",
+      "total": 2000.0,
+      "gifts": 1
+     },
+     {
+      "committee_id": "C00802504",
+      "name": "Magaziner For Congress",
+      "type": "House",
+      "party": "DEMOCRATIC PARTY",
+      "total": 1000.0,
+      "gifts": 1
+     },
+     {
+      "committee_id": "C00836502",
+      "name": "Amish For Arizona",
+      "type": "House",
+      "party": "DEMOCRATIC PARTY",
+      "total": 1000.0,
+      "gifts": 1
+     },
+     {
+      "committee_id": "C00401224",
+      "name": "Actblue",
+      "type": "Hybrid PAC (with Non-Contribution Account) - Nonqualified",
+      "party": "Unknown / nonpartisan",
+      "total": 600.0,
+      "gifts": 4
+     },
+     {
+      "committee_id": "C00839597",
+      "name": "Friends Of Colin Allred 2024",
+      "type": "Senate",
+      "party": "DEMOCRATIC PARTY",
+      "total": 500.0,
+      "gifts": 1
+     }
+    ],
+    "recipient_count": 9
+   },
+   {
+    "name": "Cullen O'Keefe",
+    "total": 16585.62,
+    "gifts": 16,
+    "employers": [
+     "OPENAI LP",
+     "OPENAI, LP"
+    ],
+    "cycles": {
+     "2022": 7859.48,
+     "2024": 7326.14,
+     "2026": 1400.0
+    },
+    "top_recipients": [
+     {
+      "committee_id": "C00802058",
+      "name": "Carrick Flynn For Oregon",
+      "type": "House",
+      "party": "DEMOCRATIC PARTY",
+      "total": 5859.48,
+      "gifts": 7
+     },
+     {
+      "committee_id": "C00703975",
+      "name": "Fight For The People Pac",
+      "type": "PAC - Nonqualified",
+      "party": "DEMOCRATIC PARTY",
+      "total": 5163.07,
+      "gifts": 4
+     },
+     {
+      "committee_id": "C00744946",
+      "name": "Harris Victory Fund",
+      "type": "PAC - Nonqualified",
+      "party": "Unknown / nonpartisan",
+      "total": 2163.07,
+      "gifts": 2
+     },
+     {
+      "committee_id": "C00781229",
+      "name": "Guarding Against Pandemics Pac",
+      "type": "Hybrid PAC (with Non-Contribution Account) - Qualified",
+      "party": "Unknown / nonpartisan",
+      "total": 2000.0,
+      "gifts": 1
+     },
+     {
+      "committee_id": "C00923706",
+      "name": "Alex Bores For Ny",
+      "type": "House",
+      "party": "DEMOCRATIC PARTY",
+      "total": 1400.0,
+      "gifts": 2
+     }
+    ],
+    "recipient_count": 5
+   },
+   {
+    "name": "Evgenia Nitishinskaya",
+    "total": 14000.0,
+    "gifts": 4,
+    "employers": [
+     "OPENAI"
+    ],
+    "cycles": {
+     "2026": 14000.0
+    },
+    "top_recipients": [
+     {
+      "committee_id": "C00909283",
+      "name": "Scott Wiener For Congress",
+      "type": "House",
+      "party": "DEMOCRATIC PARTY",
+      "total": 7000.0,
+      "gifts": 2
+     },
+     {
+      "committee_id": "C00923706",
+      "name": "Alex Bores For Ny",
+      "type": "House",
+      "party": "DEMOCRATIC PARTY",
+      "total": 7000.0,
+      "gifts": 2
+     }
+    ],
+    "recipient_count": 2
+   },
+   {
+    "name": "Gilman Tolle",
+    "total": 13923.08,
+    "gifts": 12,
+    "employers": [
+     "OPENAI"
+    ],
+    "cycles": {
+     "2026": 13923.08
+    },
+    "top_recipients": [
+     {
+      "committee_id": "C00909283",
+      "name": "Scott Wiener For Congress",
+      "type": "House",
+      "party": "DEMOCRATIC PARTY",
+      "total": 7000.0,
+      "gifts": 3
+     },
+     {
+      "committee_id": "C00915645",
+      "name": "Josh Turek For Iowa",
+      "type": "Senate",
+      "party": "DEMOCRATIC PARTY",
+      "total": 769.24,
+      "gifts": 1
+     },
+     {
+      "committee_id": "C00795211",
+      "name": "Don Davis For Nc",
+      "type": "House",
+      "party": "DEMOCRATIC PARTY",
+      "total": 769.23,
+      "gifts": 1
+     },
+     {
+      "committee_id": "C00896670",
+      "name": "Manny Rutinel For Congress",
+      "type": "House",
+      "party": "DEMOCRATIC PARTY",
+      "total": 769.23,
+      "gifts": 1
+     },
+     {
+      "committee_id": "C00916452",
+      "name": "Lindsay For Iowa",
+      "type": "House",
+      "party": "DEMOCRATIC PARTY",
+      "total": 769.23,
+      "gifts": 1
+     },
+     {
+      "committee_id": "C00919985",
+      "name": "Bobby Pulido For Texas",
+      "type": "House",
+      "party": "DEMOCRATIC PARTY",
+      "total": 769.23,
+      "gifts": 1
+     },
+     {
+      "committee_id": "C00922799",
+      "name": "Johnny Garcia For Congress",
+      "type": "House",
+      "party": "DEMOCRATIC PARTY",
+      "total": 769.23,
+      "gifts": 1
+     },
+     {
+      "committee_id": "C00926949",
+      "name": "Dalton For Florida",
+      "type": "House",
+      "party": "DEMOCRATIC PARTY",
+      "total": 769.23,
+      "gifts": 1
+     },
+     {
+      "committee_id": "C00933978",
+      "name": "Alaskans For Mary",
+      "type": "Senate",
+      "party": "DEMOCRATIC PARTY",
+      "total": 769.23,
+      "gifts": 1
+     },
+     {
+      "committee_id": "C00935437",
+      "name": "Bill Hill For Alaskans",
+      "type": "House",
+      "party": "INDEPENDENT",
+      "total": 769.23,
+      "gifts": 1
+     }
+    ],
+    "recipient_count": 10
+   },
+   {
+    "name": "Dave Cummings",
+    "total": 13300.0,
+    "gifts": 12,
+    "employers": [
+     "OPENAI",
+     "OPENAI L.P.",
+     "OPENAI, LP"
+    ],
+    "cycles": {
+     "2024": 300.0,
+     "2026": 13000.0
+    },
+    "top_recipients": [
+     {
+      "committee_id": "C00653816",
+      "name": "Committee To Elect Jared Golden",
+      "type": "House",
+      "party": "DEMOCRATIC PARTY",
+      "total": 1500.0,
+      "gifts": 1
+     },
+     {
+      "committee_id": "C00655613",
+      "name": "Susie Lee For Congress",
+      "type": "House",
+      "party": "DEMOCRATIC PARTY",
+      "total": 1500.0,
+      "gifts": 1
+     },
+     {
+      "committee_id": "C00787820",
+      "name": "Christina Bohannan For Congress",
+      "type": "House",
+      "party": "DEMOCRATIC PARTY",
+      "total": 1500.0,
+      "gifts": 1
+     },
+     {
+      "committee_id": "C00844993",
+      "name": "Cooke For Congress",
+      "type": "House",
+      "party": "DEMOCRATIC PARTY",
+      "total": 1500.0,
+      "gifts": 1
+     },
+     {
+      "committee_id": "C00852368",
+      "name": "Friends Of Janelle Stelson",
+      "type": "House",
+      "party": "DEMOCRATIC PARTY",
+      "total": 1500.0,
+      "gifts": 1
+     },
+     {
+      "committee_id": "C00897090",
+      "name": "Mendoza For Congress",
+      "type": "House",
+      "party": "DEMOCRATIC PARTY",
+      "total": 1500.0,
+      "gifts": 1
+     },
+     {
+      "committee_id": "C00901348",
+      "name": "Bob Harvie For Congress",
+      "type": "House",
+      "party": "DEMOCRATIC PARTY",
+      "total": 1500.0,
+      "gifts": 1
+     },
+     {
+      "committee_id": "C00918151",
+      "name": "Paige For Pa",
+      "type": "House",
+      "party": "DEMOCRATIC PARTY",
+      "total": 1500.0,
+      "gifts": 1
+     },
+     {
+      "committee_id": "C00923706",
+      "name": "Alex Bores For Ny",
+      "type": "House",
+      "party": "DEMOCRATIC PARTY",
+      "total": 500.0,
+      "gifts": 1
+     },
+     {
+      "committee_id": "C00412304",
+      "name": "Montanans For Tester",
+      "type": "Senate",
+      "party": "DEMOCRATIC PARTY",
+      "total": 300.0,
+      "gifts": 1
+     }
+    ],
+    "recipient_count": 12
+   },
+   {
+    "name": "Miki Habryn",
+    "total": 13200.0,
+    "gifts": 3,
+    "employers": [
+     "OPENAI"
+    ],
+    "cycles": {
+     "2024": 13200.0
+    },
+    "top_recipients": [
+     {
+      "committee_id": "C00703975",
+      "name": "Fight For The People Pac",
+      "type": "PAC - Nonqualified",
+      "party": "DEMOCRATIC PARTY",
+      "total": 6600.0,
+      "gifts": 2
+     },
+     {
+      "committee_id": "C00744946",
+      "name": "Harris Victory Fund",
+      "type": "PAC - Nonqualified",
+      "party": "Unknown / nonpartisan",
+      "total": 6600.0,
+      "gifts": 1
+     }
+    ],
+    "recipient_count": 2
+   },
+   {
+    "name": "Debbie Mesloh",
+    "total": 12450.0,
+    "gifts": 12,
+    "employers": [
+     "OPENAI"
+    ],
+    "cycles": {
+     "2024": 7950.0,
+     "2026": 4500.0
+    },
+    "top_recipients": [
+     {
+      "committee_id": "C00703975",
+      "name": "Fight For The People Pac",
+      "type": "PAC - Nonqualified",
+      "party": "DEMOCRATIC PARTY",
+      "total": 3300.0,
+      "gifts": 1
+     },
+     {
+      "committee_id": "C00744946",
+      "name": "Harris Victory Fund",
+      "type": "PAC - Nonqualified",
+      "party": "Unknown / nonpartisan",
+      "total": 3300.0,
+      "gifts": 1
+     },
+     {
+      "committee_id": "C00443689",
+      "name": "People For Ben",
+      "type": "Senate",
+      "party": "DEMOCRATIC PARTY",
+      "total": 1000.0,
+      "gifts": 1
+     },
+     {
+      "committee_id": "C00720565",
+      "name": "Lujan Victory Fund",
+      "type": "PAC - Nonqualified",
+      "party": "Unknown / nonpartisan",
+      "total": 1000.0,
+      "gifts": 1
+     },
+     {
+      "committee_id": "C00913566",
+      "name": "Cooper For North Carolina",
+      "type": "Senate",
+      "party": "DEMOCRATIC PARTY",
+      "total": 1000.0,
+      "gifts": 1
+     },
+     {
+      "committee_id": "C00913574",
+      "name": "Cooper Victory Fund",
+      "type": "PAC - Nonqualified",
+      "party": "Unknown / nonpartisan",
+      "total": 1000.0,
+      "gifts": 1
+     },
+     {
+      "committee_id": "C00409730",
+      "name": "New Democrat Coalition Action Fund",
+      "type": "PAC - Qualified",
+      "party": "Unknown / nonpartisan",
+      "total": 500.0,
+      "gifts": 1
+     },
+     {
+      "committee_id": "C00105668",
+      "name": "California Democratic Party",
+      "type": "Party - Qualified",
+      "party": "DEMOCRATIC PARTY",
+      "total": 350.0,
+      "gifts": 1
+     },
+     {
+      "committee_id": "C00558627",
+      "name": "Gallego For Arizona",
+      "type": "Senate",
+      "party": "DEMOCRATIC PARTY",
+      "total": 250.0,
+      "gifts": 1
+     },
+     {
+      "committee_id": "C00840017",
+      "name": "Alsobrooks For Senate",
+      "type": "Senate",
+      "party": "DEMOCRATIC PARTY",
+      "total": 250.0,
+      "gifts": 1
+     }
+    ],
+    "recipient_count": 12
+   },
+   {
+    "name": "Johanna Shelton",
+    "total": 10840.0,
+    "gifts": 25,
+    "employers": [
+     "OPENAI"
+    ],
+    "cycles": {
+     "2026": 10840.0
+    },
+    "top_recipients": [
+     {
+      "committee_id": "C00718866",
+      "name": "Jon Ossoff For Senate",
+      "type": "Senate",
+      "party": "DEMOCRATIC PARTY",
+      "total": 2000.0,
+      "gifts": 1
+     },
+     {
+      "committee_id": "C00750919",
+      "name": "Ossoff Victory Fund",
+      "type": "PAC - Nonqualified",
+      "party": "Unknown / nonpartisan",
+      "total": 2000.0,
+      "gifts": 1
+     },
+     {
+      "committee_id": "C00196774",
+      "name": "The Markey Committee",
+      "type": "Senate",
+      "party": "DEMOCRATIC PARTY",
+      "total": 1500.0,
+      "gifts": 3
+     },
+     {
+      "committee_id": "C00698340",
+      "name": "Markey Victory Fund",
+      "type": "PAC - Nonqualified",
+      "party": "Unknown / nonpartisan",
+      "total": 1500.0,
+      "gifts": 3
+     },
+     {
+      "committee_id": "C00903039",
+      "name": "Haley Stevens For Senate",
+      "type": "Senate",
+      "party": "DEMOCRATIC PARTY",
+      "total": 500.0,
+      "gifts": 1
+     },
+     {
+      "committee_id": "C00913566",
+      "name": "Cooper For North Carolina",
+      "type": "Senate",
+      "party": "DEMOCRATIC PARTY",
+      "total": 500.0,
+      "gifts": 1
+     },
+     {
+      "committee_id": "C00913574",
+      "name": "Cooper Victory Fund",
+      "type": "PAC - Nonqualified",
+      "party": "Unknown / nonpartisan",
+      "total": 500.0,
+      "gifts": 1
+     },
+     {
+      "committee_id": "C00919084",
+      "name": "Talarico For Texas",
+      "type": "Senate",
+      "party": "DEMOCRATIC PARTY",
+      "total": 500.0,
+      "gifts": 1
+     },
+     {
+      "committee_id": "C00919985",
+      "name": "Bobby Pulido For Texas",
+      "type": "House",
+      "party": "DEMOCRATIC PARTY",
+      "total": 500.0,
+      "gifts": 1
+     },
+     {
+      "committee_id": "C00923144",
+      "name": "Mills For Maine",
+      "type": "Senate",
+      "party": "DEMOCRATIC PARTY",
+      "total": 500.0,
+      "gifts": 1
+     }
+    ],
+    "recipient_count": 13
+   },
+   {
+    "name": "Phillip Guo",
+    "total": 10500.0,
+    "gifts": 3,
+    "employers": [
+     "OPENAI"
+    ],
+    "cycles": {
+     "2026": 10500.0
+    },
+    "top_recipients": [
+     {
+      "committee_id": "C00923706",
+      "name": "Alex Bores For Ny",
+      "type": "House",
+      "party": "DEMOCRATIC PARTY",
+      "total": 7000.0,
+      "gifts": 2
+     },
+     {
+      "committee_id": "C00896670",
+      "name": "Manny Rutinel For Congress",
+      "type": "House",
+      "party": "DEMOCRATIC PARTY",
+      "total": 3500.0,
+      "gifts": 1
+     }
+    ],
+    "recipient_count": 2
+   },
+   {
+    "name": "Chris Hallacy",
+    "total": 10300.0,
+    "gifts": 4,
+    "employers": [
+     "OPENAI"
+    ],
+    "cycles": {
+     "2026": 10300.0
+    },
+    "top_recipients": [
+     {
+      "committee_id": "C00909283",
+      "name": "Scott Wiener For Congress",
+      "type": "House",
+      "party": "DEMOCRATIC PARTY",
+      "total": 10300.0,
+      "gifts": 4
+     }
+    ],
+    "recipient_count": 1
+   },
+   {
+    "name": "Michael Schade",
+    "total": 10000.0,
+    "gifts": 3,
+    "employers": [
+     "OPENAI"
+    ],
+    "cycles": {
+     "2024": 10000.0
+    },
+    "top_recipients": [
+     {
+      "committee_id": "C00703975",
+      "name": "Fight For The People Pac",
+      "type": "PAC - Nonqualified",
+      "party": "DEMOCRATIC PARTY",
+      "total": 5000.0,
+      "gifts": 2
+     },
+     {
+      "committee_id": "C00744946",
+      "name": "Harris Victory Fund",
+      "type": "PAC - Nonqualified",
+      "party": "Unknown / nonpartisan",
+      "total": 5000.0,
+      "gifts": 1
+     }
+    ],
+    "recipient_count": 2
+   },
+   {
+    "name": "Jan Leike",
+    "total": 9900.0,
+    "gifts": 2,
+    "employers": [
+     "OPENAI"
+    ],
+    "cycles": {
+     "2024": 9900.0
+    },
+    "top_recipients": [
+     {
+      "committee_id": "C00703975",
+      "name": "Fight For The People Pac",
+      "type": "PAC - Nonqualified",
+      "party": "DEMOCRATIC PARTY",
+      "total": 9900.0,
+      "gifts": 2
+     }
+    ],
+    "recipient_count": 1
+   },
+   {
+    "name": "Peter Ragone",
+    "total": 9000.0,
+    "gifts": 4,
+    "employers": [
+     "OPENAI"
+    ],
+    "cycles": {
+     "2026": 9000.0
+    },
+    "top_recipients": [
+     {
+      "committee_id": "C00443689",
+      "name": "People For Ben",
+      "type": "Senate",
+      "party": "DEMOCRATIC PARTY",
+      "total": 3500.0,
+      "gifts": 1
+     },
+     {
+      "committee_id": "C00720565",
+      "name": "Lujan Victory Fund",
+      "type": "PAC - Nonqualified",
+      "party": "Unknown / nonpartisan",
+      "total": 3500.0,
+      "gifts": 1
+     },
+     {
+      "committee_id": "C00913566",
+      "name": "Cooper For North Carolina",
+      "type": "Senate",
+      "party": "DEMOCRATIC PARTY",
+      "total": 1000.0,
+      "gifts": 1
+     },
+     {
+      "committee_id": "C00913574",
+      "name": "Cooper Victory Fund",
+      "type": "PAC - Nonqualified",
+      "party": "Unknown / nonpartisan",
+      "total": 1000.0,
+      "gifts": 1
+     }
+    ],
+    "recipient_count": 4
+   },
+   {
+    "name": "William Douglas",
+    "total": 8962.5,
+    "gifts": 8,
+    "employers": [
+     "OPENAI"
+    ],
+    "cycles": {
+     "2024": 1962.5,
+     "2026": 7000.0
+    },
+    "top_recipients": [
+     {
+      "committee_id": "C00896670",
+      "name": "Manny Rutinel For Congress",
+      "type": "House",
+      "party": "DEMOCRATIC PARTY",
+      "total": 7000.0,
+      "gifts": 2
+     },
+     {
+      "committee_id": "C00703975",
+      "name": "Fight For The People Pac",
+      "type": "PAC - Nonqualified",
+      "party": "DEMOCRATIC PARTY",
+      "total": 850.0,
+      "gifts": 2
+     },
+     {
+      "committee_id": "C00744946",
+      "name": "Harris Victory Fund",
+      "type": "PAC - Nonqualified",
+      "party": "Unknown / nonpartisan",
+      "total": 850.0,
+      "gifts": 2
+     },
+     {
+      "committee_id": "C00010603",
+      "name": "Dnc Services Corp / Democratic National Committee",
+      "type": "Party - Qualified",
+      "party": "DEMOCRATIC PARTY",
+      "total": 250.0,
+      "gifts": 1
+     },
+     {
+      "committee_id": "C00401224",
+      "name": "Actblue",
+      "type": "Hybrid PAC (with Non-Contribution Account) - Nonqualified",
+      "party": "Unknown / nonpartisan",
+      "total": 12.5,
+      "gifts": 1
+     }
+    ],
+    "recipient_count": 5
+   },
+   {
+    "name": "Joshua Davis",
+    "total": 8750.0,
+    "gifts": 5,
+    "employers": [
+     "OPENAI OPCO LLC"
+    ],
+    "cycles": {
+     "2026": 8750.0
+    },
+    "top_recipients": [
+     {
+      "committee_id": "C00913566",
+      "name": "Cooper For North Carolina",
+      "type": "Senate",
+      "party": "DEMOCRATIC PARTY",
+      "total": 3500.0,
+      "gifts": 1
+     },
+     {
+      "committee_id": "C00913574",
+      "name": "Cooper Victory Fund",
+      "type": "PAC - Nonqualified",
+      "party": "Unknown / nonpartisan",
+      "total": 3500.0,
+      "gifts": 1
+     },
+     {
+      "committee_id": "C00010603",
+      "name": "Dnc Services Corp / Democratic National Committee",
+      "type": "Party - Qualified",
+      "party": "DEMOCRATIC PARTY",
+      "total": 1000.0,
+      "gifts": 1
+     },
+     {
+      "committee_id": "C00834291",
+      "name": "Lateefah For Congress",
+      "type": "House",
+      "party": "DEMOCRATIC PARTY",
+      "total": 750.0,
+      "gifts": 2
+     }
+    ],
+    "recipient_count": 4
+   },
+   {
+    "name": "Scott Gray",
+    "total": 8602.04,
+    "gifts": 7,
+    "employers": [
+     "OPENAI"
+    ],
+    "cycles": {
+     "2022": 1000.0,
+     "2024": 7602.04
+    },
+    "top_recipients": [
+     {
+      "committee_id": "C00703975",
+      "name": "Fight For The People Pac",
+      "type": "PAC - Nonqualified",
+      "party": "DEMOCRATIC PARTY",
+      "total": 6600.0,
+      "gifts": 3
+     },
+     {
+      "committee_id": "C00708479",
+      "name": "Arballo For Congress",
+      "type": "House",
+      "party": "DEMOCRATIC PARTY",
+      "total": 1000.0,
+      "gifts": 1
+     },
+     {
+      "committee_id": "C00839597",
+      "name": "Friends Of Colin Allred 2024",
+      "type": "Senate",
+      "party": "DEMOCRATIC PARTY",
+      "total": 1000.0,
+      "gifts": 1
+     },
+     {
+      "committee_id": "C00694323",
+      "name": "Winred",
+      "type": "Hybrid PAC (with Non-Contribution Account) - Nonqualified",
+      "party": "Unknown / nonpartisan",
+      "total": 2.04,
+      "gifts": 2
+     }
+    ],
+    "recipient_count": 4
+   },
+   {
+    "name": "Ann Oleary",
+    "total": 8500.0,
+    "gifts": 4,
+    "employers": [
+     "OPENAI"
+    ],
+    "cycles": {
+     "2026": 8500.0
+    },
+    "top_recipients": [
+     {
+      "committee_id": "C00089243",
+      "name": "Massachusetts Democratic State Committee - Fed Fund",
+      "type": "Party - Qualified",
+      "party": "DEMOCRATIC PARTY",
+      "total": 2500.0,
+      "gifts": 1
+     },
+     {
+      "committee_id": "C00913566",
+      "name": "Cooper For North Carolina",
+      "type": "Senate",
+      "party": "DEMOCRATIC PARTY",
+      "total": 2500.0,
+      "gifts": 1
+     },
+     {
+      "committee_id": "C00913574",
+      "name": "Cooper Victory Fund",
+      "type": "PAC - Nonqualified",
+      "party": "Unknown / nonpartisan",
+      "total": 2500.0,
+      "gifts": 1
+     },
+     {
+      "committee_id": "C00706861",
+      "name": "Mark Kelly Victory Fund",
+      "type": "PAC - Nonqualified",
+      "party": "Unknown / nonpartisan",
+      "total": 1000.0,
+      "gifts": 1
+     }
+    ],
+    "recipient_count": 4
+   },
+   {
+    "name": "Joshua Clymer",
+    "total": 8500.0,
+    "gifts": 2,
+    "employers": [
+     "OPENAI"
+    ],
+    "cycles": {
+     "2026": 8500.0
+    },
+    "top_recipients": [
+     {
+      "committee_id": "C00949487",
+      "name": "Guardrails Alliance",
+      "type": "Super PAC (Independent Expenditure-Only)",
+      "party": "Unknown / nonpartisan",
+      "total": 5000.0,
+      "gifts": 1
+     },
+     {
+      "committee_id": "C00923706",
+      "name": "Alex Bores For Ny",
+      "type": "House",
+      "party": "DEMOCRATIC PARTY",
+      "total": 3500.0,
+      "gifts": 1
+     }
+    ],
+    "recipient_count": 2
+   },
+   {
+    "name": "Olaoluwa Okelola",
+    "total": 8300.0,
+    "gifts": 4,
+    "employers": [
+     "OPENAI"
+    ],
+    "cycles": {
+     "2026": 8300.0
+    },
+    "top_recipients": [
+     {
+      "committee_id": "C00909283",
+      "name": "Scott Wiener For Congress",
+      "type": "House",
+      "party": "DEMOCRATIC PARTY",
+      "total": 8300.0,
+      "gifts": 4
+     }
+    ],
+    "recipient_count": 1
+   },
+   {
+    "name": "Marisa Moret",
+    "total": 7500.0,
+    "gifts": 4,
+    "employers": [
+     "OPENAI"
+    ],
+    "cycles": {
+     "2024": 1000.0,
+     "2026": 6500.0
+    },
+    "top_recipients": [
+     {
+      "committee_id": "C00443689",
+      "name": "People For Ben",
+      "type": "Senate",
+      "party": "DEMOCRATIC PARTY",
+      "total": 2500.0,
+      "gifts": 1
+     },
+     {
+      "committee_id": "C00720565",
+      "name": "Lujan Victory Fund",
+      "type": "PAC - Nonqualified",
+      "party": "Unknown / nonpartisan",
+      "total": 2500.0,
+      "gifts": 1
+     },
+     {
+      "committee_id": "C00409730",
+      "name": "New Democrat Coalition Action Fund",
+      "type": "PAC - Qualified",
+      "party": "Unknown / nonpartisan",
+      "total": 1500.0,
+      "gifts": 1
+     },
+     {
+      "committee_id": "C00858688",
+      "name": "Liccardo For Congress",
+      "type": "House",
+      "party": "DEMOCRATIC PARTY",
+      "total": 1000.0,
+      "gifts": 1
+     }
+    ],
+    "recipient_count": 4
+   },
+   {
+    "name": "Ari Weinstein",
+    "total": 7500.0,
+    "gifts": 6,
+    "employers": [
+     "OPENAI"
+    ],
+    "cycles": {
+     "2026": 7500.0
+    },
+    "top_recipients": [
+     {
+      "committee_id": "C00907923",
+      "name": "Build The Barn Pac",
+      "type": "Hybrid PAC (with Non-Contribution Account) - Nonqualified",
+      "party": "DEMOCRATIC PARTY",
+      "total": 3500.0,
+      "gifts": 2
+     },
+     {
+      "committee_id": "C00167130",
+      "name": "Pennsylvania Democratic Party",
+      "type": "Party - Qualified",
+      "party": "DEMOCRATIC PARTY",
+      "total": 2000.0,
+      "gifts": 2
+     },
+     {
+      "committee_id": "C00931287",
+      "name": "Cognetti Victory Fund",
+      "type": "PAC - Nonqualified",
+      "party": "Unknown / nonpartisan",
+      "total": 1000.0,
+      "gifts": 1
+     },
+     {
+      "committee_id": "C00951996",
+      "name": "Bob Brooks Victory Fund",
+      "type": "PAC - Nonqualified",
+      "party": "Unknown / nonpartisan",
+      "total": 1000.0,
+      "gifts": 1
+     }
+    ],
+    "recipient_count": 4
+   },
+   {
+    "name": "Donald Fowler",
+    "total": 7004.0,
+    "gifts": 7,
+    "employers": [
+     "OPENAI"
+    ],
+    "cycles": {
+     "2026": 7004.0
+    },
+    "top_recipients": [
+     {
+      "committee_id": "C00409730",
+      "name": "New Democrat Coalition Action Fund",
+      "type": "PAC - Qualified",
+      "party": "Unknown / nonpartisan",
+      "total": 1002.0,
+      "gifts": 1
+     },
+     {
+      "committee_id": "C00607200",
+      "name": "Suozzi For Congress",
+      "type": "House",
+      "party": "DEMOCRATIC PARTY",
+      "total": 1002.0,
+      "gifts": 1
+     },
+     {
+      "committee_id": "C00806174",
+      "name": "Marie For Congress",
+      "type": "House",
+      "party": "DEMOCRATIC PARTY",
+      "total": 1000.0,
+      "gifts": 1
+     },
+     {
+      "committee_id": "C00897165",
+      "name": "Rebecca Bennett For Congress",
+      "type": "House",
+      "party": "DEMOCRATIC PARTY",
+      "total": 1000.0,
+      "gifts": 1
+     },
+     {
+      "committee_id": "C00901678",
+      "name": "Christina For Congress",
+      "type": "House",
+      "party": "DEMOCRATIC PARTY",
+      "total": 1000.0,
+      "gifts": 1
+     },
+     {
+      "committee_id": "C00913566",
+      "name": "Cooper For North Carolina",
+      "type": "Senate",
+      "party": "DEMOCRATIC PARTY",
+      "total": 1000.0,
+      "gifts": 1
+     },
+     {
+      "committee_id": "C00913574",
+      "name": "Cooper Victory Fund",
+      "type": "PAC - Nonqualified",
+      "party": "Unknown / nonpartisan",
+      "total": 1000.0,
+      "gifts": 1
+     }
+    ],
+    "recipient_count": 7
+   },
+   {
+    "name": "Rami Alrfou",
+    "total": 7000.0,
+    "gifts": 2,
+    "employers": [
+     "OPENAI"
+    ],
+    "cycles": {
+     "2026": 7000.0
+    },
+    "top_recipients": [
+     {
+      "committee_id": "C00503185",
+      "name": "Ro For Congress Inc",
+      "type": "House",
+      "party": "DEMOCRATIC PARTY",
+      "total": 7000.0,
+      "gifts": 2
+     }
+    ],
+    "recipient_count": 1
+   },
+   {
+    "name": "Bradford Lightcap",
+    "total": 7000.0,
+    "gifts": 2,
+    "employers": [
+     "OPENAI LP"
+    ],
+    "cycles": {
+     "2026": 7000.0
+    },
+    "top_recipients": [
+     {
+      "committee_id": "C00575050",
+      "name": "Lahood For Congress",
+      "type": "House",
+      "party": "REPUBLICAN PARTY",
+      "total": 3500.0,
+      "gifts": 1
+     },
+     {
+      "committee_id": "C00694323",
+      "name": "Winred",
+      "type": "Hybrid PAC (with Non-Contribution Account) - Nonqualified",
+      "party": "Unknown / nonpartisan",
+      "total": 3500.0,
+      "gifts": 1
+     }
+    ],
+    "recipient_count": 2
+   },
+   {
+    "name": "Michael Trinh",
+    "total": 7000.0,
+    "gifts": 2,
+    "employers": [
+     "OPENAI"
+    ],
+    "cycles": {
+     "2026": 7000.0
+    },
+    "top_recipients": [
+     {
+      "committee_id": "C00913566",
+      "name": "Cooper For North Carolina",
+      "type": "Senate",
+      "party": "DEMOCRATIC PARTY",
+      "total": 3500.0,
+      "gifts": 1
+     },
+     {
+      "committee_id": "C00913574",
+      "name": "Cooper Victory Fund",
+      "type": "PAC - Nonqualified",
+      "party": "Unknown / nonpartisan",
+      "total": 3500.0,
+      "gifts": 1
+     }
+    ],
+    "recipient_count": 2
+   },
+   {
+    "name": "Wayne Chang",
+    "total": 6800.0,
+    "gifts": 2,
+    "employers": [
+     "OPENAI"
+    ],
+    "cycles": {
+     "2024": 3300.0,
+     "2026": 3500.0
+    },
+    "top_recipients": [
+     {
+      "committee_id": "C00639146",
+      "name": "Josh Harder For Congress",
+      "type": "House",
+      "party": "DEMOCRATIC PARTY",
+      "total": 6800.0,
+      "gifts": 2
+     }
+    ],
+    "recipient_count": 1
+   },
+   {
+    "name": "Ryan Beiermeister",
+    "total": 6050.0,
+    "gifts": 20,
+    "employers": [
+     "OPENAI"
+    ],
+    "cycles": {
+     "2024": 5050.0,
+     "2026": 1000.0
+    },
+    "top_recipients": [
+     {
+      "committee_id": "C00703975",
+      "name": "Fight For The People Pac",
+      "type": "PAC - Nonqualified",
+      "party": "DEMOCRATIC PARTY",
+      "total": 2600.0,
+      "gifts": 5
+     },
+     {
+      "committee_id": "C00744946",
+      "name": "Harris Victory Fund",
+      "type": "PAC - Nonqualified",
+      "party": "Unknown / nonpartisan",
+      "total": 2000.0,
+      "gifts": 8
+     },
+     {
+      "committee_id": "C00010603",
+      "name": "Dnc Services Corp / Democratic National Committee",
+      "type": "Party - Qualified",
+      "party": "DEMOCRATIC PARTY",
+      "total": 1250.0,
+      "gifts": 5
+     },
+     {
+      "committee_id": "C00839597",
+      "name": "Friends Of Colin Allred 2024",
+      "type": "Senate",
+      "party": "DEMOCRATIC PARTY",
+      "total": 200.0,
+      "gifts": 2
+     }
+    ],
+    "recipient_count": 4
+   },
+   {
+    "name": "Shivakumar Venkataraman",
+    "total": 6000.0,
+    "gifts": 4,
+    "employers": [
+     "OPENAI"
+    ],
+    "cycles": {
+     "2024": 6000.0
+    },
+    "top_recipients": [
+     {
+      "committee_id": "C00010603",
+      "name": "Dnc Services Corp / Democratic National Committee",
+      "type": "Party - Qualified",
+      "party": "DEMOCRATIC PARTY",
+      "total": 2000.0,
+      "gifts": 1
+     },
+     {
+      "committee_id": "C00703975",
+      "name": "Fight For The People Pac",
+      "type": "PAC - Nonqualified",
+      "party": "DEMOCRATIC PARTY",
+      "total": 2000.0,
+      "gifts": 2
+     },
+     {
+      "committee_id": "C00744946",
+      "name": "Harris Victory Fund",
+      "type": "PAC - Nonqualified",
+      "party": "Unknown / nonpartisan",
+      "total": 2000.0,
+      "gifts": 1
+     }
+    ],
+    "recipient_count": 3
+   }
+  ],
+  "anthropic": [
+   {
+    "name": "Peter Lofgren",
+    "total": 2289346.0,
+    "gifts": 213,
+    "employers": [
+     "ANTHROPIC",
+     "ANTHROPIC PBC"
+    ],
+    "cycles": {
+     "2024": 5000.0,
+     "2026": 2284346.0
+    },
+    "top_recipients": [
+     {
+      "committee_id": "C00930503",
+      "name": "Public First",
+      "type": "Super PAC (Independent Expenditure-Only)",
+      "party": "Unknown / nonpartisan",
+      "total": 999900.0,
+      "gifts": 1
+     },
+     {
+      "committee_id": "C00027466",
+      "name": "Nrsc",
+      "type": "Party - Qualified",
+      "party": "REPUBLICAN PARTY",
+      "total": 174923.0,
+      "gifts": 9
+     },
+     {
+      "committee_id": "C00897918",
+      "name": "One Team Senate Majority",
+      "type": "PAC - Nonqualified",
+      "party": "Unknown / nonpartisan",
+      "total": 68000.0,
+      "gifts": 2
+     },
+     {
+      "committee_id": "C00075820",
+      "name": "Nrcc",
+      "type": "Party - Qualified",
+      "party": "REPUBLICAN PARTY",
+      "total": 66050.0,
+      "gifts": 5
+     },
+     {
+      "committee_id": "C00829705",
+      "name": "Winning For America Fund",
+      "type": "PAC - Nonqualified",
+      "party": "Unknown / nonpartisan",
+      "total": 60123.0,
+      "gifts": 2
+     },
+     {
+      "committee_id": "C00927939",
+      "name": "Crawford Victory Committee",
+      "type": "PAC - Nonqualified",
+      "party": "Unknown / nonpartisan",
+      "total": 35000.0,
+      "gifts": 2
+     },
+     {
+      "committee_id": "C00832949",
+      "name": "Pete Ricketts Victory Fund",
+      "type": "PAC - Nonqualified",
+      "party": "Unknown / nonpartisan",
+      "total": 25000.0,
+      "gifts": 2
+     },
+     {
+      "committee_id": "C00943977",
+      "name": "Juliana Victory Fund",
+      "type": "PAC - Nonqualified",
+      "party": "Unknown / nonpartisan",
+      "total": 24000.0,
+      "gifts": 2
+     },
+     {
+      "committee_id": "C00689836",
+      "name": "Reschenthaler Victory Fund",
+      "type": "PAC - Nonqualified",
+      "party": "Unknown / nonpartisan",
+      "total": 20000.0,
+      "gifts": 1
+     },
+     {
+      "committee_id": "C00774703",
+      "name": "Cotton Majority Committee",
+      "type": "PAC - Nonqualified",
+      "party": "Unknown / nonpartisan",
+      "total": 18500.0,
+      "gifts": 2
+     }
+    ],
+    "recipient_count": 153
+   },
+   {
+    "name": "Daniel Ziegler",
+    "total": 1735100.0,
+    "gifts": 180,
+    "employers": [
+     "ANTHROPIC PBC",
+     "ANTHROPIC",
+     "ANTHROPIC, MACHINE LEARNING",
+     "ANTHROPIC, PBC"
+    ],
+    "cycles": {
+     "2024": 1500.0,
+     "2026": 1733600.0
+    },
+    "top_recipients": [
+     {
+      "committee_id": "C00928069",
+      "name": "Dream Nyc",
+      "type": "Super PAC (Independent Expenditure-Only)",
+      "party": "Unknown / nonpartisan",
+      "total": 790000.0,
+      "gifts": 6
+     },
+     {
+      "committee_id": "C00042366",
+      "name": "Dscc",
+      "type": "Party - Qualified",
+      "party": "DEMOCRATIC PARTY",
+      "total": 57300.0,
+      "gifts": 2
+     },
+     {
+      "committee_id": "C00548818",
+      "name": "Team Hudson",
+      "type": "PAC - Nonqualified",
+      "party": "Unknown / nonpartisan",
+      "total": 50000.0,
+      "gifts": 2
+     },
+     {
+      "committee_id": "C00027466",
+      "name": "Nrsc",
+      "type": "Party - Qualified",
+      "party": "REPUBLICAN PARTY",
+      "total": 47800.0,
+      "gifts": 2
+     },
+     {
+      "committee_id": "C00075820",
+      "name": "Nrcc",
+      "type": "Party - Qualified",
+      "party": "REPUBLICAN PARTY",
+      "total": 44300.0,
+      "gifts": 3
+     },
+     {
+      "committee_id": "C00000935",
+      "name": "Dccc",
+      "type": "Party - Qualified",
+      "party": "DEMOCRATIC PARTY",
+      "total": 40000.0,
+      "gifts": 2
+     },
+     {
+      "committee_id": "C00750919",
+      "name": "Ossoff Victory Fund",
+      "type": "PAC - Nonqualified",
+      "party": "Unknown / nonpartisan",
+      "total": 32500.0,
+      "gifts": 2
+     },
+     {
+      "committee_id": "C00852012",
+      "name": "Team Mccormick",
+      "type": "PAC - Nonqualified",
+      "party": "Unknown / nonpartisan",
+      "total": 18200.0,
+      "gifts": 1
+     },
+     {
+      "committee_id": "C00897918",
+      "name": "One Team Senate Majority",
+      "type": "PAC - Nonqualified",
+      "party": "Unknown / nonpartisan",
+      "total": 17000.0,
+      "gifts": 2
+     },
+     {
+      "committee_id": "C00868091",
+      "name": "Lisa Mcclain Leadership Fund",
+      "type": "PAC - Nonqualified",
+      "party": "Unknown / nonpartisan",
+      "total": 15000.0,
+      "gifts": 1
+     }
+    ],
+    "recipient_count": 118
+   },
+   {
+    "name": "Dario Amodei",
+    "total": 1000000.0,
+    "gifts": 1,
+    "employers": [
+     "ANTHROPIC PBC"
+    ],
+    "cycles": {
+     "2026": 1000000.0
+    },
+    "top_recipients": [
+     {
+      "committee_id": "C00930503",
+      "name": "Public First",
+      "type": "Super PAC (Independent Expenditure-Only)",
+      "party": "Unknown / nonpartisan",
+      "total": 1000000.0,
+      "gifts": 1
+     }
+    ],
+    "recipient_count": 1
+   },
+   {
+    "name": "Todor Markov",
+    "total": 866796.0,
+    "gifts": 189,
+    "employers": [
+     "ANTHROPIC",
+     "ANTHROPIC PBC",
+     "ANTHROPIC, PBC",
+     "ANTHROPICAI"
+    ],
+    "cycles": {
+     "2026": 866796.0
+    },
+    "top_recipients": [
+     {
+      "committee_id": "C00042366",
+      "name": "Dscc",
+      "type": "Party - Qualified",
+      "party": "DEMOCRATIC PARTY",
+      "total": 45300.0,
+      "gifts": 3
+     },
+     {
+      "committee_id": "C00000935",
+      "name": "Dccc",
+      "type": "Party - Qualified",
+      "party": "DEMOCRATIC PARTY",
+      "total": 40000.0,
+      "gifts": 3
+     },
+     {
+      "committee_id": "C00027466",
+      "name": "Nrsc",
+      "type": "Party - Qualified",
+      "party": "REPUBLICAN PARTY",
+      "total": 30000.0,
+      "gifts": 2
+     },
+     {
+      "committee_id": "C00750919",
+      "name": "Ossoff Victory Fund",
+      "type": "PAC - Nonqualified",
+      "party": "Unknown / nonpartisan",
+      "total": 16000.0,
+      "gifts": 1
+     },
+     {
+      "committee_id": "C00487207",
+      "name": "Van Hollen Victory Fund",
+      "type": "PAC - Nonqualified",
+      "party": "Unknown / nonpartisan",
+      "total": 12000.0,
+      "gifts": 1
+     },
+     {
+      "committee_id": "C00616268",
+      "name": "Moran Victory Committee",
+      "type": "Senate",
+      "party": "Unknown / nonpartisan",
+      "total": 12000.0,
+      "gifts": 1
+     },
+     {
+      "committee_id": "C00698340",
+      "name": "Markey Victory Fund",
+      "type": "PAC - Nonqualified",
+      "party": "Unknown / nonpartisan",
+      "total": 12000.0,
+      "gifts": 1
+     },
+     {
+      "committee_id": "C00768762",
+      "name": "Gillibrand Victory Fund",
+      "type": "PAC - Nonqualified",
+      "party": "Unknown / nonpartisan",
+      "total": 12000.0,
+      "gifts": 1
+     },
+     {
+      "committee_id": "C00868117",
+      "name": "Adelante Fund",
+      "type": "PAC - Nonqualified",
+      "party": "Unknown / nonpartisan",
+      "total": 12000.0,
+      "gifts": 1
+     },
+     {
+      "committee_id": "C00869719",
+      "name": "Ted Budd Majority Committee 2028",
+      "type": "PAC - Nonqualified",
+      "party": "Unknown / nonpartisan",
+      "total": 12000.0,
+      "gifts": 1
+     }
+    ],
+    "recipient_count": 147
+   },
+   {
+    "name": "Steven Bills",
+    "total": 865300.0,
+    "gifts": 198,
+    "employers": [
+     "ANTHROPIC",
+     "ANTHROPIC PBC",
+     "ANTHROPIC, PBC",
+     "ANTHROPIC, PBC."
+    ],
+    "cycles": {
+     "2026": 865300.0
+    },
+    "top_recipients": [
+     {
+      "committee_id": "C00042366",
+      "name": "Dscc",
+      "type": "Party - Qualified",
+      "party": "DEMOCRATIC PARTY",
+      "total": 44800.0,
+      "gifts": 2
+     },
+     {
+      "committee_id": "C00750919",
+      "name": "Ossoff Victory Fund",
+      "type": "PAC - Nonqualified",
+      "party": "Unknown / nonpartisan",
+      "total": 20000.0,
+      "gifts": 1
+     },
+     {
+      "committee_id": "C00555888",
+      "name": "Friends Of Don Beyer",
+      "type": "House",
+      "party": "DEMOCRATIC PARTY",
+      "total": 14000.0,
+      "gifts": 4
+     },
+     {
+      "committee_id": "C00698340",
+      "name": "Markey Victory Fund",
+      "type": "PAC - Nonqualified",
+      "party": "Unknown / nonpartisan",
+      "total": 12000.0,
+      "gifts": 1
+     },
+     {
+      "committee_id": "C00714527",
+      "name": "Morelle Victory Fund",
+      "type": "PAC - Nonqualified",
+      "party": "Unknown / nonpartisan",
+      "total": 12000.0,
+      "gifts": 1
+     },
+     {
+      "committee_id": "C00660464",
+      "name": "Chris Pappas For Senate",
+      "type": "Senate",
+      "party": "DEMOCRATIC PARTY",
+      "total": 10500.0,
+      "gifts": 3
+     },
+     {
+      "committee_id": "C00041269",
+      "name": "Georgia Federal Elections Committee",
+      "type": "Party - Qualified",
+      "party": "DEMOCRATIC PARTY",
+      "total": 10000.0,
+      "gifts": 1
+     },
+     {
+      "committee_id": "C00089243",
+      "name": "Massachusetts Democratic State Committee - Fed Fund",
+      "type": "Party - Qualified",
+      "party": "DEMOCRATIC PARTY",
+      "total": 10000.0,
+      "gifts": 1
+     },
+     {
+      "committee_id": "C00104471",
+      "name": "New Jersey Democratic State Committee",
+      "type": "Party - Qualified",
+      "party": "DEMOCRATIC PARTY",
+      "total": 10000.0,
+      "gifts": 1
+     },
+     {
+      "committee_id": "C00392928",
+      "name": "San Francisco Democratic County Central Committee",
+      "type": "Party - Qualified",
+      "party": "DEMOCRATIC PARTY",
+      "total": 10000.0,
+      "gifts": 1
+     }
+    ],
+    "recipient_count": 138
+   },
+   {
+    "name": "Matt Bell",
+    "total": 855157.2,
+    "gifts": 33,
+    "employers": [
+     "ANTHROPIC"
+    ],
+    "cycles": {
+     "2024": 10827.87,
+     "2026": 844329.33
+    },
+    "top_recipients": [
+     {
+      "committee_id": "C00871368",
+      "name": "Project 218",
+      "type": "Super PAC (Independent Expenditure-Only)",
+      "party": "Unknown / nonpartisan",
+      "total": 760307.0,
+      "gifts": 3
+     },
+     {
+      "committee_id": "C00744599",
+      "name": "Hickenlooper Victory Fund",
+      "type": "PAC - Nonqualified",
+      "party": "Unknown / nonpartisan",
+      "total": 8500.0,
+      "gifts": 1
+     },
+     {
+      "committee_id": "C00817379",
+      "name": "Lawler Victory Fund",
+      "type": "PAC - Nonqualified",
+      "party": "Unknown / nonpartisan",
+      "total": 8500.0,
+      "gifts": 1
+     },
+     {
+      "committee_id": "C00888156",
+      "name": "Troy Carter Victory Fund",
+      "type": "PAC - Nonqualified",
+      "party": "Unknown / nonpartisan",
+      "total": 8500.0,
+      "gifts": 1
+     },
+     {
+      "committee_id": "C00909283",
+      "name": "Scott Wiener For Congress",
+      "type": "House",
+      "party": "DEMOCRATIC PARTY",
+      "total": 7000.0,
+      "gifts": 3
+     },
+     {
+      "committee_id": "C00923706",
+      "name": "Alex Bores For Ny",
+      "type": "House",
+      "party": "DEMOCRATIC PARTY",
+      "total": 7000.0,
+      "gifts": 2
+     },
+     {
+      "committee_id": "C00687582",
+      "name": "Giddy Up Pac",
+      "type": "PAC - Qualified",
+      "party": "Unknown / nonpartisan",
+      "total": 5000.0,
+      "gifts": 1
+     },
+     {
+      "committee_id": "C00817338",
+      "name": "Mvl Pac",
+      "type": "PAC - Qualified",
+      "party": "Unknown / nonpartisan",
+      "total": 5000.0,
+      "gifts": 1
+     },
+     {
+      "committee_id": "C00893388",
+      "name": "Joyfully Mobilizing Action And Community Pac - Jmac Pac",
+      "type": "PAC - Qualified",
+      "party": "Unknown / nonpartisan",
+      "total": 5000.0,
+      "gifts": 1
+     },
+     {
+      "committee_id": "C00257642",
+      "name": "People For Patty Murray",
+      "type": "Senate",
+      "party": "DEMOCRATIC PARTY",
+      "total": 3500.0,
+      "gifts": 1
+     }
+    ],
+    "recipient_count": 23
+   },
+   {
+    "name": "Jan Leike",
+    "total": 803100.0,
+    "gifts": 53,
+    "employers": [
+     "ANTHROPIC",
+     "ANTHROPIC PBC"
+    ],
+    "cycles": {
+     "2026": 803100.0
+    },
+    "top_recipients": [
+     {
+      "committee_id": "C00930503",
+      "name": "Public First",
+      "type": "Super PAC (Independent Expenditure-Only)",
+      "party": "Unknown / nonpartisan",
+      "total": 400000.0,
+      "gifts": 1
+     },
+     {
+      "committee_id": "C00928374",
+      "name": "Jobs And Democracy Pac",
+      "type": "Super PAC (Independent Expenditure-Only)",
+      "party": "Unknown / nonpartisan",
+      "total": 100000.0,
+      "gifts": 1
+     },
+     {
+      "committee_id": "C00928390",
+      "name": "Defending Our Values Pac",
+      "type": "Super PAC (Independent Expenditure-Only)",
+      "party": "Unknown / nonpartisan",
+      "total": 100000.0,
+      "gifts": 1
+     },
+     {
+      "committee_id": "C00750919",
+      "name": "Ossoff Victory Fund",
+      "type": "PAC - Nonqualified",
+      "party": "Unknown / nonpartisan",
+      "total": 20000.0,
+      "gifts": 1
+     },
+     {
+      "committee_id": "C00041269",
+      "name": "Georgia Federal Elections Committee",
+      "type": "Party - Qualified",
+      "party": "DEMOCRATIC PARTY",
+      "total": 10000.0,
+      "gifts": 1
+     },
+     {
+      "committee_id": "C00392928",
+      "name": "San Francisco Democratic County Central Committee",
+      "type": "Party - Qualified",
+      "party": "DEMOCRATIC PARTY",
+      "total": 10000.0,
+      "gifts": 1
+     },
+     {
+      "committee_id": "C00532465",
+      "name": "Rounds For Senate",
+      "type": "Senate",
+      "party": "REPUBLICAN PARTY",
+      "total": 7000.0,
+      "gifts": 2
+     },
+     {
+      "committee_id": "C00718866",
+      "name": "Jon Ossoff For Senate",
+      "type": "Senate",
+      "party": "DEMOCRATIC PARTY",
+      "total": 7000.0,
+      "gifts": 2
+     },
+     {
+      "committee_id": "C00878454",
+      "name": "Maggie For Congress",
+      "type": "House",
+      "party": "DEMOCRATIC PARTY",
+      "total": 7000.0,
+      "gifts": 2
+     },
+     {
+      "committee_id": "C00890137",
+      "name": "Goodlander Victory Fund",
+      "type": "PAC - Nonqualified",
+      "party": "Unknown / nonpartisan",
+      "total": 7000.0,
+      "gifts": 1
+     }
+    ],
+    "recipient_count": 40
+   },
+   {
+    "name": "Jacob Ehrlich",
+    "total": 778169.41,
+    "gifts": 62,
+    "employers": [
+     "ANTHROPIC"
+    ],
+    "cycles": {
+     "2026": 778169.41
+    },
+    "top_recipients": [
+     {
+      "committee_id": "C00027466",
+      "name": "Nrsc",
+      "type": "Party - Qualified",
+      "party": "REPUBLICAN PARTY",
+      "total": 146363.63,
+      "gifts": 7
+     },
+     {
+      "committee_id": "C00673715",
+      "name": "Thune Victory Committee",
+      "type": "PAC - Nonqualified",
+      "party": "Unknown / nonpartisan",
+      "total": 100000.0,
+      "gifts": 2
+     },
+     {
+      "committee_id": "C00897918",
+      "name": "One Team Senate Majority",
+      "type": "PAC - Nonqualified",
+      "party": "Unknown / nonpartisan",
+      "total": 73863.63,
+      "gifts": 3
+     },
+     {
+      "committee_id": "C00736975",
+      "name": "Hern Victory Fund",
+      "type": "PAC - Nonqualified",
+      "party": "Unknown / nonpartisan",
+      "total": 50000.0,
+      "gifts": 2
+     },
+     {
+      "committee_id": "C00845792",
+      "name": "Sheehy Victory Committee",
+      "type": "PAC - Nonqualified",
+      "party": "Unknown / nonpartisan",
+      "total": 50000.0,
+      "gifts": 1
+     },
+     {
+      "committee_id": "C00075820",
+      "name": "Nrcc",
+      "type": "Party - Qualified",
+      "party": "REPUBLICAN PARTY",
+      "total": 46000.0,
+      "gifts": 5
+     },
+     {
+      "committee_id": "C00908517",
+      "name": "Balderson Victory Fund",
+      "type": "PAC - Nonqualified",
+      "party": "Unknown / nonpartisan",
+      "total": 30000.0,
+      "gifts": 2
+     },
+     {
+      "committee_id": "C00823997",
+      "name": "Rudy Victory Fund",
+      "type": "PAC - Nonqualified",
+      "party": "Unknown / nonpartisan",
+      "total": 25000.0,
+      "gifts": 1
+     },
+     {
+      "committee_id": "C00868091",
+      "name": "Lisa Mcclain Leadership Fund",
+      "type": "PAC - Nonqualified",
+      "party": "Unknown / nonpartisan",
+      "total": 25000.0,
+      "gifts": 1
+     },
+     {
+      "committee_id": "C00871152",
+      "name": "Guthrie Victory Fund",
+      "type": "PAC - Nonqualified",
+      "party": "Unknown / nonpartisan",
+      "total": 25000.0,
+      "gifts": 1
+     }
+    ],
+    "recipient_count": 42
+   },
+   {
+    "name": "Shauna Kravec",
+    "total": 502996.0,
+    "gifts": 8,
+    "employers": [
+     "ANTHROPIC",
+     "ANTHROPIC PBC"
+    ],
+    "cycles": {
+     "2026": 502996.0
+    },
+    "top_recipients": [
+     {
+      "committee_id": "C00930503",
+      "name": "Public First",
+      "type": "Super PAC (Independent Expenditure-Only)",
+      "party": "Unknown / nonpartisan",
+      "total": 500000.0,
+      "gifts": 1
+     },
+     {
+      "committee_id": "C00946111",
+      "name": "Anthropic Pbc Political Action Committee",
+      "type": "PAC - Nonqualified",
+      "party": "Unknown / nonpartisan",
+      "total": 2496.0,
+      "gifts": 6
+     },
+     {
+      "committee_id": "C00896670",
+      "name": "Manny Rutinel For Congress",
+      "type": "House",
+      "party": "DEMOCRATIC PARTY",
+      "total": 500.0,
+      "gifts": 1
+     }
+    ],
+    "recipient_count": 3
+   },
+   {
+    "name": "Rishi Gupta",
+    "total": 477500.0,
+    "gifts": 66,
+    "employers": [
+     "ANTHROPIC",
+     "ANTHROPIC PBC"
+    ],
+    "cycles": {
+     "2026": 477500.0
+    },
+    "top_recipients": [
+     {
+      "committee_id": "C00897918",
+      "name": "One Team Senate Majority",
+      "type": "PAC - Nonqualified",
+      "party": "Unknown / nonpartisan",
+      "total": 71500.0,
+      "gifts": 2
+     },
+     {
+      "committee_id": "C00027466",
+      "name": "Nrsc",
+      "type": "Party - Qualified",
+      "party": "REPUBLICAN PARTY",
+      "total": 67500.0,
+      "gifts": 6
+     },
+     {
+      "committee_id": "C00817874",
+      "name": "Barrett Brigade Victory Fund",
+      "type": "PAC - Nonqualified",
+      "party": "Unknown / nonpartisan",
+      "total": 17000.0,
+      "gifts": 1
+     },
+     {
+      "committee_id": "C00832949",
+      "name": "Pete Ricketts Victory Fund",
+      "type": "PAC - Nonqualified",
+      "party": "Unknown / nonpartisan",
+      "total": 16500.0,
+      "gifts": 1
+     },
+     {
+      "committee_id": "C00583161",
+      "name": "Mast Victory Committee",
+      "type": "PAC - Nonqualified",
+      "party": "Unknown / nonpartisan",
+      "total": 15000.0,
+      "gifts": 1
+     },
+     {
+      "committee_id": "C00774703",
+      "name": "Cotton Majority Committee",
+      "type": "PAC - Nonqualified",
+      "party": "Unknown / nonpartisan",
+      "total": 13500.0,
+      "gifts": 1
+     },
+     {
+      "committee_id": "C00838896",
+      "name": "Schiff Victory Fund",
+      "type": "PAC - Nonqualified",
+      "party": "Unknown / nonpartisan",
+      "total": 13000.0,
+      "gifts": 1
+     },
+     {
+      "committee_id": "C00075820",
+      "name": "Nrcc",
+      "type": "Party - Qualified",
+      "party": "REPUBLICAN PARTY",
+      "total": 12500.0,
+      "gifts": 2
+     },
+     {
+      "committee_id": "C00871152",
+      "name": "Guthrie Victory Fund",
+      "type": "PAC - Nonqualified",
+      "party": "Unknown / nonpartisan",
+      "total": 12500.0,
+      "gifts": 1
+     },
+     {
+      "committee_id": "C00896332",
+      "name": "Ashley Moody Victory Fund",
+      "type": "PAC - Nonqualified",
+      "party": "Unknown / nonpartisan",
+      "total": 12000.0,
+      "gifts": 1
+     }
+    ],
+    "recipient_count": 53
+   },
+   {
+    "name": "Tao Lin",
+    "total": 455087.12,
+    "gifts": 107,
+    "employers": [
+     "ANTHROPIC",
+     "ANTHROPIC PBC",
+     "ANTHROPIC, PBC"
+    ],
+    "cycles": {
+     "2026": 455087.12
+    },
+    "top_recipients": [
+     {
+      "committee_id": "C00042366",
+      "name": "Dscc",
+      "type": "Party - Qualified",
+      "party": "DEMOCRATIC PARTY",
+      "total": 44300.0,
+      "gifts": 3
+     },
+     {
+      "committee_id": "C00869719",
+      "name": "Ted Budd Majority Committee 2028",
+      "type": "PAC - Nonqualified",
+      "party": "Unknown / nonpartisan",
+      "total": 25500.0,
+      "gifts": 2
+     },
+     {
+      "committee_id": "C00532465",
+      "name": "Rounds For Senate",
+      "type": "Senate",
+      "party": "REPUBLICAN PARTY",
+      "total": 14000.0,
+      "gifts": 4
+     },
+     {
+      "committee_id": "C00955807",
+      "name": "Maine Victory Fund 2026",
+      "type": "PAC - Nonqualified",
+      "party": "Unknown / nonpartisan",
+      "total": 12000.0,
+      "gifts": 2
+     },
+     {
+      "committee_id": "C00904466",
+      "name": "Raja For Illinois",
+      "type": "Senate",
+      "party": "DEMOCRATIC PARTY",
+      "total": 10500.0,
+      "gifts": 3
+     },
+     {
+      "committee_id": "C00392928",
+      "name": "San Francisco Democratic County Central Committee",
+      "type": "Party - Qualified",
+      "party": "DEMOCRATIC PARTY",
+      "total": 10000.0,
+      "gifts": 1
+     },
+     {
+      "committee_id": "C00858373",
+      "name": "Grow The Majority",
+      "type": "PAC - Nonqualified",
+      "party": "Unknown / nonpartisan",
+      "total": 10000.0,
+      "gifts": 1
+     },
+     {
+      "committee_id": "C00027466",
+      "name": "Nrsc",
+      "type": "Party - Qualified",
+      "party": "REPUBLICAN PARTY",
+      "total": 8500.0,
+      "gifts": 1
+     },
+     {
+      "committee_id": "C00179408",
+      "name": "Maine Democratic Party",
+      "type": "Party - Qualified",
+      "party": "DEMOCRATIC PARTY",
+      "total": 8500.0,
+      "gifts": 2
+     },
+     {
+      "committee_id": "C00776526",
+      "name": "Tim Scott Victory Fund",
+      "type": "PAC - Nonqualified",
+      "party": "Unknown / nonpartisan",
+      "total": 8500.0,
+      "gifts": 1
+     }
+    ],
+    "recipient_count": 64
+   },
+   {
+    "name": "Andrew Callahan",
+    "total": 434800.0,
+    "gifts": 66,
+    "employers": [
+     "ANTHROPIC PBC",
+     "ANTHROPIC, PBC",
+     "ANTHROPIC"
+    ],
+    "cycles": {
+     "2026": 434800.0
+    },
+    "top_recipients": [
+     {
+      "committee_id": "C00000935",
+      "name": "Dccc",
+      "type": "Party - Qualified",
+      "party": "DEMOCRATIC PARTY",
+      "total": 44300.0,
+      "gifts": 1
+     },
+     {
+      "committee_id": "C00838896",
+      "name": "Schiff Victory Fund",
+      "type": "PAC - Nonqualified",
+      "party": "Unknown / nonpartisan",
+      "total": 25000.0,
+      "gifts": 1
+     },
+     {
+      "committee_id": "C00903658",
+      "name": "First State Victory Fund 2026",
+      "type": "PAC - Nonqualified",
+      "party": "Unknown / nonpartisan",
+      "total": 15000.0,
+      "gifts": 1
+     },
+     {
+      "committee_id": "C00750919",
+      "name": "Ossoff Victory Fund",
+      "type": "PAC - Nonqualified",
+      "party": "Unknown / nonpartisan",
+      "total": 13500.0,
+      "gifts": 1
+     },
+     {
+      "committee_id": "C00042366",
+      "name": "Dscc",
+      "type": "Party - Qualified",
+      "party": "DEMOCRATIC PARTY",
+      "total": 13000.0,
+      "gifts": 1
+     },
+     {
+      "committee_id": "C00831669",
+      "name": "Katherine Clark Majority Fund",
+      "type": "PAC - Nonqualified",
+      "party": "Unknown / nonpartisan",
+      "total": 12500.0,
+      "gifts": 1
+     },
+     {
+      "committee_id": "C00487207",
+      "name": "Van Hollen Victory Fund",
+      "type": "PAC - Nonqualified",
+      "party": "Unknown / nonpartisan",
+      "total": 12000.0,
+      "gifts": 1
+     },
+     {
+      "committee_id": "C00766790",
+      "name": "Blumenthal Victory Fund",
+      "type": "PAC - Nonqualified",
+      "party": "Unknown / nonpartisan",
+      "total": 12000.0,
+      "gifts": 1
+     },
+     {
+      "committee_id": "C00768762",
+      "name": "Gillibrand Victory Fund",
+      "type": "PAC - Nonqualified",
+      "party": "Unknown / nonpartisan",
+      "total": 12000.0,
+      "gifts": 1
+     },
+     {
+      "committee_id": "C00868117",
+      "name": "Adelante Fund",
+      "type": "PAC - Nonqualified",
+      "party": "Unknown / nonpartisan",
+      "total": 12000.0,
+      "gifts": 1
+     }
+    ],
+    "recipient_count": 54
+   },
+   {
+    "name": "Carson Denison",
+    "total": 434295.86,
+    "gifts": 59,
+    "employers": [
+     "ANTHROPIC"
+    ],
+    "cycles": {
+     "2026": 434295.86
+    },
+    "top_recipients": [
+     {
+      "committee_id": "C00897918",
+      "name": "One Team Senate Majority",
+      "type": "PAC - Nonqualified",
+      "party": "Unknown / nonpartisan",
+      "total": 70247.93,
+      "gifts": 1
+     },
+     {
+      "committee_id": "C00027466",
+      "name": "Nrsc",
+      "type": "Party - Qualified",
+      "party": "REPUBLICAN PARTY",
+      "total": 49747.93,
+      "gifts": 3
+     },
+     {
+      "committee_id": "C00957589",
+      "name": "Darline Graham Majority Fund",
+      "type": "PAC - Nonqualified",
+      "party": "Unknown / nonpartisan",
+      "total": 47800.0,
+      "gifts": 1
+     },
+     {
+      "committee_id": "C00826230",
+      "name": "Laurel Lee Victory Fund",
+      "type": "PAC - Nonqualified",
+      "party": "Unknown / nonpartisan",
+      "total": 17500.0,
+      "gifts": 1
+     },
+     {
+      "committee_id": "C00609255",
+      "name": "Sullivan Victory",
+      "type": "PAC - Nonqualified",
+      "party": "Unknown / nonpartisan",
+      "total": 17000.0,
+      "gifts": 1
+     },
+     {
+      "committee_id": "C00852012",
+      "name": "Team Mccormick",
+      "type": "PAC - Nonqualified",
+      "party": "Unknown / nonpartisan",
+      "total": 12000.0,
+      "gifts": 1
+     },
+     {
+      "committee_id": "C00774703",
+      "name": "Cotton Majority Committee",
+      "type": "PAC - Nonqualified",
+      "party": "Unknown / nonpartisan",
+      "total": 9500.0,
+      "gifts": 1
+     },
+     {
+      "committee_id": "C00619486",
+      "name": "Team Lahood",
+      "type": "PAC - Nonqualified",
+      "party": "Unknown / nonpartisan",
+      "total": 8500.0,
+      "gifts": 1
+     },
+     {
+      "committee_id": "C00764126",
+      "name": "Gooden Victory Fund",
+      "type": "PAC - Nonqualified",
+      "party": "Unknown / nonpartisan",
+      "total": 8500.0,
+      "gifts": 1
+     },
+     {
+      "committee_id": "C00773416",
+      "name": "Garbarino Victory Fund",
+      "type": "PAC - Nonqualified",
+      "party": "Unknown / nonpartisan",
+      "total": 8500.0,
+      "gifts": 1
+     }
+    ],
+    "recipient_count": 43
+   },
+   {
+    "name": "Nicholas Joseph",
+    "total": 345796.0,
+    "gifts": 34,
+    "employers": [
+     "ANTHROPIC",
+     "ANTHROPIC PBC",
+     "ANTHROPIC, PBC"
+    ],
+    "cycles": {
+     "2022": 5800.0,
+     "2026": 339996.0
+    },
+    "top_recipients": [
+     {
+      "committee_id": "C00930503",
+      "name": "Public First",
+      "type": "Super PAC (Independent Expenditure-Only)",
+      "party": "Unknown / nonpartisan",
+      "total": 250000.0,
+      "gifts": 1
+     },
+     {
+      "committee_id": "C00438713",
+      "name": "Friends Of Mark Warner",
+      "type": "Senate",
+      "party": "DEMOCRATIC PARTY",
+      "total": 7000.0,
+      "gifts": 2
+     },
+     {
+      "committee_id": "C00492991",
+      "name": "Blumenthal For Connecticut",
+      "type": "Senate",
+      "party": "DEMOCRATIC PARTY",
+      "total": 7000.0,
+      "gifts": 2
+     },
+     {
+      "committee_id": "C00540732",
+      "name": "Schatz For Senate",
+      "type": "Senate",
+      "party": "DEMOCRATIC PARTY",
+      "total": 7000.0,
+      "gifts": 2
+     },
+     {
+      "committee_id": "C00555888",
+      "name": "Friends Of Don Beyer",
+      "type": "House",
+      "party": "DEMOCRATIC PARTY",
+      "total": 7000.0,
+      "gifts": 2
+     },
+     {
+      "committee_id": "C00588772",
+      "name": "Maggie For Nh",
+      "type": "Senate",
+      "party": "DEMOCRATIC PARTY",
+      "total": 7000.0,
+      "gifts": 2
+     },
+     {
+      "committee_id": "C00660464",
+      "name": "Chris Pappas For Senate",
+      "type": "Senate",
+      "party": "DEMOCRATIC PARTY",
+      "total": 7000.0,
+      "gifts": 2
+     },
+     {
+      "committee_id": "C00896670",
+      "name": "Manny Rutinel For Congress",
+      "type": "House",
+      "party": "DEMOCRATIC PARTY",
+      "total": 7000.0,
+      "gifts": 2
+     },
+     {
+      "committee_id": "C00909283",
+      "name": "Scott Wiener For Congress",
+      "type": "House",
+      "party": "DEMOCRATIC PARTY",
+      "total": 7000.0,
+      "gifts": 2
+     },
+     {
+      "committee_id": "C00923706",
+      "name": "Alex Bores For Ny",
+      "type": "House",
+      "party": "DEMOCRATIC PARTY",
+      "total": 7000.0,
+      "gifts": 2
+     }
+    ],
+    "recipient_count": 18
+   },
+   {
+    "name": "Evan Hubinger",
+    "total": 335788.0,
+    "gifts": 73,
+    "employers": [
+     "ANTHROPIC",
+     "ANTHROPIC PBC",
+     "ANTHROPIC, PBC"
+    ],
+    "cycles": {
+     "2026": 335788.0
+    },
+    "top_recipients": [
+     {
+      "committee_id": "C00957605",
+      "name": "Matsui Victory Fund",
+      "type": "PAC - Nonqualified",
+      "party": "Unknown / nonpartisan",
+      "total": 17500.0,
+      "gifts": 1
+     },
+     {
+      "committee_id": "C00487207",
+      "name": "Van Hollen Victory Fund",
+      "type": "PAC - Nonqualified",
+      "party": "Unknown / nonpartisan",
+      "total": 12000.0,
+      "gifts": 1
+     },
+     {
+      "committee_id": "C00750919",
+      "name": "Ossoff Victory Fund",
+      "type": "PAC - Nonqualified",
+      "party": "Unknown / nonpartisan",
+      "total": 12000.0,
+      "gifts": 1
+     },
+     {
+      "committee_id": "C00768762",
+      "name": "Gillibrand Victory Fund",
+      "type": "PAC - Nonqualified",
+      "party": "Unknown / nonpartisan",
+      "total": 12000.0,
+      "gifts": 1
+     },
+     {
+      "committee_id": "C00838896",
+      "name": "Schiff Victory Fund",
+      "type": "PAC - Nonqualified",
+      "party": "Unknown / nonpartisan",
+      "total": 12000.0,
+      "gifts": 1
+     },
+     {
+      "committee_id": "C00868117",
+      "name": "Adelante Fund",
+      "type": "PAC - Nonqualified",
+      "party": "Unknown / nonpartisan",
+      "total": 12000.0,
+      "gifts": 1
+     },
+     {
+      "committee_id": "C00089243",
+      "name": "Massachusetts Democratic State Committee - Fed Fund",
+      "type": "Party - Qualified",
+      "party": "DEMOCRATIC PARTY",
+      "total": 10000.0,
+      "gifts": 1
+     },
+     {
+      "committee_id": "C00392928",
+      "name": "San Francisco Democratic County Central Committee",
+      "type": "Party - Qualified",
+      "party": "DEMOCRATIC PARTY",
+      "total": 10000.0,
+      "gifts": 1
+     },
+     {
+      "committee_id": "C00893883",
+      "name": "Americans For Responsible Innovation Ltd. Political Action Committee (Ari Pac)",
+      "type": "PAC - Qualified",
+      "party": "Unknown / nonpartisan",
+      "total": 10000.0,
+      "gifts": 2
+     },
+     {
+      "committee_id": "C00747840",
+      "name": "Aguilar Leadership Fund",
+      "type": "PAC - Nonqualified",
+      "party": "Unknown / nonpartisan",
+      "total": 9000.0,
+      "gifts": 1
+     }
+    ],
+    "recipient_count": 52
+   },
+   {
+    "name": "William Saunders",
+    "total": 316500.0,
+    "gifts": 61,
+    "employers": [
+     "ANTHROPIC",
+     "ANTHROPIC PBC",
+     "ANTHROPIC, PBC"
+    ],
+    "cycles": {
+     "2026": 316500.0
+    },
+    "top_recipients": [
+     {
+      "committee_id": "C00042366",
+      "name": "Dscc",
+      "type": "Party - Qualified",
+      "party": "DEMOCRATIC PARTY",
+      "total": 56000.0,
+      "gifts": 5
+     },
+     {
+      "committee_id": "C00750919",
+      "name": "Ossoff Victory Fund",
+      "type": "PAC - Nonqualified",
+      "party": "Unknown / nonpartisan",
+      "total": 33500.0,
+      "gifts": 2
+     },
+     {
+      "committee_id": "C00955807",
+      "name": "Maine Victory Fund 2026",
+      "type": "PAC - Nonqualified",
+      "party": "Unknown / nonpartisan",
+      "total": 12000.0,
+      "gifts": 1
+     },
+     {
+      "committee_id": "C00041269",
+      "name": "Georgia Federal Elections Committee",
+      "type": "Party - Qualified",
+      "party": "DEMOCRATIC PARTY",
+      "total": 10000.0,
+      "gifts": 1
+     },
+     {
+      "committee_id": "C00104471",
+      "name": "New Jersey Democratic State Committee",
+      "type": "Party - Qualified",
+      "party": "DEMOCRATIC PARTY",
+      "total": 10000.0,
+      "gifts": 1
+     },
+     {
+      "committee_id": "C00179408",
+      "name": "Maine Democratic Party",
+      "type": "Party - Qualified",
+      "party": "DEMOCRATIC PARTY",
+      "total": 10000.0,
+      "gifts": 1
+     },
+     {
+      "committee_id": "C00392928",
+      "name": "San Francisco Democratic County Central Committee",
+      "type": "Party - Qualified",
+      "party": "DEMOCRATIC PARTY",
+      "total": 10000.0,
+      "gifts": 1
+     },
+     {
+      "committee_id": "C00413914",
+      "name": "Gillibrand For Senate",
+      "type": "Senate",
+      "party": "DEMOCRATIC PARTY",
+      "total": 7000.0,
+      "gifts": 2
+     },
+     {
+      "committee_id": "C00718866",
+      "name": "Jon Ossoff For Senate",
+      "type": "Senate",
+      "party": "DEMOCRATIC PARTY",
+      "total": 7000.0,
+      "gifts": 2
+     },
+     {
+      "committee_id": "C00896670",
+      "name": "Manny Rutinel For Congress",
+      "type": "House",
+      "party": "DEMOCRATIC PARTY",
+      "total": 7000.0,
+      "gifts": 2
+     }
+    ],
+    "recipient_count": 43
+   },
+   {
+    "name": "Scott Johnston",
+    "total": 313300.0,
+    "gifts": 60,
+    "employers": [
+     "ANTHROPIC"
+    ],
+    "cycles": {
+     "2022": 5800.0,
+     "2026": 307500.0
+    },
+    "top_recipients": [
+     {
+      "committee_id": "C00609255",
+      "name": "Sullivan Victory",
+      "type": "PAC - Nonqualified",
+      "party": "Unknown / nonpartisan",
+      "total": 17000.0,
+      "gifts": 1
+     },
+     {
+      "committee_id": "C00817874",
+      "name": "Barrett Brigade Victory Fund",
+      "type": "PAC - Nonqualified",
+      "party": "Unknown / nonpartisan",
+      "total": 16000.0,
+      "gifts": 1
+     },
+     {
+      "committee_id": "C00897918",
+      "name": "One Team Senate Majority",
+      "type": "PAC - Nonqualified",
+      "party": "Unknown / nonpartisan",
+      "total": 16000.0,
+      "gifts": 2
+     },
+     {
+      "committee_id": "C00852012",
+      "name": "Team Mccormick",
+      "type": "PAC - Nonqualified",
+      "party": "Unknown / nonpartisan",
+      "total": 12000.0,
+      "gifts": 1
+     },
+     {
+      "committee_id": "C00900043",
+      "name": "Fischer Victory Fund",
+      "type": "PAC - Nonqualified",
+      "party": "Unknown / nonpartisan",
+      "total": 12000.0,
+      "gifts": 1
+     },
+     {
+      "committee_id": "C00817379",
+      "name": "Lawler Victory Fund",
+      "type": "PAC - Nonqualified",
+      "party": "Unknown / nonpartisan",
+      "total": 10000.0,
+      "gifts": 1
+     },
+     {
+      "committee_id": "C00859058",
+      "name": "Emmer Majority Builders",
+      "type": "PAC - Nonqualified",
+      "party": "Unknown / nonpartisan",
+      "total": 10000.0,
+      "gifts": 1
+     },
+     {
+      "committee_id": "C00075820",
+      "name": "Nrcc",
+      "type": "Party - Qualified",
+      "party": "REPUBLICAN PARTY",
+      "total": 9000.0,
+      "gifts": 2
+     },
+     {
+      "committee_id": "C00580043",
+      "name": "Team Huizenga",
+      "type": "PAC - Nonqualified",
+      "party": "Unknown / nonpartisan",
+      "total": 9000.0,
+      "gifts": 1
+     },
+     {
+      "committee_id": "C00619486",
+      "name": "Team Lahood",
+      "type": "PAC - Nonqualified",
+      "party": "Unknown / nonpartisan",
+      "total": 8500.0,
+      "gifts": 1
+     }
+    ],
+    "recipient_count": 49
+   },
+   {
+    "name": "Raphael Lee",
+    "total": 281388.89,
+    "gifts": 36,
+    "employers": [
+     "ANTHROPIC",
+     "ANTHROPIC PBC",
+     "ANTHROPIC, PBC"
+    ],
+    "cycles": {
+     "2026": 281388.89
+    },
+    "top_recipients": [
+     {
+      "committee_id": "C00871368",
+      "name": "Project 218",
+      "type": "Super PAC (Independent Expenditure-Only)",
+      "party": "Unknown / nonpartisan",
+      "total": 150000.0,
+      "gifts": 1
+     },
+     {
+      "committee_id": "C00487207",
+      "name": "Van Hollen Victory Fund",
+      "type": "PAC - Nonqualified",
+      "party": "Unknown / nonpartisan",
+      "total": 12000.0,
+      "gifts": 1
+     },
+     {
+      "committee_id": "C00895219",
+      "name": "Mark Warner Victory Fund",
+      "type": "PAC - Nonqualified",
+      "party": "Unknown / nonpartisan",
+      "total": 10000.0,
+      "gifts": 1
+     },
+     {
+      "committee_id": "C00624049",
+      "name": "Lofgren Victory Fund",
+      "type": "PAC - Nonqualified",
+      "party": "Unknown / nonpartisan",
+      "total": 8500.0,
+      "gifts": 1
+     },
+     {
+      "committee_id": "C00907378",
+      "name": "Debbie Dingell Majority Fund",
+      "type": "PAC - Nonqualified",
+      "party": "Unknown / nonpartisan",
+      "total": 8500.0,
+      "gifts": 1
+     },
+     {
+      "committee_id": "C00833319",
+      "name": "Meeks Victory",
+      "type": "PAC - Nonqualified",
+      "party": "Unknown / nonpartisan",
+      "total": 8000.0,
+      "gifts": 1
+     },
+     {
+      "committee_id": "C00438713",
+      "name": "Friends Of Mark Warner",
+      "type": "Senate",
+      "party": "DEMOCRATIC PARTY",
+      "total": 7000.0,
+      "gifts": 2
+     },
+     {
+      "committee_id": "C00573758",
+      "name": "Van Hollen For Senate",
+      "type": "Senate",
+      "party": "DEMOCRATIC PARTY",
+      "total": 7000.0,
+      "gifts": 2
+     },
+     {
+      "committee_id": "C00896670",
+      "name": "Manny Rutinel For Congress",
+      "type": "House",
+      "party": "DEMOCRATIC PARTY",
+      "total": 7000.0,
+      "gifts": 2
+     },
+     {
+      "committee_id": "C00909283",
+      "name": "Scott Wiener For Congress",
+      "type": "House",
+      "party": "DEMOCRATIC PARTY",
+      "total": 7000.0,
+      "gifts": 2
+     }
+    ],
+    "recipient_count": 32
+   },
+   {
+    "name": "Thomas Brown",
+    "total": 274150.0,
+    "gifts": 9,
+    "employers": [
+     "ANTHROPIC",
+     "ANTHROPIC PBC"
+    ],
+    "cycles": {
+     "2022": 3150.0,
+     "2026": 271000.0
+    },
+    "top_recipients": [
+     {
+      "committee_id": "C00571703",
+      "name": "Slf Pac",
+      "type": "Super PAC (Independent Expenditure-Only)",
+      "party": "Unknown / nonpartisan",
+      "total": 250000.0,
+      "gifts": 1
+     },
+     {
+      "committee_id": "C00367862",
+      "name": "Mike Rogers For Congress",
+      "type": "House",
+      "party": "REPUBLICAN PARTY",
+      "total": 3500.0,
+      "gifts": 1
+     },
+     {
+      "committee_id": "C00440362",
+      "name": "Jim Risch For U.S. Senate Committee",
+      "type": "Senate",
+      "party": "REPUBLICAN PARTY",
+      "total": 3500.0,
+      "gifts": 1
+     },
+     {
+      "committee_id": "C00445023",
+      "name": "Guthrie For Congress",
+      "type": "House",
+      "party": "REPUBLICAN PARTY",
+      "total": 3500.0,
+      "gifts": 1
+     },
+     {
+      "committee_id": "C00671891",
+      "name": "Greg Steube For Congress",
+      "type": "House",
+      "party": "REPUBLICAN PARTY",
+      "total": 3500.0,
+      "gifts": 1
+     },
+     {
+      "committee_id": "C00718239",
+      "name": "Anna Paulina Luna For Congress",
+      "type": "House",
+      "party": "REPUBLICAN PARTY",
+      "total": 3500.0,
+      "gifts": 1
+     },
+     {
+      "committee_id": "C00774703",
+      "name": "Cotton Majority Committee",
+      "type": "PAC - Nonqualified",
+      "party": "Unknown / nonpartisan",
+      "total": 3500.0,
+      "gifts": 1
+     },
+     {
+      "committee_id": "C00802058",
+      "name": "Carrick Flynn For Oregon",
+      "type": "House",
+      "party": "DEMOCRATIC PARTY",
+      "total": 2900.0,
+      "gifts": 1
+     },
+     {
+      "committee_id": "C00780213",
+      "name": "Victoria For Congress",
+      "type": "House",
+      "party": "DEMOCRATIC PARTY",
+      "total": 250.0,
+      "gifts": 1
+     }
+    ],
+    "recipient_count": 9
+   },
+   {
+    "name": "Ross Nordby",
+    "total": 231540.0,
+    "gifts": 46,
+    "employers": [
+     "ANTHROPIC PBC",
+     "ANTHROPIC"
+    ],
+    "cycles": {
+     "2026": 231540.0
+    },
+    "top_recipients": [
+     {
+      "committee_id": "C00487207",
+      "name": "Van Hollen Victory Fund",
+      "type": "PAC - Nonqualified",
+      "party": "Unknown / nonpartisan",
+      "total": 12000.0,
+      "gifts": 1
+     },
+     {
+      "committee_id": "C00768762",
+      "name": "Gillibrand Victory Fund",
+      "type": "PAC - Nonqualified",
+      "party": "Unknown / nonpartisan",
+      "total": 12000.0,
+      "gifts": 1
+     },
+     {
+      "committee_id": "C00868117",
+      "name": "Adelante Fund",
+      "type": "PAC - Nonqualified",
+      "party": "Unknown / nonpartisan",
+      "total": 12000.0,
+      "gifts": 1
+     },
+     {
+      "committee_id": "C00878702",
+      "name": "Chris Pappas Victory Fund",
+      "type": "PAC - Nonqualified",
+      "party": "Unknown / nonpartisan",
+      "total": 10000.0,
+      "gifts": 1
+     },
+     {
+      "committee_id": "C00895219",
+      "name": "Mark Warner Victory Fund",
+      "type": "PAC - Nonqualified",
+      "party": "Unknown / nonpartisan",
+      "total": 10000.0,
+      "gifts": 1
+     },
+     {
+      "committee_id": "C00624049",
+      "name": "Lofgren Victory Fund",
+      "type": "PAC - Nonqualified",
+      "party": "Unknown / nonpartisan",
+      "total": 8500.0,
+      "gifts": 1
+     },
+     {
+      "committee_id": "C00744599",
+      "name": "Hickenlooper Victory Fund",
+      "type": "PAC - Nonqualified",
+      "party": "Unknown / nonpartisan",
+      "total": 8500.0,
+      "gifts": 1
+     },
+     {
+      "committee_id": "C00833319",
+      "name": "Meeks Victory",
+      "type": "PAC - Nonqualified",
+      "party": "Unknown / nonpartisan",
+      "total": 8500.0,
+      "gifts": 1
+     },
+     {
+      "committee_id": "C00907378",
+      "name": "Debbie Dingell Majority Fund",
+      "type": "PAC - Nonqualified",
+      "party": "Unknown / nonpartisan",
+      "total": 8500.0,
+      "gifts": 1
+     },
+     {
+      "committee_id": "C00747840",
+      "name": "Aguilar Leadership Fund",
+      "type": "PAC - Nonqualified",
+      "party": "Unknown / nonpartisan",
+      "total": 8000.0,
+      "gifts": 1
+     }
+    ],
+    "recipient_count": 37
+   },
+   {
+    "name": "Timothy Maxwell",
+    "total": 230413.56,
+    "gifts": 61,
+    "employers": [
+     "ANTHROPIC",
+     "ANTHROPIC, PBC"
+    ],
+    "cycles": {
+     "2024": 10371.91,
+     "2026": 220041.65
+    },
+    "top_recipients": [
+     {
+      "committee_id": "C00042366",
+      "name": "Dscc",
+      "type": "Party - Qualified",
+      "party": "DEMOCRATIC PARTY",
+      "total": 44300.0,
+      "gifts": 2
+     },
+     {
+      "committee_id": "C00750919",
+      "name": "Ossoff Victory Fund",
+      "type": "PAC - Nonqualified",
+      "party": "Unknown / nonpartisan",
+      "total": 13500.0,
+      "gifts": 1
+     },
+     {
+      "committee_id": "C00766790",
+      "name": "Blumenthal Victory Fund",
+      "type": "PAC - Nonqualified",
+      "party": "Unknown / nonpartisan",
+      "total": 12000.0,
+      "gifts": 1
+     },
+     {
+      "committee_id": "C00041269",
+      "name": "Georgia Federal Elections Committee",
+      "type": "Party - Qualified",
+      "party": "DEMOCRATIC PARTY",
+      "total": 10000.0,
+      "gifts": 1
+     },
+     {
+      "committee_id": "C00392928",
+      "name": "San Francisco Democratic County Central Committee",
+      "type": "Party - Qualified",
+      "party": "DEMOCRATIC PARTY",
+      "total": 10000.0,
+      "gifts": 1
+     },
+     {
+      "committee_id": "C00744599",
+      "name": "Hickenlooper Victory Fund",
+      "type": "PAC - Nonqualified",
+      "party": "Unknown / nonpartisan",
+      "total": 8500.0,
+      "gifts": 1
+     },
+     {
+      "committee_id": "C00888156",
+      "name": "Troy Carter Victory Fund",
+      "type": "PAC - Nonqualified",
+      "party": "Unknown / nonpartisan",
+      "total": 8500.0,
+      "gifts": 1
+     },
+     {
+      "committee_id": "C00257642",
+      "name": "People For Patty Murray",
+      "type": "Senate",
+      "party": "DEMOCRATIC PARTY",
+      "total": 7000.0,
+      "gifts": 2
+     },
+     {
+      "committee_id": "C00438713",
+      "name": "Friends Of Mark Warner",
+      "type": "Senate",
+      "party": "DEMOCRATIC PARTY",
+      "total": 7000.0,
+      "gifts": 2
+     },
+     {
+      "committee_id": "C00492991",
+      "name": "Blumenthal For Connecticut",
+      "type": "Senate",
+      "party": "DEMOCRATIC PARTY",
+      "total": 7000.0,
+      "gifts": 2
+     }
+    ],
+    "recipient_count": 36
+   },
+   {
+    "name": "Brian Chen",
+    "total": 228866.68,
+    "gifts": 56,
+    "employers": [
+     "ANTHROPIC",
+     "ANTHROPIC PBC"
+    ],
+    "cycles": {
+     "2024": 825.0,
+     "2026": 228041.68
+    },
+    "top_recipients": [
+     {
+      "committee_id": "C00871152",
+      "name": "Guthrie Victory Fund",
+      "type": "PAC - Nonqualified",
+      "party": "Unknown / nonpartisan",
+      "total": 12500.0,
+      "gifts": 1
+     },
+     {
+      "committee_id": "C00772228",
+      "name": "Team Cramer",
+      "type": "PAC - Nonqualified",
+      "party": "Unknown / nonpartisan",
+      "total": 10000.0,
+      "gifts": 2
+     },
+     {
+      "committee_id": "C00812602",
+      "name": "Obernolte Victory Fund",
+      "type": "PAC - Nonqualified",
+      "party": "Unknown / nonpartisan",
+      "total": 10000.0,
+      "gifts": 1
+     },
+     {
+      "committee_id": "C00859058",
+      "name": "Emmer Majority Builders",
+      "type": "PAC - Nonqualified",
+      "party": "Unknown / nonpartisan",
+      "total": 10000.0,
+      "gifts": 1
+     },
+     {
+      "committee_id": "C00893230",
+      "name": "Liccardo Victory Fund",
+      "type": "PAC - Nonqualified",
+      "party": "Unknown / nonpartisan",
+      "total": 9000.0,
+      "gifts": 1
+     },
+     {
+      "committee_id": "C00773903",
+      "name": "Team Hill",
+      "type": "PAC - Nonqualified",
+      "party": "Unknown / nonpartisan",
+      "total": 8500.0,
+      "gifts": 1
+     },
+     {
+      "committee_id": "C00776526",
+      "name": "Tim Scott Victory Fund",
+      "type": "PAC - Nonqualified",
+      "party": "Unknown / nonpartisan",
+      "total": 8500.0,
+      "gifts": 1
+     },
+     {
+      "committee_id": "C00823930",
+      "name": "Team Katie",
+      "type": "PAC - Nonqualified",
+      "party": "Unknown / nonpartisan",
+      "total": 8500.0,
+      "gifts": 1
+     },
+     {
+      "committee_id": "C00896928",
+      "name": "Team Husted",
+      "type": "PAC - Nonqualified",
+      "party": "Unknown / nonpartisan",
+      "total": 8500.0,
+      "gifts": 1
+     },
+     {
+      "committee_id": "C00897918",
+      "name": "One Team Senate Majority",
+      "type": "PAC - Nonqualified",
+      "party": "Unknown / nonpartisan",
+      "total": 8500.0,
+      "gifts": 1
+     }
+    ],
+    "recipient_count": 44
+   },
+   {
+    "name": "Adly Templeton",
+    "total": 219296.0,
+    "gifts": 51,
+    "employers": [
+     "ANTHROPIC",
+     "ANTHROPIC, PBC",
+     "ANTHROPIC PBC"
+    ],
+    "cycles": {
+     "2026": 219296.0
+    },
+    "top_recipients": [
+     {
+      "committee_id": "C00000935",
+      "name": "Dccc",
+      "type": "Party - Qualified",
+      "party": "DEMOCRATIC PARTY",
+      "total": 44300.0,
+      "gifts": 1
+     },
+     {
+      "committee_id": "C00750919",
+      "name": "Ossoff Victory Fund",
+      "type": "PAC - Nonqualified",
+      "party": "Unknown / nonpartisan",
+      "total": 20000.0,
+      "gifts": 1
+     },
+     {
+      "committee_id": "C00041269",
+      "name": "Georgia Federal Elections Committee",
+      "type": "Party - Qualified",
+      "party": "DEMOCRATIC PARTY",
+      "total": 10000.0,
+      "gifts": 1
+     },
+     {
+      "committee_id": "C00392928",
+      "name": "San Francisco Democratic County Central Committee",
+      "type": "Party - Qualified",
+      "party": "DEMOCRATIC PARTY",
+      "total": 10000.0,
+      "gifts": 1
+     },
+     {
+      "committee_id": "C00438713",
+      "name": "Friends Of Mark Warner",
+      "type": "Senate",
+      "party": "DEMOCRATIC PARTY",
+      "total": 7000.0,
+      "gifts": 2
+     },
+     {
+      "committee_id": "C00492991",
+      "name": "Blumenthal For Connecticut",
+      "type": "Senate",
+      "party": "DEMOCRATIC PARTY",
+      "total": 7000.0,
+      "gifts": 2
+     },
+     {
+      "committee_id": "C00540732",
+      "name": "Schatz For Senate",
+      "type": "Senate",
+      "party": "DEMOCRATIC PARTY",
+      "total": 7000.0,
+      "gifts": 2
+     },
+     {
+      "committee_id": "C00556506",
+      "name": "Ted Lieu For Congress",
+      "type": "House",
+      "party": "DEMOCRATIC PARTY",
+      "total": 7000.0,
+      "gifts": 2
+     },
+     {
+      "committee_id": "C00588772",
+      "name": "Maggie For Nh",
+      "type": "Senate",
+      "party": "DEMOCRATIC PARTY",
+      "total": 7000.0,
+      "gifts": 2
+     },
+     {
+      "committee_id": "C00718866",
+      "name": "Jon Ossoff For Senate",
+      "type": "Senate",
+      "party": "DEMOCRATIC PARTY",
+      "total": 7000.0,
+      "gifts": 2
+     }
+    ],
+    "recipient_count": 31
+   },
+   {
+    "name": "Madeleine Thompson",
+    "total": 207500.0,
+    "gifts": 37,
+    "employers": [
+     "ANTHROPIC",
+     "ANTHROPIC PBC",
+     "ANTHROPIC, PBC"
+    ],
+    "cycles": {
+     "2026": 207500.0
+    },
+    "top_recipients": [
+     {
+      "committee_id": "C00897918",
+      "name": "One Team Senate Majority",
+      "type": "PAC - Nonqualified",
+      "party": "Unknown / nonpartisan",
+      "total": 20500.0,
+      "gifts": 1
+     },
+     {
+      "committee_id": "C00890137",
+      "name": "Goodlander Victory Fund",
+      "type": "PAC - Nonqualified",
+      "party": "Unknown / nonpartisan",
+      "total": 16500.0,
+      "gifts": 1
+     },
+     {
+      "committee_id": "C00766790",
+      "name": "Blumenthal Victory Fund",
+      "type": "PAC - Nonqualified",
+      "party": "Unknown / nonpartisan",
+      "total": 12000.0,
+      "gifts": 1
+     },
+     {
+      "committee_id": "C00868117",
+      "name": "Adelante Fund",
+      "type": "PAC - Nonqualified",
+      "party": "Unknown / nonpartisan",
+      "total": 12000.0,
+      "gifts": 1
+     },
+     {
+      "committee_id": "C00744599",
+      "name": "Hickenlooper Victory Fund",
+      "type": "PAC - Nonqualified",
+      "party": "Unknown / nonpartisan",
+      "total": 8500.0,
+      "gifts": 1
+     },
+     {
+      "committee_id": "C00888156",
+      "name": "Troy Carter Victory Fund",
+      "type": "PAC - Nonqualified",
+      "party": "Unknown / nonpartisan",
+      "total": 8500.0,
+      "gifts": 1
+     },
+     {
+      "committee_id": "C00907378",
+      "name": "Debbie Dingell Majority Fund",
+      "type": "PAC - Nonqualified",
+      "party": "Unknown / nonpartisan",
+      "total": 8500.0,
+      "gifts": 1
+     },
+     {
+      "committee_id": "C00178038",
+      "name": "New Hampshire Democratic Party",
+      "type": "Party - Qualified",
+      "party": "DEMOCRATIC PARTY",
+      "total": 8000.0,
+      "gifts": 1
+     },
+     {
+      "committee_id": "C00492991",
+      "name": "Blumenthal For Connecticut",
+      "type": "Senate",
+      "party": "DEMOCRATIC PARTY",
+      "total": 7000.0,
+      "gifts": 2
+     },
+     {
+      "committee_id": "C00570994",
+      "name": "Alaskans For Dan Sullivan",
+      "type": "Senate",
+      "party": "REPUBLICAN PARTY",
+      "total": 7000.0,
+      "gifts": 2
+     }
+    ],
+    "recipient_count": 33
+   },
+   {
+    "name": "Sylvia Hurlimann",
+    "total": 196600.0,
+    "gifts": 35,
+    "employers": [
+     "ANTHROPIC PBC",
+     "ANTHROPIC",
+     "ANTHROPIC, PBC"
+    ],
+    "cycles": {
+     "2026": 196600.0
+    },
+    "top_recipients": [
+     {
+      "committee_id": "C00897918",
+      "name": "One Team Senate Majority",
+      "type": "PAC - Nonqualified",
+      "party": "Unknown / nonpartisan",
+      "total": 20500.0,
+      "gifts": 1
+     },
+     {
+      "committee_id": "C00852012",
+      "name": "Team Mccormick",
+      "type": "PAC - Nonqualified",
+      "party": "Unknown / nonpartisan",
+      "total": 18200.0,
+      "gifts": 1
+     },
+     {
+      "committee_id": "C00678854",
+      "name": "Wittman Victory Committee",
+      "type": "PAC - Nonqualified",
+      "party": "Unknown / nonpartisan",
+      "total": 12500.0,
+      "gifts": 1
+     },
+     {
+      "committee_id": "C00766790",
+      "name": "Blumenthal Victory Fund",
+      "type": "PAC - Nonqualified",
+      "party": "Unknown / nonpartisan",
+      "total": 12000.0,
+      "gifts": 1
+     },
+     {
+      "committee_id": "C00818062",
+      "name": "Houchin Victory Fund",
+      "type": "PAC - Nonqualified",
+      "party": "Unknown / nonpartisan",
+      "total": 11600.0,
+      "gifts": 1
+     },
+     {
+      "committee_id": "C00851980",
+      "name": "Friends Of Dave Mccormick",
+      "type": "Senate",
+      "party": "REPUBLICAN PARTY",
+      "total": 10300.0,
+      "gifts": 3
+     },
+     {
+      "committee_id": "C00812602",
+      "name": "Obernolte Victory Fund",
+      "type": "PAC - Nonqualified",
+      "party": "Unknown / nonpartisan",
+      "total": 10000.0,
+      "gifts": 1
+     },
+     {
+      "committee_id": "C00806620",
+      "name": "Jake Auchincloss Victory Fund",
+      "type": "PAC - Nonqualified",
+      "party": "Unknown / nonpartisan",
+      "total": 8500.0,
+      "gifts": 1
+     },
+     {
+      "committee_id": "C00823930",
+      "name": "Team Katie",
+      "type": "PAC - Nonqualified",
+      "party": "Unknown / nonpartisan",
+      "total": 7500.0,
+      "gifts": 1
+     },
+     {
+      "committee_id": "C00492991",
+      "name": "Blumenthal For Connecticut",
+      "type": "Senate",
+      "party": "DEMOCRATIC PARTY",
+      "total": 7000.0,
+      "gifts": 2
+     }
+    ],
+    "recipient_count": 26
+   },
+   {
+    "name": "Adam Jermyn",
+    "total": 185000.0,
+    "gifts": 40,
+    "employers": [
+     "ANTHROPIC",
+     "ANTHROPIC PBC"
+    ],
+    "cycles": {
+     "2024": 3000.0,
+     "2026": 182000.0
+    },
+    "top_recipients": [
+     {
+      "committee_id": "C00897918",
+      "name": "One Team Senate Majority",
+      "type": "PAC - Nonqualified",
+      "party": "Unknown / nonpartisan",
+      "total": 20500.0,
+      "gifts": 1
+     },
+     {
+      "committee_id": "C00869719",
+      "name": "Ted Budd Majority Committee 2028",
+      "type": "PAC - Nonqualified",
+      "party": "Unknown / nonpartisan",
+      "total": 13500.0,
+      "gifts": 1
+     },
+     {
+      "committee_id": "C00878702",
+      "name": "Chris Pappas Victory Fund",
+      "type": "PAC - Nonqualified",
+      "party": "Unknown / nonpartisan",
+      "total": 10000.0,
+      "gifts": 1
+     },
+     {
+      "committee_id": "C00893883",
+      "name": "Americans For Responsible Innovation Ltd. Political Action Committee (Ari Pac)",
+      "type": "PAC - Qualified",
+      "party": "Unknown / nonpartisan",
+      "total": 10000.0,
+      "gifts": 2
+     },
+     {
+      "committee_id": "C00814129",
+      "name": "Moran Victory Fund",
+      "type": "PAC - Nonqualified",
+      "party": "Unknown / nonpartisan",
+      "total": 8500.0,
+      "gifts": 1
+     },
+     {
+      "committee_id": "C00660464",
+      "name": "Chris Pappas For Senate",
+      "type": "Senate",
+      "party": "DEMOCRATIC PARTY",
+      "total": 7000.0,
+      "gifts": 2
+     },
+     {
+      "committee_id": "C00895763",
+      "name": "Moody For Florida",
+      "type": "Senate",
+      "party": "REPUBLICAN PARTY",
+      "total": 7000.0,
+      "gifts": 2
+     },
+     {
+      "committee_id": "C00923706",
+      "name": "Alex Bores For Ny",
+      "type": "House",
+      "party": "DEMOCRATIC PARTY",
+      "total": 7000.0,
+      "gifts": 2
+     },
+     {
+      "committee_id": "C00571976",
+      "name": "The Peter Norbeck Leadership Pac",
+      "type": "PAC - Qualified",
+      "party": "Unknown / nonpartisan",
+      "total": 5000.0,
+      "gifts": 1
+     },
+     {
+      "committee_id": "C00787317",
+      "name": "Spike Pac",
+      "type": "PAC - Qualified",
+      "party": "Unknown / nonpartisan",
+      "total": 5000.0,
+      "gifts": 1
+     }
+    ],
+    "recipient_count": 36
+   },
+   {
+    "name": "Elizabeth Edwards-Appell",
+    "total": 182926.44,
+    "gifts": 34,
+    "employers": [
+     "ANTHROPIC",
+     "ANTHROPIC, PBC"
+    ],
+    "cycles": {
+     "2026": 182926.44
+    },
+    "top_recipients": [
+     {
+      "committee_id": "C00869719",
+      "name": "Ted Budd Majority Committee 2028",
+      "type": "PAC - Nonqualified",
+      "party": "Unknown / nonpartisan",
+      "total": 13500.0,
+      "gifts": 1
+     },
+     {
+      "committee_id": "C00871152",
+      "name": "Guthrie Victory Fund",
+      "type": "PAC - Nonqualified",
+      "party": "Unknown / nonpartisan",
+      "total": 12913.22,
+      "gifts": 1
+     },
+     {
+      "committee_id": "C00896332",
+      "name": "Ashley Moody Victory Fund",
+      "type": "PAC - Nonqualified",
+      "party": "Unknown / nonpartisan",
+      "total": 12000.0,
+      "gifts": 1
+     },
+     {
+      "committee_id": "C00773416",
+      "name": "Garbarino Victory Fund",
+      "type": "PAC - Nonqualified",
+      "party": "Unknown / nonpartisan",
+      "total": 8500.0,
+      "gifts": 1
+     },
+     {
+      "committee_id": "C00814129",
+      "name": "Moran Victory Fund",
+      "type": "PAC - Nonqualified",
+      "party": "Unknown / nonpartisan",
+      "total": 8500.0,
+      "gifts": 2
+     },
+     {
+      "committee_id": "C00823930",
+      "name": "Team Katie",
+      "type": "PAC - Nonqualified",
+      "party": "Unknown / nonpartisan",
+      "total": 8500.0,
+      "gifts": 1
+     },
+     {
+      "committee_id": "C00888388",
+      "name": "Scott Fitzgerald Victory Fund",
+      "type": "PAC - Nonqualified",
+      "party": "Unknown / nonpartisan",
+      "total": 8500.0,
+      "gifts": 1
+     },
+     {
+      "committee_id": "C00896928",
+      "name": "Team Husted",
+      "type": "PAC - Nonqualified",
+      "party": "Unknown / nonpartisan",
+      "total": 8500.0,
+      "gifts": 1
+     },
+     {
+      "committee_id": "C00898825",
+      "name": "Friends Of Jim Risch",
+      "type": "PAC - Nonqualified",
+      "party": "Unknown / nonpartisan",
+      "total": 8500.0,
+      "gifts": 1
+     },
+     {
+      "committee_id": "C00915140",
+      "name": "Rounds Victory Committee",
+      "type": "PAC - Nonqualified",
+      "party": "Unknown / nonpartisan",
+      "total": 8500.0,
+      "gifts": 1
+     }
+    ],
+    "recipient_count": 28
+   },
+   {
+    "name": "Trenton Bricken",
+    "total": 165300.0,
+    "gifts": 31,
+    "employers": [
+     "ANTHROPIC",
+     "ANTHROPIC PBC"
+    ],
+    "cycles": {
+     "2026": 165300.0
+    },
+    "top_recipients": [
+     {
+      "committee_id": "C00027466",
+      "name": "Nrsc",
+      "type": "Party - Qualified",
+      "party": "REPUBLICAN PARTY",
+      "total": 44300.0,
+      "gifts": 1
+     },
+     {
+      "committee_id": "C00075820",
+      "name": "Nrcc",
+      "type": "Party - Qualified",
+      "party": "REPUBLICAN PARTY",
+      "total": 15000.0,
+      "gifts": 1
+     },
+     {
+      "committee_id": "C00832949",
+      "name": "Pete Ricketts Victory Fund",
+      "type": "PAC - Nonqualified",
+      "party": "Unknown / nonpartisan",
+      "total": 12000.0,
+      "gifts": 2
+     },
+     {
+      "committee_id": "C00445023",
+      "name": "Guthrie For Congress",
+      "type": "House",
+      "party": "REPUBLICAN PARTY",
+      "total": 7000.0,
+      "gifts": 2
+     },
+     {
+      "committee_id": "C00459297",
+      "name": "Huizenga For Congress",
+      "type": "House",
+      "party": "REPUBLICAN PARTY",
+      "total": 7000.0,
+      "gifts": 2
+     },
+     {
+      "committee_id": "C00469023",
+      "name": "Maggie'S List",
+      "type": "PAC - Qualified",
+      "party": "Unknown / nonpartisan",
+      "total": 7000.0,
+      "gifts": 1
+     },
+     {
+      "committee_id": "C00532465",
+      "name": "Rounds For Senate",
+      "type": "Senate",
+      "party": "REPUBLICAN PARTY",
+      "total": 7000.0,
+      "gifts": 2
+     },
+     {
+      "committee_id": "C00539825",
+      "name": "Capito For West Virginia",
+      "type": "Senate",
+      "party": "REPUBLICAN PARTY",
+      "total": 7000.0,
+      "gifts": 3
+     },
+     {
+      "committee_id": "C00561530",
+      "name": "Moolenaar For Congress",
+      "type": "House",
+      "party": "REPUBLICAN PARTY",
+      "total": 7000.0,
+      "gifts": 3
+     },
+     {
+      "committee_id": "C00632257",
+      "name": "Mast For Congress",
+      "type": "House",
+      "party": "REPUBLICAN PARTY",
+      "total": 7000.0,
+      "gifts": 3
+     }
+    ],
+    "recipient_count": 19
+   },
+   {
+    "name": "Andrew Jones",
+    "total": 164500.0,
+    "gifts": 21,
+    "employers": [
+     "ANTHROPIC",
+     "ANTHROPIC PBC"
+    ],
+    "cycles": {
+     "2026": 164500.0
+    },
+    "top_recipients": [
+     {
+      "committee_id": "C00027466",
+      "name": "Nrsc",
+      "type": "Party - Qualified",
+      "party": "REPUBLICAN PARTY",
+      "total": 100000.0,
+      "gifts": 1
+     },
+     {
+      "committee_id": "C00445023",
+      "name": "Guthrie For Congress",
+      "type": "House",
+      "party": "REPUBLICAN PARTY",
+      "total": 7000.0,
+      "gifts": 2
+     },
+     {
+      "committee_id": "C00532465",
+      "name": "Rounds For Senate",
+      "type": "Senate",
+      "party": "REPUBLICAN PARTY",
+      "total": 7000.0,
+      "gifts": 2
+     },
+     {
+      "committee_id": "C00539825",
+      "name": "Capito For West Virginia",
+      "type": "Senate",
+      "party": "REPUBLICAN PARTY",
+      "total": 7000.0,
+      "gifts": 3
+     },
+     {
+      "committee_id": "C00632257",
+      "name": "Mast For Congress",
+      "type": "House",
+      "party": "REPUBLICAN PARTY",
+      "total": 7000.0,
+      "gifts": 3
+     },
+     {
+      "committee_id": "C00720078",
+      "name": "Jay Obernolte For Congress",
+      "type": "House",
+      "party": "REPUBLICAN PARTY",
+      "total": 7000.0,
+      "gifts": 4
+     },
+     {
+      "committee_id": "C00832436",
+      "name": "Pete Ricketts For Senate",
+      "type": "Senate",
+      "party": "REPUBLICAN PARTY",
+      "total": 7000.0,
+      "gifts": 2
+     },
+     {
+      "committee_id": "C00832949",
+      "name": "Pete Ricketts Victory Fund",
+      "type": "PAC - Nonqualified",
+      "party": "Unknown / nonpartisan",
+      "total": 7000.0,
+      "gifts": 1
+     },
+     {
+      "committee_id": "C00871152",
+      "name": "Guthrie Victory Fund",
+      "type": "PAC - Nonqualified",
+      "party": "Unknown / nonpartisan",
+      "total": 7000.0,
+      "gifts": 1
+     },
+     {
+      "committee_id": "C00946111",
+      "name": "Anthropic Pbc Political Action Committee",
+      "type": "PAC - Nonqualified",
+      "party": "Unknown / nonpartisan",
+      "total": 5000.0,
+      "gifts": 1
+     }
+    ],
+    "recipient_count": 11
+   },
+   {
+    "name": "Samuel Bowman",
+    "total": 157994.0,
+    "gifts": 50,
+    "employers": [
+     "ANTHROPIC",
+     "ANTHROPIC, PBC",
+     "ANTHROPIC PBC"
+    ],
+    "cycles": {
+     "2024": 9000.0,
+     "2026": 148994.0
+    },
+    "top_recipients": [
+     {
+      "committee_id": "C00816025",
+      "name": "Landsman Victory Fund",
+      "type": "PAC - Nonqualified",
+      "party": "Unknown / nonpartisan",
+      "total": 10000.0,
+      "gifts": 1
+     },
+     {
+      "committee_id": "C00750919",
+      "name": "Ossoff Victory Fund",
+      "type": "PAC - Nonqualified",
+      "party": "Unknown / nonpartisan",
+      "total": 9999.0,
+      "gifts": 1
+     },
+     {
+      "committee_id": "C00773416",
+      "name": "Garbarino Victory Fund",
+      "type": "PAC - Nonqualified",
+      "party": "Unknown / nonpartisan",
+      "total": 8500.0,
+      "gifts": 1
+     },
+     {
+      "committee_id": "C00773903",
+      "name": "Team Hill",
+      "type": "PAC - Nonqualified",
+      "party": "Unknown / nonpartisan",
+      "total": 8500.0,
+      "gifts": 1
+     },
+     {
+      "committee_id": "C00304709",
+      "name": "Adam Smith For Congress Committee",
+      "type": "House",
+      "party": "DEMOCRATIC PARTY",
+      "total": 7000.0,
+      "gifts": 2
+     },
+     {
+      "committee_id": "C00438713",
+      "name": "Friends Of Mark Warner",
+      "type": "Senate",
+      "party": "DEMOCRATIC PARTY",
+      "total": 7000.0,
+      "gifts": 2
+     },
+     {
+      "committee_id": "C00540732",
+      "name": "Schatz For Senate",
+      "type": "Senate",
+      "party": "DEMOCRATIC PARTY",
+      "total": 7000.0,
+      "gifts": 2
+     },
+     {
+      "committee_id": "C00556506",
+      "name": "Ted Lieu For Congress",
+      "type": "House",
+      "party": "DEMOCRATIC PARTY",
+      "total": 7000.0,
+      "gifts": 2
+     },
+     {
+      "committee_id": "C00896670",
+      "name": "Manny Rutinel For Congress",
+      "type": "House",
+      "party": "DEMOCRATIC PARTY",
+      "total": 7000.0,
+      "gifts": 2
+     },
+     {
+      "committee_id": "C00903690",
+      "name": "Angie Craig For Minnesota",
+      "type": "Senate",
+      "party": "DEMOCRATIC PARTY",
+      "total": 7000.0,
+      "gifts": 2
+     }
+    ],
+    "recipient_count": 35
+   },
+   {
+    "name": "Drake Thomas",
+    "total": 152500.0,
+    "gifts": 39,
+    "employers": [
+     "ANTHROPIC",
+     "ANTHROPIC PBC",
+     "ANTHROPIC, PBC"
+    ],
+    "cycles": {
+     "2026": 152500.0
+    },
+    "top_recipients": [
+     {
+      "committee_id": "C00774703",
+      "name": "Cotton Majority Committee",
+      "type": "PAC - Nonqualified",
+      "party": "Unknown / nonpartisan",
+      "total": 9000.0,
+      "gifts": 1
+     },
+     {
+      "committee_id": "C00438713",
+      "name": "Friends Of Mark Warner",
+      "type": "Senate",
+      "party": "DEMOCRATIC PARTY",
+      "total": 7000.0,
+      "gifts": 2
+     },
+     {
+      "committee_id": "C00499988",
+      "name": "Cotton For Senate, Inc.",
+      "type": "Senate",
+      "party": "REPUBLICAN PARTY",
+      "total": 7000.0,
+      "gifts": 2
+     },
+     {
+      "committee_id": "C00503185",
+      "name": "Ro For Congress Inc",
+      "type": "House",
+      "party": "DEMOCRATIC PARTY",
+      "total": 7000.0,
+      "gifts": 2
+     },
+     {
+      "committee_id": "C00540500",
+      "name": "Cory Booker For Senate",
+      "type": "Senate",
+      "party": "DEMOCRATIC PARTY",
+      "total": 7000.0,
+      "gifts": 2
+     },
+     {
+      "committee_id": "C00556506",
+      "name": "Ted Lieu For Congress",
+      "type": "House",
+      "party": "DEMOCRATIC PARTY",
+      "total": 7000.0,
+      "gifts": 2
+     },
+     {
+      "committee_id": "C00577999",
+      "name": "Banks For Senate",
+      "type": "Senate",
+      "party": "REPUBLICAN PARTY",
+      "total": 7000.0,
+      "gifts": 2
+     },
+     {
+      "committee_id": "C00734319",
+      "name": "Booker Victory Fund",
+      "type": "PAC - Nonqualified",
+      "party": "Unknown / nonpartisan",
+      "total": 7000.0,
+      "gifts": 1
+     },
+     {
+      "committee_id": "C00896019",
+      "name": "Husted For Senate",
+      "type": "Senate",
+      "party": "REPUBLICAN PARTY",
+      "total": 7000.0,
+      "gifts": 2
+     },
+     {
+      "committee_id": "C00896928",
+      "name": "Team Husted",
+      "type": "PAC - Nonqualified",
+      "party": "Unknown / nonpartisan",
+      "total": 7000.0,
+      "gifts": 1
+     }
+    ],
+    "recipient_count": 27
+   },
+   {
+    "name": "Michael Lucy",
+    "total": 131075.0,
+    "gifts": 26,
+    "employers": [
+     "ANTHROPIC",
+     "ANTHROPIC PBC",
+     "ANTHROPIC, PBC"
+    ],
+    "cycles": {
+     "2024": 275.0,
+     "2026": 130800.0
+    },
+    "top_recipients": [
+     {
+      "committee_id": "C00897918",
+      "name": "One Team Senate Majority",
+      "type": "PAC - Nonqualified",
+      "party": "Unknown / nonpartisan",
+      "total": 20500.0,
+      "gifts": 2
+     },
+     {
+      "committee_id": "C00895219",
+      "name": "Mark Warner Victory Fund",
+      "type": "PAC - Nonqualified",
+      "party": "Unknown / nonpartisan",
+      "total": 10000.0,
+      "gifts": 1
+     },
+     {
+      "committee_id": "C00833319",
+      "name": "Meeks Victory",
+      "type": "PAC - Nonqualified",
+      "party": "Unknown / nonpartisan",
+      "total": 8500.0,
+      "gifts": 1
+     },
+     {
+      "committee_id": "C00896928",
+      "name": "Team Husted",
+      "type": "PAC - Nonqualified",
+      "party": "Unknown / nonpartisan",
+      "total": 8500.0,
+      "gifts": 1
+     },
+     {
+      "committee_id": "C00898825",
+      "name": "Friends Of Jim Risch",
+      "type": "PAC - Nonqualified",
+      "party": "Unknown / nonpartisan",
+      "total": 8500.0,
+      "gifts": 1
+     },
+     {
+      "committee_id": "C00438713",
+      "name": "Friends Of Mark Warner",
+      "type": "Senate",
+      "party": "DEMOCRATIC PARTY",
+      "total": 7000.0,
+      "gifts": 2
+     },
+     {
+      "committee_id": "C00838250",
+      "name": "Team Fry",
+      "type": "PAC - Nonqualified",
+      "party": "Unknown / nonpartisan",
+      "total": 7000.0,
+      "gifts": 1
+     },
+     {
+      "committee_id": "C00238907",
+      "name": "The Reed Committee",
+      "type": "Senate",
+      "party": "DEMOCRATIC PARTY",
+      "total": 6500.0,
+      "gifts": 2
+     },
+     {
+      "committee_id": "C00852012",
+      "name": "Team Mccormick",
+      "type": "PAC - Nonqualified",
+      "party": "Unknown / nonpartisan",
+      "total": 5400.0,
+      "gifts": 1
+     },
+     {
+      "committee_id": "C00377143",
+      "name": "Build America Pac",
+      "type": "PAC - Qualified",
+      "party": "Unknown / nonpartisan",
+      "total": 5000.0,
+      "gifts": 1
+     }
+    ],
+    "recipient_count": 23
+   },
+   {
+    "name": "Zubair Jandali",
+    "total": 112100.0,
+    "gifts": 3,
+    "employers": [
+     "ANTHROPIC"
+    ],
+    "cycles": {
+     "2026": 112100.0
+    },
+    "top_recipients": [
+     {
+      "committee_id": "C00958066",
+      "name": "Abdul For Michigan Victory Fund",
+      "type": "PAC - Nonqualified",
+      "party": "Unknown / nonpartisan",
+      "total": 57800.0,
+      "gifts": 1
+     },
+     {
+      "committee_id": "C00042366",
+      "name": "Dscc",
+      "type": "Party - Qualified",
+      "party": "DEMOCRATIC PARTY",
+      "total": 44300.0,
+      "gifts": 1
+     },
+     {
+      "committee_id": "C00031054",
+      "name": "Michigan Democratic State Central Committee",
+      "type": "Party - Qualified",
+      "party": "DEMOCRATIC PARTY",
+      "total": 10000.0,
+      "gifts": 1
+     }
+    ],
+    "recipient_count": 3
+   },
+   {
+    "name": "Monty Evans",
+    "total": 92000.0,
+    "gifts": 17,
+    "employers": [
+     "ANTHROPIC PBC",
+     "ANTHROPIC"
+    ],
+    "cycles": {
+     "2026": 92000.0
+    },
+    "top_recipients": [
+     {
+      "committee_id": "C00896332",
+      "name": "Ashley Moody Victory Fund",
+      "type": "PAC - Nonqualified",
+      "party": "Unknown / nonpartisan",
+      "total": 12000.0,
+      "gifts": 1
+     },
+     {
+      "committee_id": "C00772228",
+      "name": "Team Cramer",
+      "type": "PAC - Nonqualified",
+      "party": "Unknown / nonpartisan",
+      "total": 10000.0,
+      "gifts": 1
+     },
+     {
+      "committee_id": "C00859058",
+      "name": "Emmer Majority Builders",
+      "type": "PAC - Nonqualified",
+      "party": "Unknown / nonpartisan",
+      "total": 10000.0,
+      "gifts": 1
+     },
+     {
+      "committee_id": "C00897918",
+      "name": "One Team Senate Majority",
+      "type": "PAC - Nonqualified",
+      "party": "Unknown / nonpartisan",
+      "total": 8500.0,
+      "gifts": 1
+     },
+     {
+      "committee_id": "C00545749",
+      "name": "Emmer For Congress",
+      "type": "House",
+      "party": "REPUBLICAN PARTY",
+      "total": 7000.0,
+      "gifts": 2
+     },
+     {
+      "committee_id": "C00859892",
+      "name": "Vince Fong For Congress",
+      "type": "House",
+      "party": "REPUBLICAN PARTY",
+      "total": 7000.0,
+      "gifts": 1
+     },
+     {
+      "committee_id": "C00909283",
+      "name": "Scott Wiener For Congress",
+      "type": "House",
+      "party": "DEMOCRATIC PARTY",
+      "total": 7000.0,
+      "gifts": 2
+     },
+     {
+      "committee_id": "C00409730",
+      "name": "New Democrat Coalition Action Fund",
+      "type": "PAC - Qualified",
+      "party": "Unknown / nonpartisan",
+      "total": 5000.0,
+      "gifts": 1
+     },
+     {
+      "committee_id": "C00571976",
+      "name": "The Peter Norbeck Leadership Pac",
+      "type": "PAC - Qualified",
+      "party": "Unknown / nonpartisan",
+      "total": 5000.0,
+      "gifts": 1
+     },
+     {
+      "committee_id": "C00946111",
+      "name": "Anthropic Pbc Political Action Committee",
+      "type": "PAC - Nonqualified",
+      "party": "Unknown / nonpartisan",
+      "total": 5000.0,
+      "gifts": 1
+     }
+    ],
+    "recipient_count": 15
+   },
+   {
+    "name": "Jascha Sohl-Dickstein",
+    "total": 88496.0,
+    "gifts": 25,
+    "employers": [
+     "ANTHROPIC",
+     "ANTHROPIC, PBC",
+     "ANTHROPIC PBC"
+    ],
+    "cycles": {
+     "2026": 88496.0
+    },
+    "top_recipients": [
+     {
+      "committee_id": "C00900043",
+      "name": "Fischer Victory Fund",
+      "type": "PAC - Nonqualified",
+      "party": "Unknown / nonpartisan",
+      "total": 12000.0,
+      "gifts": 1
+     },
+     {
+      "committee_id": "C00823930",
+      "name": "Team Katie",
+      "type": "PAC - Nonqualified",
+      "party": "Unknown / nonpartisan",
+      "total": 8500.0,
+      "gifts": 1
+     },
+     {
+      "committee_id": "C00915140",
+      "name": "Rounds Victory Committee",
+      "type": "PAC - Nonqualified",
+      "party": "Unknown / nonpartisan",
+      "total": 8500.0,
+      "gifts": 1
+     },
+     {
+      "committee_id": "C00588772",
+      "name": "Maggie For Nh",
+      "type": "Senate",
+      "party": "DEMOCRATIC PARTY",
+      "total": 7000.0,
+      "gifts": 2
+     },
+     {
+      "committee_id": "C00852012",
+      "name": "Team Mccormick",
+      "type": "PAC - Nonqualified",
+      "party": "Unknown / nonpartisan",
+      "total": 7000.0,
+      "gifts": 1
+     },
+     {
+      "committee_id": "C00896670",
+      "name": "Manny Rutinel For Congress",
+      "type": "House",
+      "party": "DEMOCRATIC PARTY",
+      "total": 7000.0,
+      "gifts": 2
+     },
+     {
+      "committee_id": "C00909283",
+      "name": "Scott Wiener For Congress",
+      "type": "House",
+      "party": "DEMOCRATIC PARTY",
+      "total": 7000.0,
+      "gifts": 2
+     },
+     {
+      "committee_id": "C00923706",
+      "name": "Alex Bores For Ny",
+      "type": "House",
+      "party": "DEMOCRATIC PARTY",
+      "total": 7000.0,
+      "gifts": 2
+     },
+     {
+      "committee_id": "C00763649",
+      "name": "Troy Carter For Congress",
+      "type": "House",
+      "party": "DEMOCRATIC PARTY",
+      "total": 5000.0,
+      "gifts": 2
+     },
+     {
+      "committee_id": "C00893883",
+      "name": "Americans For Responsible Innovation Ltd. Political Action Committee (Ari Pac)",
+      "type": "PAC - Qualified",
+      "party": "Unknown / nonpartisan",
+      "total": 5000.0,
+      "gifts": 1
+     }
+    ],
+    "recipient_count": 15
+   },
+   {
+    "name": "Brendan Collins",
+    "total": 74896.0,
+    "gifts": 17,
+    "employers": [
+     "ANTHROPIC"
+    ],
+    "cycles": {
+     "2026": 74896.0
+    },
+    "top_recipients": [
+     {
+      "committee_id": "C00852012",
+      "name": "Team Mccormick",
+      "type": "PAC - Nonqualified",
+      "party": "Unknown / nonpartisan",
+      "total": 18200.0,
+      "gifts": 1
+     },
+     {
+      "committee_id": "C00896332",
+      "name": "Ashley Moody Victory Fund",
+      "type": "PAC - Nonqualified",
+      "party": "Unknown / nonpartisan",
+      "total": 12000.0,
+      "gifts": 1
+     },
+     {
+      "committee_id": "C00851980",
+      "name": "Friends Of Dave Mccormick",
+      "type": "Senate",
+      "party": "REPUBLICAN PARTY",
+      "total": 10300.0,
+      "gifts": 3
+     },
+     {
+      "committee_id": "C00773903",
+      "name": "Team Hill",
+      "type": "PAC - Nonqualified",
+      "party": "Unknown / nonpartisan",
+      "total": 8500.0,
+      "gifts": 1
+     },
+     {
+      "committee_id": "C00897918",
+      "name": "One Team Senate Majority",
+      "type": "PAC - Nonqualified",
+      "party": "Unknown / nonpartisan",
+      "total": 8500.0,
+      "gifts": 1
+     },
+     {
+      "committee_id": "C00832501",
+      "name": "American Excellence Pac",
+      "type": "PAC - Qualified",
+      "party": "Unknown / nonpartisan",
+      "total": 5000.0,
+      "gifts": 1
+     },
+     {
+      "committee_id": "C00551275",
+      "name": "French Hill For Arkansas",
+      "type": "House",
+      "party": "REPUBLICAN PARTY",
+      "total": 3500.0,
+      "gifts": 1
+     },
+     {
+      "committee_id": "C00832436",
+      "name": "Pete Ricketts For Senate",
+      "type": "Senate",
+      "party": "REPUBLICAN PARTY",
+      "total": 3500.0,
+      "gifts": 1
+     },
+     {
+      "committee_id": "C00800623",
+      "name": "Dave Mccormick For Us Senate",
+      "type": "Senate",
+      "party": "REPUBLICAN PARTY",
+      "total": 2900.0,
+      "gifts": 1
+     },
+     {
+      "committee_id": "C00946111",
+      "name": "Anthropic Pbc Political Action Committee",
+      "type": "PAC - Nonqualified",
+      "party": "Unknown / nonpartisan",
+      "total": 2496.0,
+      "gifts": 6
+     }
+    ],
+    "recipient_count": 10
+   },
+   {
+    "name": "Kyle Fish",
+    "total": 71500.0,
+    "gifts": 17,
+    "employers": [
+     "ANTHROPIC",
+     "ANTHROPIC PBC"
+    ],
+    "cycles": {
+     "2026": 71500.0
+    },
+    "top_recipients": [
+     {
+      "committee_id": "C00895219",
+      "name": "Mark Warner Victory Fund",
+      "type": "PAC - Nonqualified",
+      "party": "Unknown / nonpartisan",
+      "total": 10000.0,
+      "gifts": 1
+     },
+     {
+      "committee_id": "C00744599",
+      "name": "Hickenlooper Victory Fund",
+      "type": "PAC - Nonqualified",
+      "party": "Unknown / nonpartisan",
+      "total": 8500.0,
+      "gifts": 1
+     },
+     {
+      "committee_id": "C00438713",
+      "name": "Friends Of Mark Warner",
+      "type": "Senate",
+      "party": "DEMOCRATIC PARTY",
+      "total": 7000.0,
+      "gifts": 2
+     },
+     {
+      "committee_id": "C00896670",
+      "name": "Manny Rutinel For Congress",
+      "type": "House",
+      "party": "DEMOCRATIC PARTY",
+      "total": 7000.0,
+      "gifts": 3
+     },
+     {
+      "committee_id": "C00909283",
+      "name": "Scott Wiener For Congress",
+      "type": "House",
+      "party": "DEMOCRATIC PARTY",
+      "total": 7000.0,
+      "gifts": 2
+     },
+     {
+      "committee_id": "C00923706",
+      "name": "Alex Bores For Ny",
+      "type": "House",
+      "party": "DEMOCRATIC PARTY",
+      "total": 7000.0,
+      "gifts": 2
+     },
+     {
+      "committee_id": "C00768408",
+      "name": "Carolina Victory Fund",
+      "type": "PAC - Nonqualified",
+      "party": "Unknown / nonpartisan",
+      "total": 5000.0,
+      "gifts": 1
+     },
+     {
+      "committee_id": "C00787317",
+      "name": "Spike Pac",
+      "type": "PAC - Qualified",
+      "party": "Unknown / nonpartisan",
+      "total": 5000.0,
+      "gifts": 1
+     },
+     {
+      "committee_id": "C00946111",
+      "name": "Anthropic Pbc Political Action Committee",
+      "type": "PAC - Nonqualified",
+      "party": "Unknown / nonpartisan",
+      "total": 5000.0,
+      "gifts": 1
+     },
+     {
+      "committee_id": "C00443689",
+      "name": "People For Ben",
+      "type": "Senate",
+      "party": "DEMOCRATIC PARTY",
+      "total": 3500.0,
+      "gifts": 1
+     }
+    ],
+    "recipient_count": 12
+   },
+   {
+    "name": "Kshitij Sachan",
+    "total": 71000.0,
+    "gifts": 18,
+    "employers": [
+     "ANTHROPIC",
+     "ANTHROPIC PBC"
+    ],
+    "cycles": {
+     "2026": 71000.0
+    },
+    "top_recipients": [
+     {
+      "committee_id": "C00392928",
+      "name": "San Francisco Democratic County Central Committee",
+      "type": "Party - Qualified",
+      "party": "DEMOCRATIC PARTY",
+      "total": 8500.0,
+      "gifts": 1
+     },
+     {
+      "committee_id": "C00896670",
+      "name": "Manny Rutinel For Congress",
+      "type": "House",
+      "party": "DEMOCRATIC PARTY",
+      "total": 7000.0,
+      "gifts": 2
+     },
+     {
+      "committee_id": "C00923706",
+      "name": "Alex Bores For Ny",
+      "type": "House",
+      "party": "DEMOCRATIC PARTY",
+      "total": 7000.0,
+      "gifts": 2
+     },
+     {
+      "committee_id": "C00765727",
+      "name": "Tahoma Pac",
+      "type": "PAC - Qualified",
+      "party": "Unknown / nonpartisan",
+      "total": 5000.0,
+      "gifts": 1
+     },
+     {
+      "committee_id": "C00787317",
+      "name": "Spike Pac",
+      "type": "PAC - Qualified",
+      "party": "Unknown / nonpartisan",
+      "total": 5000.0,
+      "gifts": 1
+     },
+     {
+      "committee_id": "C00343871",
+      "name": "Schiff For Senate",
+      "type": "Senate",
+      "party": "DEMOCRATIC PARTY",
+      "total": 3500.0,
+      "gifts": 1
+     },
+     {
+      "committee_id": "C00732826",
+      "name": "Strickland For Washington",
+      "type": "House",
+      "party": "DEMOCRATIC PARTY",
+      "total": 3500.0,
+      "gifts": 1
+     },
+     {
+      "committee_id": "C00786822",
+      "name": "Maxwell Alejandro Frost For Congress",
+      "type": "House",
+      "party": "DEMOCRATIC PARTY",
+      "total": 3500.0,
+      "gifts": 1
+     },
+     {
+      "committee_id": "C00789404",
+      "name": "Gabe Vasquez For Congress",
+      "type": "House",
+      "party": "DEMOCRATIC PARTY",
+      "total": 3500.0,
+      "gifts": 1
+     },
+     {
+      "committee_id": "C00791897",
+      "name": "Greg Casar For Congress",
+      "type": "House",
+      "party": "DEMOCRATIC PARTY",
+      "total": 3500.0,
+      "gifts": 1
+     }
+    ],
+    "recipient_count": 16
+   },
+   {
+    "name": "Jacob Goldman-Wetzler",
+    "total": 59000.0,
+    "gifts": 13,
+    "employers": [
+     "ANTHROPIC",
+     "ANTHROPIC PBC"
+    ],
+    "cycles": {
+     "2026": 59000.0
+    },
+    "top_recipients": [
+     {
+      "committee_id": "C00893230",
+      "name": "Liccardo Victory Fund",
+      "type": "PAC - Nonqualified",
+      "party": "Unknown / nonpartisan",
+      "total": 8000.0,
+      "gifts": 1
+     },
+     {
+      "committee_id": "C00909283",
+      "name": "Scott Wiener For Congress",
+      "type": "House",
+      "party": "DEMOCRATIC PARTY",
+      "total": 7000.0,
+      "gifts": 2
+     },
+     {
+      "committee_id": "C00494112",
+      "name": "Beepac (Building Economic Empowerment Pac)",
+      "type": "PAC - Qualified",
+      "party": "Unknown / nonpartisan",
+      "total": 5000.0,
+      "gifts": 1
+     },
+     {
+      "committee_id": "C00765727",
+      "name": "Tahoma Pac",
+      "type": "PAC - Qualified",
+      "party": "Unknown / nonpartisan",
+      "total": 5000.0,
+      "gifts": 1
+     },
+     {
+      "committee_id": "C00768408",
+      "name": "Carolina Victory Fund",
+      "type": "PAC - Nonqualified",
+      "party": "Unknown / nonpartisan",
+      "total": 5000.0,
+      "gifts": 1
+     },
+     {
+      "committee_id": "C00787317",
+      "name": "Spike Pac",
+      "type": "PAC - Qualified",
+      "party": "Unknown / nonpartisan",
+      "total": 5000.0,
+      "gifts": 1
+     },
+     {
+      "committee_id": "C00893388",
+      "name": "Joyfully Mobilizing Action And Community Pac - Jmac Pac",
+      "type": "PAC - Qualified",
+      "party": "Unknown / nonpartisan",
+      "total": 5000.0,
+      "gifts": 1
+     },
+     {
+      "committee_id": "C00946111",
+      "name": "Anthropic Pbc Political Action Committee",
+      "type": "PAC - Nonqualified",
+      "party": "Unknown / nonpartisan",
+      "total": 5000.0,
+      "gifts": 1
+     },
+     {
+      "committee_id": "C00257642",
+      "name": "People For Patty Murray",
+      "type": "Senate",
+      "party": "DEMOCRATIC PARTY",
+      "total": 3500.0,
+      "gifts": 1
+     },
+     {
+      "committee_id": "C00434191",
+      "name": "Himes For Congress",
+      "type": "House",
+      "party": "DEMOCRATIC PARTY",
+      "total": 3500.0,
+      "gifts": 1
+     }
+    ],
+    "recipient_count": 12
+   },
+   {
+    "name": "David Orr",
+    "total": 52500.0,
+    "gifts": 21,
+    "employers": [
+     "ANTHROPIC",
+     "ANTHROPIC PBC"
+    ],
+    "cycles": {
+     "2026": 52500.0
+    },
+    "top_recipients": [
+     {
+      "committee_id": "C00946111",
+      "name": "Anthropic Pbc Political Action Committee",
+      "type": "PAC - Nonqualified",
+      "party": "Unknown / nonpartisan",
+      "total": 5000.0,
+      "gifts": 1
+     },
+     {
+      "committee_id": "C00367862",
+      "name": "Mike Rogers For Congress",
+      "type": "House",
+      "party": "REPUBLICAN PARTY",
+      "total": 3500.0,
+      "gifts": 1
+     },
+     {
+      "committee_id": "C00443689",
+      "name": "People For Ben",
+      "type": "Senate",
+      "party": "DEMOCRATIC PARTY",
+      "total": 3500.0,
+      "gifts": 1
+     },
+     {
+      "committee_id": "C00842765",
+      "name": "Celeste For Congress",
+      "type": "House",
+      "party": "REPUBLICAN PARTY",
+      "total": 3500.0,
+      "gifts": 1
+     },
+     {
+      "committee_id": "C00655613",
+      "name": "Susie Lee For Congress",
+      "type": "House",
+      "party": "DEMOCRATIC PARTY",
+      "total": 2500.0,
+      "gifts": 1
+     },
+     {
+      "committee_id": "C00668228",
+      "name": "Nevadans For Steven Horsford",
+      "type": "House",
+      "party": "DEMOCRATIC PARTY",
+      "total": 2500.0,
+      "gifts": 1
+     },
+     {
+      "committee_id": "C00789404",
+      "name": "Gabe Vasquez For Congress",
+      "type": "House",
+      "party": "DEMOCRATIC PARTY",
+      "total": 2500.0,
+      "gifts": 1
+     },
+     {
+      "committee_id": "C00793760",
+      "name": "Josh Riley For Congress",
+      "type": "House",
+      "party": "DEMOCRATIC PARTY",
+      "total": 2500.0,
+      "gifts": 1
+     },
+     {
+      "committee_id": "C00800276",
+      "name": "Landsman For Congress",
+      "type": "House",
+      "party": "DEMOCRATIC PARTY",
+      "total": 2500.0,
+      "gifts": 1
+     },
+     {
+      "committee_id": "C00801431",
+      "name": "Adam Gray For Congress",
+      "type": "House",
+      "party": "DEMOCRATIC PARTY",
+      "total": 2500.0,
+      "gifts": 1
+     }
+    ],
+    "recipient_count": 21
+   },
+   {
+    "name": "Michel Krieger",
+    "total": 51996.0,
+    "gifts": 13,
+    "employers": [
+     "ANTHROPIC",
+     "ANTHROPIC, PBC"
+    ],
+    "cycles": {
+     "2024": 5000.0,
+     "2026": 46996.0
+    },
+    "top_recipients": [
+     {
+      "committee_id": "C00958751",
+      "name": "Caregivers House Victory Fund",
+      "type": "PAC - Nonqualified",
+      "party": "Unknown / nonpartisan",
+      "total": 20500.0,
+      "gifts": 1
+     },
+     {
+      "committee_id": "C00089243",
+      "name": "Massachusetts Democratic State Committee - Fed Fund",
+      "type": "Party - Qualified",
+      "party": "DEMOCRATIC PARTY",
+      "total": 10000.0,
+      "gifts": 1
+     },
+     {
+      "committee_id": "C00878934",
+      "name": "On The Move Pac",
+      "type": "PAC - Nonqualified",
+      "party": "Unknown / nonpartisan",
+      "total": 5000.0,
+      "gifts": 1
+     },
+     {
+      "committee_id": "C00834291",
+      "name": "Lateefah For Congress",
+      "type": "House",
+      "party": "DEMOCRATIC PARTY",
+      "total": 3500.0,
+      "gifts": 1
+     },
+     {
+      "committee_id": "C00902379",
+      "name": "Villegas For Congress",
+      "type": "House",
+      "party": "DEMOCRATIC PARTY",
+      "total": 3500.0,
+      "gifts": 1
+     },
+     {
+      "committee_id": "C00911941",
+      "name": "Killin For Colorado",
+      "type": "House",
+      "party": "DEMOCRATIC PARTY",
+      "total": 3500.0,
+      "gifts": 1
+     },
+     {
+      "committee_id": "C00919985",
+      "name": "Bobby Pulido For Texas",
+      "type": "House",
+      "party": "DEMOCRATIC PARTY",
+      "total": 3500.0,
+      "gifts": 1
+     },
+     {
+      "committee_id": "C00946111",
+      "name": "Anthropic Pbc Political Action Committee",
+      "type": "PAC - Nonqualified",
+      "party": "Unknown / nonpartisan",
+      "total": 2496.0,
+      "gifts": 6
+     }
+    ],
+    "recipient_count": 8
+   },
+   {
+    "name": "Neerav Kingsland",
+    "total": 50400.0,
+    "gifts": 17,
+    "employers": [
+     "ANTHROPIC",
+     "ANTHROPIC, PBC"
+    ],
+    "cycles": {
+     "2022": 2900.0,
+     "2026": 47500.0
+    },
+    "top_recipients": [
+     {
+      "committee_id": "C00909283",
+      "name": "Scott Wiener For Congress",
+      "type": "House",
+      "party": "DEMOCRATIC PARTY",
+      "total": 7000.0,
+      "gifts": 2
+     },
+     {
+      "committee_id": "C00946111",
+      "name": "Anthropic Pbc Political Action Committee",
+      "type": "PAC - Nonqualified",
+      "party": "Unknown / nonpartisan",
+      "total": 5000.0,
+      "gifts": 1
+     },
+     {
+      "committee_id": "C00492991",
+      "name": "Blumenthal For Connecticut",
+      "type": "Senate",
+      "party": "DEMOCRATIC PARTY",
+      "total": 4000.0,
+      "gifts": 2
+     },
+     {
+      "committee_id": "C00766790",
+      "name": "Blumenthal Victory Fund",
+      "type": "PAC - Nonqualified",
+      "party": "Unknown / nonpartisan",
+      "total": 4000.0,
+      "gifts": 1
+     },
+     {
+      "committee_id": "C00588772",
+      "name": "Maggie For Nh",
+      "type": "Senate",
+      "party": "DEMOCRATIC PARTY",
+      "total": 3500.0,
+      "gifts": 1
+     },
+     {
+      "committee_id": "C00763649",
+      "name": "Troy Carter For Congress",
+      "type": "House",
+      "party": "DEMOCRATIC PARTY",
+      "total": 3500.0,
+      "gifts": 1
+     },
+     {
+      "committee_id": "C00776526",
+      "name": "Tim Scott Victory Fund",
+      "type": "PAC - Nonqualified",
+      "party": "Unknown / nonpartisan",
+      "total": 3500.0,
+      "gifts": 1
+     },
+     {
+      "committee_id": "C00796086",
+      "name": "Nathaniel Moran For Congress",
+      "type": "House",
+      "party": "REPUBLICAN PARTY",
+      "total": 3500.0,
+      "gifts": 1
+     },
+     {
+      "committee_id": "C00829812",
+      "name": "Mcclellan For Congress",
+      "type": "House",
+      "party": "DEMOCRATIC PARTY",
+      "total": 3500.0,
+      "gifts": 1
+     },
+     {
+      "committee_id": "C00923706",
+      "name": "Alex Bores For Ny",
+      "type": "House",
+      "party": "DEMOCRATIC PARTY",
+      "total": 3500.0,
+      "gifts": 1
+     }
+    ],
+    "recipient_count": 15
+   },
+   {
+    "name": "Syed Mohiuddin",
+    "total": 50100.0,
+    "gifts": 5,
+    "employers": [
+     "ANTHROPIC"
+    ],
+    "cycles": {
+     "2026": 50100.0
+    },
+    "top_recipients": [
+     {
+      "committee_id": "C00958066",
+      "name": "Abdul For Michigan Victory Fund",
+      "type": "PAC - Nonqualified",
+      "party": "Unknown / nonpartisan",
+      "total": 30000.0,
+      "gifts": 2
+     },
+     {
+      "committee_id": "C00042366",
+      "name": "Dscc",
+      "type": "Party - Qualified",
+      "party": "DEMOCRATIC PARTY",
+      "total": 10100.0,
+      "gifts": 1
+     },
+     {
+      "committee_id": "C00031054",
+      "name": "Michigan Democratic State Central Committee",
+      "type": "Party - Qualified",
+      "party": "DEMOCRATIC PARTY",
+      "total": 10000.0,
+      "gifts": 2
+     }
+    ],
+    "recipient_count": 3
+   },
+   {
+    "name": "Elizabeth Appell",
+    "total": 49500.0,
+    "gifts": 6,
+    "employers": [
+     "ANTHROPIC"
+    ],
+    "cycles": {
+     "2026": 49500.0
+    },
+    "top_recipients": [
+     {
+      "committee_id": "C00897918",
+      "name": "One Team Senate Majority",
+      "type": "PAC - Nonqualified",
+      "party": "Unknown / nonpartisan",
+      "total": 29000.0,
+      "gifts": 2
+     },
+     {
+      "committee_id": "C00776526",
+      "name": "Tim Scott Victory Fund",
+      "type": "PAC - Nonqualified",
+      "party": "Unknown / nonpartisan",
+      "total": 8500.0,
+      "gifts": 1
+     },
+     {
+      "committee_id": "C00570994",
+      "name": "Alaskans For Dan Sullivan",
+      "type": "Senate",
+      "party": "REPUBLICAN PARTY",
+      "total": 7000.0,
+      "gifts": 2
+     },
+     {
+      "committee_id": "C00571000",
+      "name": "True North Pac",
+      "type": "PAC - Qualified",
+      "party": "Unknown / nonpartisan",
+      "total": 5000.0,
+      "gifts": 1
+     }
+    ],
+    "recipient_count": 4
+   },
+   {
+    "name": "Nicholas Merrill",
+    "total": 43228.62,
+    "gifts": 13,
+    "employers": [
+     "ANTHROPIC"
+    ],
+    "cycles": {
+     "2026": 43228.62
+    },
+    "top_recipients": [
+     {
+      "committee_id": "C00772228",
+      "name": "Team Cramer",
+      "type": "PAC - Nonqualified",
+      "party": "Unknown / nonpartisan",
+      "total": 10000.0,
+      "gifts": 1
+     },
+     {
+      "committee_id": "C00897918",
+      "name": "One Team Senate Majority",
+      "type": "PAC - Nonqualified",
+      "party": "Unknown / nonpartisan",
+      "total": 8780.99,
+      "gifts": 1
+     },
+     {
+      "committee_id": "C00909283",
+      "name": "Scott Wiener For Congress",
+      "type": "House",
+      "party": "DEMOCRATIC PARTY",
+      "total": 7000.0,
+      "gifts": 2
+     },
+     {
+      "committee_id": "C00896688",
+      "name": "Jobs Opportunity Now Political Action Committee",
+      "type": "PAC - Qualified",
+      "party": "Unknown / nonpartisan",
+      "total": 5000.0,
+      "gifts": 1
+     },
+     {
+      "committee_id": "C00896019",
+      "name": "Husted For Senate",
+      "type": "Senate",
+      "party": "REPUBLICAN PARTY",
+      "total": 3500.0,
+      "gifts": 1
+     },
+     {
+      "committee_id": "C00896670",
+      "name": "Manny Rutinel For Congress",
+      "type": "House",
+      "party": "DEMOCRATIC PARTY",
+      "total": 3500.0,
+      "gifts": 1
+     },
+     {
+      "committee_id": "C00923706",
+      "name": "Alex Bores For Ny",
+      "type": "House",
+      "party": "DEMOCRATIC PARTY",
+      "total": 3500.0,
+      "gifts": 1
+     },
+     {
+      "committee_id": "C00946111",
+      "name": "Anthropic Pbc Political Action Committee",
+      "type": "PAC - Nonqualified",
+      "party": "Unknown / nonpartisan",
+      "total": 1666.64,
+      "gifts": 4
+     },
+     {
+      "committee_id": "C00027466",
+      "name": "Nrsc",
+      "type": "Party - Qualified",
+      "party": "REPUBLICAN PARTY",
+      "total": 280.99,
+      "gifts": 1
+     }
+    ],
+    "recipient_count": 9
+   },
+   {
+    "name": "Jordan Librande",
+    "total": 42249.98,
+    "gifts": 9,
+    "employers": [
+     "ANTHROPIC",
+     "ANTHROPIC PBC"
+    ],
+    "cycles": {
+     "2026": 42249.98
+    },
+    "top_recipients": [
+     {
+      "committee_id": "C00888388",
+      "name": "Scott Fitzgerald Victory Fund",
+      "type": "PAC - Nonqualified",
+      "party": "Unknown / nonpartisan",
+      "total": 8500.0,
+      "gifts": 1
+     },
+     {
+      "committee_id": "C00915140",
+      "name": "Rounds Victory Committee",
+      "type": "PAC - Nonqualified",
+      "party": "Unknown / nonpartisan",
+      "total": 8500.0,
+      "gifts": 1
+     },
+     {
+      "committee_id": "C00931717",
+      "name": "Cline Victory Committee",
+      "type": "PAC - Nonqualified",
+      "party": "Unknown / nonpartisan",
+      "total": 8500.0,
+      "gifts": 1
+     },
+     {
+      "committee_id": "C00838250",
+      "name": "Team Fry",
+      "type": "PAC - Nonqualified",
+      "party": "Unknown / nonpartisan",
+      "total": 7000.0,
+      "gifts": 1
+     },
+     {
+      "committee_id": "C00798025",
+      "name": "Conservative Leadership In Elections Pac",
+      "type": "PAC - Nonqualified",
+      "party": "Unknown / nonpartisan",
+      "total": 5000.0,
+      "gifts": 1
+     },
+     {
+      "committee_id": "C00720011",
+      "name": "Scott Fitzgerald For Congress",
+      "type": "House",
+      "party": "REPUBLICAN PARTY",
+      "total": 3500.0,
+      "gifts": 1
+     },
+     {
+      "committee_id": "C00946111",
+      "name": "Anthropic Pbc Political Action Committee",
+      "type": "PAC - Nonqualified",
+      "party": "Unknown / nonpartisan",
+      "total": 1249.98,
+      "gifts": 3
+     }
+    ],
+    "recipient_count": 7
+   },
+   {
+    "name": "Thomas Norell",
+    "total": 41500.0,
+    "gifts": 9,
+    "employers": [
+     "ANTHROPIC",
+     "ANTHROPIC, PBC"
+    ],
+    "cycles": {
+     "2026": 41500.0
+    },
+    "top_recipients": [
+     {
+      "committee_id": "C00744599",
+      "name": "Hickenlooper Victory Fund",
+      "type": "PAC - Nonqualified",
+      "party": "Unknown / nonpartisan",
+      "total": 8500.0,
+      "gifts": 1
+     },
+     {
+      "committee_id": "C00438713",
+      "name": "Friends Of Mark Warner",
+      "type": "Senate",
+      "party": "DEMOCRATIC PARTY",
+      "total": 7000.0,
+      "gifts": 1
+     },
+     {
+      "committee_id": "C00492991",
+      "name": "Blumenthal For Connecticut",
+      "type": "Senate",
+      "party": "DEMOCRATIC PARTY",
+      "total": 7000.0,
+      "gifts": 2
+     },
+     {
+      "committee_id": "C00843391",
+      "name": "Lisa Blunt Rochester For Senate",
+      "type": "Senate",
+      "party": "DEMOCRATIC PARTY",
+      "total": 7000.0,
+      "gifts": 2
+     },
+     {
+      "committee_id": "C00687582",
+      "name": "Giddy Up Pac",
+      "type": "PAC - Qualified",
+      "party": "Unknown / nonpartisan",
+      "total": 5000.0,
+      "gifts": 1
+     },
+     {
+      "committee_id": "C00443689",
+      "name": "People For Ben",
+      "type": "Senate",
+      "party": "DEMOCRATIC PARTY",
+      "total": 3500.0,
+      "gifts": 1
+     },
+     {
+      "committee_id": "C00716720",
+      "name": "Hickenlooper For Colorado",
+      "type": "Senate",
+      "party": "DEMOCRATIC PARTY",
+      "total": 3500.0,
+      "gifts": 1
+     }
+    ],
+    "recipient_count": 7
+   },
+   {
+    "name": "Jeffrey Bleich",
+    "total": 40000.0,
+    "gifts": 6,
+    "employers": [
+     "ANTHROPIC"
+    ],
+    "cycles": {
+     "2026": 40000.0
+    },
+    "top_recipients": [
+     {
+      "committee_id": "C00916296",
+      "name": "Ohio Grassroots Victory Fund",
+      "type": "PAC - Nonqualified",
+      "party": "Unknown / nonpartisan",
+      "total": 17000.0,
+      "gifts": 1
+     },
+     {
+      "committee_id": "C00016899",
+      "name": "Ohio Democratic Party - Federal",
+      "type": "Party - Qualified",
+      "party": "DEMOCRATIC PARTY",
+      "total": 10000.0,
+      "gifts": 1
+     },
+     {
+      "committee_id": "C00331694",
+      "name": "America Works Federal Pac",
+      "type": "PAC - Qualified",
+      "party": "Unknown / nonpartisan",
+      "total": 3500.0,
+      "gifts": 1
+     },
+     {
+      "committee_id": "C00916288",
+      "name": "Friends Of Sherrod Brown",
+      "type": "Senate",
+      "party": "DEMOCRATIC PARTY",
+      "total": 3500.0,
+      "gifts": 1
+     },
+     {
+      "committee_id": "C00923862",
+      "name": "Jami Floyd For Congress",
+      "type": "House",
+      "party": "DEMOCRATIC PARTY",
+      "total": 3500.0,
+      "gifts": 1
+     },
+     {
+      "committee_id": "C00503185",
+      "name": "Ro For Congress Inc",
+      "type": "House",
+      "party": "DEMOCRATIC PARTY",
+      "total": 2500.0,
+      "gifts": 1
+     }
+    ],
+    "recipient_count": 6
+   },
+   {
+    "name": "Alexander Hydrie",
+    "total": 39500.0,
+    "gifts": 10,
+    "employers": [
+     "ANTHROPIC"
+    ],
+    "cycles": {
+     "2026": 39500.0
+    },
+    "top_recipients": [
+     {
+      "committee_id": "C00923706",
+      "name": "Alex Bores For Ny",
+      "type": "House",
+      "party": "DEMOCRATIC PARTY",
+      "total": 7000.0,
+      "gifts": 2
+     },
+     {
+      "committee_id": "C00483487",
+      "name": "Bringing Republican Excellence To Town Pac",
+      "type": "PAC - Qualified",
+      "party": "REPUBLICAN PARTY",
+      "total": 5000.0,
+      "gifts": 1
+     },
+     {
+      "committee_id": "C00517235",
+      "name": "Turquoise Pac",
+      "type": "PAC - Qualified",
+      "party": "Unknown / nonpartisan",
+      "total": 5000.0,
+      "gifts": 1
+     },
+     {
+      "committee_id": "C00812586",
+      "name": "First In Texas Pac",
+      "type": "PAC - Qualified",
+      "party": "Unknown / nonpartisan",
+      "total": 5000.0,
+      "gifts": 1
+     },
+     {
+      "committee_id": "C00367862",
+      "name": "Mike Rogers For Congress",
+      "type": "House",
+      "party": "REPUBLICAN PARTY",
+      "total": 3500.0,
+      "gifts": 1
+     },
+     {
+      "committee_id": "C00443689",
+      "name": "People For Ben",
+      "type": "Senate",
+      "party": "DEMOCRATIC PARTY",
+      "total": 3500.0,
+      "gifts": 1
+     },
+     {
+      "committee_id": "C00445023",
+      "name": "Guthrie For Congress",
+      "type": "House",
+      "party": "REPUBLICAN PARTY",
+      "total": 3500.0,
+      "gifts": 1
+     },
+     {
+      "committee_id": "C00499988",
+      "name": "Cotton For Senate, Inc.",
+      "type": "Senate",
+      "party": "REPUBLICAN PARTY",
+      "total": 3500.0,
+      "gifts": 1
+     },
+     {
+      "committee_id": "C00815290",
+      "name": "Pat Ryan For Congress",
+      "type": "House",
+      "party": "DEMOCRATIC PARTY",
+      "total": 3500.0,
+      "gifts": 1
+     }
+    ],
+    "recipient_count": 9
+   },
+   {
+    "name": "Jason Clinton",
+    "total": 38000.0,
+    "gifts": 10,
+    "employers": [
+     "ANTHROPIC"
+    ],
+    "cycles": {
+     "2026": 38000.0
+    },
+    "top_recipients": [
+     {
+      "committee_id": "C00832949",
+      "name": "Pete Ricketts Victory Fund",
+      "type": "PAC - Nonqualified",
+      "party": "Unknown / nonpartisan",
+      "total": 7000.0,
+      "gifts": 1
+     },
+     {
+      "committee_id": "C00896670",
+      "name": "Manny Rutinel For Congress",
+      "type": "House",
+      "party": "DEMOCRATIC PARTY",
+      "total": 7000.0,
+      "gifts": 3
+     },
+     {
+      "committee_id": "C00946111",
+      "name": "Anthropic Pbc Political Action Committee",
+      "type": "PAC - Nonqualified",
+      "party": "Unknown / nonpartisan",
+      "total": 5000.0,
+      "gifts": 1
+     },
+     {
+      "committee_id": "C00946483",
+      "name": "American Dream For All Pac",
+      "type": "PAC - Qualified",
+      "party": "Unknown / nonpartisan",
+      "total": 5000.0,
+      "gifts": 1
+     },
+     {
+      "committee_id": "C00499988",
+      "name": "Cotton For Senate, Inc.",
+      "type": "Senate",
+      "party": "REPUBLICAN PARTY",
+      "total": 3500.0,
+      "gifts": 1
+     },
+     {
+      "committee_id": "C00832436",
+      "name": "Pete Ricketts For Senate",
+      "type": "Senate",
+      "party": "REPUBLICAN PARTY",
+      "total": 3500.0,
+      "gifts": 1
+     },
+     {
+      "committee_id": "C00832501",
+      "name": "American Excellence Pac",
+      "type": "PAC - Qualified",
+      "party": "Unknown / nonpartisan",
+      "total": 3500.0,
+      "gifts": 1
+     },
+     {
+      "committee_id": "C00923706",
+      "name": "Alex Bores For Ny",
+      "type": "House",
+      "party": "DEMOCRATIC PARTY",
+      "total": 3500.0,
+      "gifts": 1
+     }
+    ],
+    "recipient_count": 8
+   }
+  ]
+ },
+ "donor_counts": {
+  "openai": 213,
+  "anthropic": 275
+ },
+ "comparison": {
+  "party": {
+   "openai": {
+    "Unknown / nonpartisan": {
+     "total": 26108870.22,
+     "gifts": 431
+    },
+    "DEMOCRATIC PARTY": {
+     "total": 1421340.58,
+     "gifts": 729
+    },
+    "REPUBLICAN PARTY": {
+     "total": 35821.15,
+     "gifts": 12
+    },
+    "INDEPENDENT": {
+     "total": 6799.23,
+     "gifts": 6
+    },
+    "DEMOCRATIC-FARMER-LABOR": {
+     "total": 3500.0,
+     "gifts": 1
+    }
+   },
+   "anthropic": {
+    "Unknown / nonpartisan": {
+     "total": 11226482.74,
+     "gifts": 1312
+    },
+    "DEMOCRATIC PARTY": {
+     "total": 4428082.39,
+     "gifts": 1292
+    },
+    "REPUBLICAN PARTY": {
+     "total": 2069299.08,
+     "gifts": 447
+    },
+    "DEMOCRATIC-FARMER-LABOR": {
+     "total": 64000.0,
+     "gifts": 19
+    },
+    "INDEPENDENT": {
+     "total": 8520.87,
+     "gifts": 4
+    },
+    "GREEN PARTY": {
+     "total": 270.0,
+     "gifts": 3
+    }
+   }
+  },
+  "ai_safety": {
+   "committees": [
+    {
+     "committee": "Public First",
+     "committee_id": "C00930503",
+     "bucket": "pro_safety",
+     "verification": "Super PAC (C00930503) in Anthropic's Public First network. Anthropic gave $40M to Public First Action, its affiliated 501(c)(4); the network backs candidates who favor AI safety rules, in both parties (Anthropic announcement; NBC/WIRED/Fox News reporting, 2026).",
+     "per_company": {
+      "openai": {
+       "total": 5000.0,
+       "gifts": 1
+      },
+      "anthropic": {
+       "total": 3154900.0,
+       "gifts": 6
+      }
+     }
+    },
+    {
+     "committee": "Jobs And Democracy Pac",
+     "committee_id": "C00928374",
+     "bucket": "pro_safety",
+     "verification": "Public First network super PAC (left-leaning). Fox News (2026): it and Defending Our Values PAC 'have spent millions... to boost candidates seeking to advance safety-related AI regulations.'",
+     "per_company": {
+      "openai": {
+       "total": 0.0,
+       "gifts": 0
+      },
+      "anthropic": {
+       "total": 100000.0,
+       "gifts": 1
+      }
+     }
+    },
+    {
+     "committee": "Defending Our Values Pac",
+     "committee_id": "C00928390",
+     "bucket": "pro_safety",
+     "verification": "Public First network super PAC (right-leaning). Same Fox News (2026) characterization as Jobs and Democracy PAC.",
+     "per_company": {
+      "openai": {
+       "total": 0.0,
+       "gifts": 0
+      },
+      "anthropic": {
+       "total": 105000.0,
+       "gifts": 2
+      }
+     }
+    },
+    {
+     "committee": "Guardrails Alliance",
+     "committee_id": "C00949487",
+     "bucket": "pro_safety",
+     "verification": "Super PAC pushing stricter regulation of frontier AI labs; backed by dissenting OpenAI employees (WIRED, 2026). Counterweight to Leading the Future.",
+     "per_company": {
+      "openai": {
+       "total": 245000.0,
+       "gifts": 7
+      },
+      "anthropic": {
+       "total": 0.0,
+       "gifts": 0
+      }
+     }
+    },
+    {
+     "committee": "Americans For Responsible Innovation Ltd. Political Action Committee (Ari Pac)",
+     "committee_id": "C00893883",
+     "bucket": "pro_safety",
+     "verification": "ARI PAC, the PAC of Americans for Responsible Innovation (ari.us), a nonprofit launched March 2024 advocating federal AI governance: safety frameworks, state-law protection, export controls, whistleblower protections.",
+     "per_company": {
+      "openai": {
+       "total": 15000.0,
+       "gifts": 4
+      },
+      "anthropic": {
+       "total": 85000.0,
+       "gifts": 17
+      }
+     }
+    },
+    {
+     "committee": "Americans For Ai Accountability",
+     "committee_id": "C00957266",
+     "bucket": "pro_safety",
+     "verification": "Super PAC (C00957266). OpenSecrets (Nov 2026): an AI-regulation group 'almost entirely funded by Anthropic researchers.'",
+     "per_company": {
+      "openai": {
+       "total": 0.0,
+       "gifts": 0
+      },
+      "anthropic": {
+       "total": 55000.0,
+       "gifts": 11
+      }
+     }
+    },
+    {
+     "committee": "Dream Nyc",
+     "committee_id": "C00928069",
+     "bucket": "pro_safety",
+     "verification": "Super PAC that spent ~$2.5M supporting Alex Bores in the NY-12 Democratic primary (Campaign Legal Center; Inc., 2026). Bores co-authored New York's RAISE Act, the AI-safety bill imposing safety and reporting requirements on the largest AI developers.",
+     "per_company": {
+      "openai": {
+       "total": 200000.0,
+       "gifts": 1
+      },
+      "anthropic": {
+       "total": 790000.0,
+       "gifts": 6
+      }
+     }
+    },
+    {
+     "committee": "The Ai Policy Network Inc Aipn Pac Inc",
+     "committee_id": "C00904532",
+     "bucket": "ai_policy",
+     "verification": "PAC (C00904532) of The AI Policy Network, a 501(c)(4) AI-policy advocacy organization that works with both parties and takes no for-profit funding (theaipn.org). Counted as AI-policy advocacy, not specifically safety regulation.",
+     "per_company": {
+      "openai": {
+       "total": 5000.0,
+       "gifts": 1
+      },
+      "anthropic": {
+       "total": 40000.0,
+       "gifts": 8
+      }
+     }
+    },
+    {
+     "committee": "Leading The Future",
+     "committee_id": "C00916114",
+     "bucket": "pro_industry",
+     "verification": "Pro-AI-industry super PAC bankrolled with $100M+ from tech leaders including Greg Brockman; aims to stack Congress with allies favoring lighter AI regulation and to oppose candidates favoring stringent oversight (WIRED; Daily Breeze, 2026). Spent ~$8M opposing Alex Bores in NY-12.",
+     "per_company": {
+      "openai": {
+       "total": 12500000.0,
+       "gifts": 1
+      },
+      "anthropic": {
+       "total": 0.0,
+       "gifts": 0
+      }
+     }
+    }
+   ],
+   "totals_by_bucket": {
+    "pro_safety": {
+     "openai": {
+      "total": 465000.0,
+      "gifts": 13
+     },
+     "anthropic": {
+      "total": 4289900.0,
+      "gifts": 43
+     }
+    },
+    "ai_policy": {
+     "openai": {
+      "total": 5000.0,
+      "gifts": 1
+     },
+     "anthropic": {
+      "total": 40000.0,
+      "gifts": 8
+     }
+    },
+    "pro_industry": {
+     "openai": {
+      "total": 12500000.0,
+      "gifts": 1
+     },
+     "anthropic": {
+      "total": 0.0,
+      "gifts": 0
+     }
+    }
+   },
+   "not_ai_safety": [
+    {
+     "committee": "Project 218",
+     "reason": "Democratic super PAC (American Bridge 21st Century affiliate, created Feb 2024, named for the 218 House seats); 94%+ of its spending helped Democrats. Not AI-related."
+    },
+    {
+     "committee": "Last Frontier Pac",
+     "reason": "Alaska Senate PAC (C00875278); 100% Republican, spent $10.8M against Sen. Mary Peltola. Not AI-related."
+    },
+    {
+     "committee": "Innovation For Good Pac",
+     "reason": "Leadership PAC (C00892901) sponsored by Rep. Sam Liccardo. Not AI-specific."
+    },
+    {
+     "committee": "Responsible Innovation Pac",
+     "reason": "Small hybrid PAC (C00873356), terminated June 2025. No AI connection found."
+    },
+    {
+     "committee": "Maga Inc.",
+     "reason": "Pro-Trump hybrid PAC. Not AI-specific."
+    }
+   ]
+  }
+ },
+ "top_recipients_refined": {
+  "openai": [
+   {
+    "committee_id": "C00892471",
+    "name": "Maga Inc.",
+    "type": "Hybrid PAC (with Non-Contribution Account) - Nonqualified",
+    "party": "Unknown / nonpartisan",
+    "total": 12500000.0,
+    "gifts": 1
+   },
+   {
+    "committee_id": "C00916114",
+    "name": "Leading The Future",
+    "type": "Super PAC (Independent Expenditure-Only)",
+    "party": "Unknown / nonpartisan",
+    "total": 12500000.0,
+    "gifts": 1
+   },
+   {
+    "committee_id": "C00010603",
+    "name": "Dnc Services Corp / Democratic National Committee",
+    "type": "Party - Qualified",
+    "party": "DEMOCRATIC PARTY",
+    "total": 444250.0,
+    "gifts": 23
+   },
+   {
+    "committee_id": "C00744946",
+    "name": "Harris Victory Fund",
+    "type": "PAC - Nonqualified",
+    "party": "Unknown / nonpartisan",
+    "total": 280716.31,
+    "gifts": 96
+   },
+   {
+    "committee_id": "C00949487",
+    "name": "Guardrails Alliance",
+    "type": "Super PAC (Independent Expenditure-Only)",
+    "party": "Unknown / nonpartisan",
+    "total": 245000.0,
+    "gifts": 7
+   },
+   {
+    "committee_id": "C00928069",
+    "name": "Dream Nyc",
+    "type": "Super PAC (Independent Expenditure-Only)",
+    "party": "Unknown / nonpartisan",
+    "total": 200000.0,
+    "gifts": 1
+   },
+   {
+    "committee_id": "C00909283",
+    "name": "Scott Wiener For Congress",
+    "type": "House",
+    "party": "DEMOCRATIC PARTY",
+    "total": 105250.0,
+    "gifts": 45
+   },
+   {
+    "committee_id": "C00703975",
+    "name": "Fight For The People Pac",
+    "type": "PAC - Nonqualified",
+    "party": "DEMOCRATIC PARTY",
+    "total": 103729.28,
+    "gifts": 173
+   },
+   {
+    "committee_id": "C00484642",
+    "name": "Smp",
+    "type": "Super PAC (Independent Expenditure-Only)",
+    "party": "Unknown / nonpartisan",
+    "total": 100000.0,
+    "gifts": 1
+   },
+   {
+    "committee_id": "C00923706",
+    "name": "Alex Bores For Ny",
+    "type": "House",
+    "party": "DEMOCRATIC PARTY",
+    "total": 86230.0,
+    "gifts": 31
+   },
+   {
+    "committee_id": "C00896670",
+    "name": "Manny Rutinel For Congress",
+    "type": "House",
+    "party": "DEMOCRATIC PARTY",
+    "total": 50369.23,
+    "gifts": 19
+   },
+   {
+    "committee_id": "C00694323",
+    "name": "Winred",
+    "type": "Hybrid PAC (with Non-Contribution Account) - Nonqualified",
+    "party": "Unknown / nonpartisan",
+    "total": 40859.66,
+    "gifts": 25
+   },
+   {
+    "committee_id": "C00907923",
+    "name": "Build The Barn Pac",
+    "type": "Hybrid PAC (with Non-Contribution Account) - Nonqualified",
+    "party": "DEMOCRATIC PARTY",
+    "total": 31500.0,
+    "gifts": 11
+   },
+   {
+    "committee_id": "C00503185",
+    "name": "Ro For Congress Inc",
+    "type": "House",
+    "party": "DEMOCRATIC PARTY",
+    "total": 24500.0,
+    "gifts": 8
+   },
+   {
+    "committee_id": "C00802058",
+    "name": "Carrick Flynn For Oregon",
+    "type": "House",
+    "party": "DEMOCRATIC PARTY",
+    "total": 24009.48,
+    "gifts": 15
+   },
+   {
+    "committee_id": "C00913566",
+    "name": "Cooper For North Carolina",
+    "type": "Senate",
+    "party": "DEMOCRATIC PARTY",
+    "total": 20500.0,
+    "gifts": 11
+   },
+   {
+    "committee_id": "C00438713",
+    "name": "Friends Of Mark Warner",
+    "type": "Senate",
+    "party": "DEMOCRATIC PARTY",
+    "total": 19300.0,
+    "gifts": 11
+   },
+   {
+    "committee_id": "C00443689",
+    "name": "People For Ben",
+    "type": "Senate",
+    "party": "DEMOCRATIC PARTY",
+    "total": 19000.0,
+    "gifts": 8
+   },
+   {
+    "committee_id": "C00720565",
+    "name": "Lujan Victory Fund",
+    "type": "PAC - Nonqualified",
+    "party": "Unknown / nonpartisan",
+    "total": 19000.0,
+    "gifts": 7
+   },
+   {
+    "committee_id": "C00409730",
+    "name": "New Democrat Coalition Action Fund",
+    "type": "PAC - Qualified",
+    "party": "Unknown / nonpartisan",
+    "total": 18002.0,
+    "gifts": 9
+   }
+  ],
+  "anthropic": [
+   {
+    "committee_id": "C00930503",
+    "name": "Public First",
+    "type": "Super PAC (Independent Expenditure-Only)",
+    "party": "Unknown / nonpartisan",
+    "total": 3154900.0,
+    "gifts": 6
+   },
+   {
+    "committee_id": "C00871368",
+    "name": "Project 218",
+    "type": "Super PAC (Independent Expenditure-Only)",
+    "party": "Unknown / nonpartisan",
+    "total": 935307.0,
+    "gifts": 5
+   },
+   {
+    "committee_id": "C00928069",
+    "name": "Dream Nyc",
+    "type": "Super PAC (Independent Expenditure-Only)",
+    "party": "Unknown / nonpartisan",
+    "total": 790000.0,
+    "gifts": 6
+   },
+   {
+    "committee_id": "C00027466",
+    "name": "Nrsc",
+    "type": "Party - Qualified",
+    "party": "REPUBLICAN PARTY",
+    "total": 680415.55,
+    "gifts": 36
+   },
+   {
+    "committee_id": "C00897918",
+    "name": "One Team Senate Majority",
+    "type": "PAC - Nonqualified",
+    "party": "Unknown / nonpartisan",
+    "total": 487392.55,
+    "gifts": 26
+   },
+   {
+    "committee_id": "C00946111",
+    "name": "Anthropic Pbc Political Action Committee",
+    "type": "PAC - Nonqualified",
+    "party": "Unknown / nonpartisan",
+    "total": 390689.75,
+    "gifts": 483
+   },
+   {
+    "committee_id": "C00042366",
+    "name": "Dscc",
+    "type": "Party - Qualified",
+    "party": "DEMOCRATIC PARTY",
+    "total": 366400.0,
+    "gifts": 24
+   },
+   {
+    "committee_id": "C00923706",
+    "name": "Alex Bores For Ny",
+    "type": "House",
+    "party": "DEMOCRATIC PARTY",
+    "total": 263000.0,
+    "gifts": 80
+   },
+   {
+    "committee_id": "C00571703",
+    "name": "Slf Pac",
+    "type": "Super PAC (Independent Expenditure-Only)",
+    "party": "Unknown / nonpartisan",
+    "total": 250000.0,
+    "gifts": 1
+   },
+   {
+    "committee_id": "C00750919",
+    "name": "Ossoff Victory Fund",
+    "type": "PAC - Nonqualified",
+    "party": "Unknown / nonpartisan",
+    "total": 212999.0,
+    "gifts": 18
+   },
+   {
+    "committee_id": "C00075820",
+    "name": "Nrcc",
+    "type": "Party - Qualified",
+    "party": "REPUBLICAN PARTY",
+    "total": 207363.22,
+    "gifts": 23
+   },
+   {
+    "committee_id": "C00909283",
+    "name": "Scott Wiener For Congress",
+    "type": "House",
+    "party": "DEMOCRATIC PARTY",
+    "total": 203799.0,
+    "gifts": 67
+   },
+   {
+    "committee_id": "C00896670",
+    "name": "Manny Rutinel For Congress",
+    "type": "House",
+    "party": "DEMOCRATIC PARTY",
+    "total": 195362.82,
+    "gifts": 69
+   },
+   {
+    "committee_id": "C00000935",
+    "name": "Dccc",
+    "type": "Party - Qualified",
+    "party": "DEMOCRATIC PARTY",
+    "total": 174100.0,
+    "gifts": 9
+   },
+   {
+    "committee_id": "C00928390",
+    "name": "Defending Our Values Pac",
+    "type": "Super PAC (Independent Expenditure-Only)",
+    "party": "Unknown / nonpartisan",
+    "total": 105000.0,
+    "gifts": 2
+   },
+   {
+    "committee_id": "C00041269",
+    "name": "Georgia Federal Elections Committee",
+    "type": "Party - Qualified",
+    "party": "DEMOCRATIC PARTY",
+    "total": 103499.0,
+    "gifts": 11
+   },
+   {
+    "committee_id": "C00673715",
+    "name": "Thune Victory Committee",
+    "type": "PAC - Nonqualified",
+    "party": "Unknown / nonpartisan",
+    "total": 100000.0,
+    "gifts": 2
+   },
+   {
+    "committee_id": "C00832949",
+    "name": "Pete Ricketts Victory Fund",
+    "type": "PAC - Nonqualified",
+    "party": "Unknown / nonpartisan",
+    "total": 100000.0,
+    "gifts": 10
+   },
+   {
+    "committee_id": "C00928374",
+    "name": "Jobs And Democracy Pac",
+    "type": "Super PAC (Independent Expenditure-Only)",
+    "party": "Unknown / nonpartisan",
+    "total": 100000.0,
+    "gifts": 1
+   },
+   {
+    "committee_id": "C00438713",
+    "name": "Friends Of Mark Warner",
+    "type": "Senate",
+    "party": "DEMOCRATIC PARTY",
+    "total": 94500.0,
+    "gifts": 26
+   }
+  ]
+ }
+}

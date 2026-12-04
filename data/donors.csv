@@ -1,0 +1,489 @@
+company,donor,total,gifts,distinct_recipients,top_recipient,top_recipient_total,employers_listed,cycles
+openai,Greg Brockman,25000000.00,2,2,Maga Inc.,12500000.00,OPENAI,"2026:$25,000,000.00"
+openai,Sam Altman,691178.43,83,64,Dnc Services Corp / Democratic National Committee,351300.00,OPENAI,"2022:$337,400.00; 2024:$315,478.43; 2026:$38,300.00"
+openai,Juan Felipe Cerón Uribe,435000.00,11,6,Dream Nyc,200000.00,OPENAI,"2026:$435,000.00"
+openai,Todor Markov,122800.00,14,9,Harris Victory Fund,44600.00,"OPENAI; OPENAI, LP","2022:$12,800.00; 2024:$92,500.00; 2026:$17,500.00"
+openai,Leo Gao,121500.00,31,24,Cramer For Senate,14000.00,OPENAI; OPENAI GROUP PBC,"2026:$121,500.00"
+openai,David Farhi,100000.00,1,1,Smp,100000.00,OPENAI,"2026:$100,000.00"
+openai,Dillon Bowen,86000.00,21,14,Guardrails Alliance,20000.00,OPENAI,"2026:$86,000.00"
+openai,Jason Wolfe,85000.00,29,25,Scott Wiener For Congress,7000.00,OPENAI,"2024:$1,000.00; 2026:$84,000.00"
+openai,Miles Brundage,72700.00,17,13,Dnc Services Corp / Democratic National Committee,41300.00,OPENAI,"2022:$12,700.00; 2024:$56,500.00; 2026:$3,500.00"
+openai,Anna Makanju,72590.68,52,27,Christina Bohannan For Congress,6227.27,OPENAI; OPENAI FOUNDATION; OPENAI GROUP PBC,"2022:$2,835.00; 2024:$4,012.50; 2026:$65,743.18"
+openai,Jason Kwon,72409.09,21,14,Winred,10209.09,OPENAI,"2024:$41,409.09; 2026:$31,000.00"
+openai,Ramanathan Guha,39300.00,8,4,Liccardo Victory Fund,12000.00,OPENAI,"2024:$3,300.00; 2026:$36,000.00"
+openai,Julie Steele,37000.00,14,6,Americans For Responsible Innovation Ltd. Political Action Committee (Ari Pac),10000.00,OPENAI,"2026:$37,000.00"
+openai,Christopher Lehane,36930.00,18,13,People For Ben,5000.00,OPENAI,"2024:$9,900.00; 2026:$27,030.00"
+openai,Gabriel Wu,33600.00,13,8,Build The Barn Pac,7000.00,OPENAI,"2026:$33,600.00"
+openai,Chan Park,27750.00,17,13,People For Ben,3500.00,OPENAI,"2026:$27,750.00"
+openai,David Robinson,26300.00,10,9,Alex Bores For Ny,7000.00,OPENAI; OPENAI INC,"2024:$3,300.00; 2026:$23,000.00"
+openai,Olivia Watkins,24500.00,8,4,Scott Wiener For Congress,7000.00,OPENAI,"2026:$24,500.00"
+openai,Justin Oswald,20550.00,37,32,New Democrat Coalition Action Fund,2000.00,"OPENAI; OPENAI LLC; OPENAI, INC.; OPENAI OPCO LLC; OPENAI INC","2026:$20,550.00"
+openai,Francis Song,20500.00,5,3,Ossoff Victory Fund,10000.00,OPENAI,"2026:$20,500.00"
+openai,Charles Porch,20000.00,3,3,Talarico Victory Fund,10000.00,OPENAI,"2026:$20,000.00"
+openai,Adrien Ecoffet,18500.00,6,4,Scott Wiener For Congress,7000.00,OPENAI,"2026:$18,500.00"
+openai,Girish Sastry,18300.00,13,9,Carrick Flynn For Oregon,5800.00,OPENAI,"2022:$12,500.00; 2024:$5,800.00"
+openai,Cullen O'Keefe,16585.62,16,5,Carrick Flynn For Oregon,5859.48,"OPENAI LP; OPENAI, LP","2022:$7,859.48; 2024:$7,326.14; 2026:$1,400.00"
+openai,Evgenia Nitishinskaya,14000.00,4,2,Scott Wiener For Congress,7000.00,OPENAI,"2026:$14,000.00"
+openai,Gilman Tolle,13923.08,12,10,Scott Wiener For Congress,7000.00,OPENAI,"2026:$13,923.08"
+openai,Dave Cummings,13300.00,12,12,Committee To Elect Jared Golden,1500.00,"OPENAI; OPENAI L.P.; OPENAI, LP","2024:$300.00; 2026:$13,000.00"
+openai,Miki Habryn,13200.00,3,2,Fight For The People Pac,6600.00,OPENAI,"2024:$13,200.00"
+openai,Debbie Mesloh,12450.00,12,12,Fight For The People Pac,3300.00,OPENAI,"2024:$7,950.00; 2026:$4,500.00"
+openai,Johanna Shelton,10840.00,25,13,Jon Ossoff For Senate,2000.00,OPENAI,"2026:$10,840.00"
+openai,Phillip Guo,10500.00,3,2,Alex Bores For Ny,7000.00,OPENAI,"2026:$10,500.00"
+openai,Chris Hallacy,10300.00,4,1,Scott Wiener For Congress,10300.00,OPENAI,"2026:$10,300.00"
+openai,Michael Schade,10000.00,3,2,Fight For The People Pac,5000.00,OPENAI,"2024:$10,000.00"
+openai,Jan Leike,9900.00,2,1,Fight For The People Pac,9900.00,OPENAI,"2024:$9,900.00"
+openai,Peter Ragone,9000.00,4,4,People For Ben,3500.00,OPENAI,"2026:$9,000.00"
+openai,William Douglas,8962.50,8,5,Manny Rutinel For Congress,7000.00,OPENAI,"2024:$1,962.50; 2026:$7,000.00"
+openai,Joshua Davis,8750.00,5,4,Cooper For North Carolina,3500.00,OPENAI OPCO LLC,"2026:$8,750.00"
+openai,Scott Gray,8602.04,7,4,Fight For The People Pac,6600.00,OPENAI,"2022:$1,000.00; 2024:$7,602.04"
+openai,Ann Oleary,8500.00,4,4,Massachusetts Democratic State Committee - Fed Fund,2500.00,OPENAI,"2026:$8,500.00"
+openai,Joshua Clymer,8500.00,2,2,Guardrails Alliance,5000.00,OPENAI,"2026:$8,500.00"
+openai,Olaoluwa Okelola,8300.00,4,1,Scott Wiener For Congress,8300.00,OPENAI,"2026:$8,300.00"
+openai,Marisa Moret,7500.00,4,4,People For Ben,2500.00,OPENAI,"2024:$1,000.00; 2026:$6,500.00"
+openai,Ari Weinstein,7500.00,6,4,Build The Barn Pac,3500.00,OPENAI,"2026:$7,500.00"
+openai,Donald Fowler,7004.00,7,7,New Democrat Coalition Action Fund,1002.00,OPENAI,"2026:$7,004.00"
+openai,Rami Alrfou,7000.00,2,1,Ro For Congress Inc,7000.00,OPENAI,"2026:$7,000.00"
+openai,Bradford Lightcap,7000.00,2,2,Lahood For Congress,3500.00,OPENAI LP,"2026:$7,000.00"
+openai,Michael Trinh,7000.00,2,2,Cooper For North Carolina,3500.00,OPENAI,"2026:$7,000.00"
+openai,Wayne Chang,6800.00,2,1,Josh Harder For Congress,6800.00,OPENAI,"2024:$3,300.00; 2026:$3,500.00"
+openai,Ryan Beiermeister,6050.00,20,4,Fight For The People Pac,2600.00,OPENAI,"2024:$5,050.00; 2026:$1,000.00"
+openai,Shivakumar Venkataraman,6000.00,4,3,Dnc Services Corp / Democratic National Committee,2000.00,OPENAI,"2024:$6,000.00"
+openai,Katrina Mulligan,5578.00,17,5,Talarico For Texas,2500.00,OPENAI,"2024:$328.00; 2026:$5,250.00"
+openai,Benjamin Chess,5200.00,33,3,Warnock For Georgia,3250.00,OPENAI,"2022:$4,450.00; 2024:$750.00"
+openai,Madeleine Thompson,5000.00,1,1,Guarding Against Pandemics Pac,5000.00,"OPENAI, LP","2022:$5,000.00"
+openai,Ben Gelb,5000.00,1,1,Dnc Services Corp / Democratic National Committee,5000.00,OPENAI,"2024:$5,000.00"
+openai,Valerie Qi,4550.00,5,3,Fight For The People Pac,2550.00,OPENAI,"2024:$4,550.00"
+openai,Arun Vijayvergiya,4100.00,18,4,Vote Save America,2000.00,OPENAI,"2024:$3,837.50; 2026:$262.50"
+openai,Samuel Wolrich,3900.00,3,3,Fight For The People Pac,3300.00,OPENAI,"2024:$3,900.00"
+openai,Stephen Bonovich,3500.00,2,1,Ro For Congress Inc,3500.00,OPENAI,"2024:$1,000.00; 2026:$2,500.00"
+openai,James Sherwood,3500.00,3,1,Crosswell For Congress,3500.00,OPENAI,"2026:$3,500.00"
+openai,Andrew Johnson,3500.00,1,1,Friends Of Sherrod Brown,3500.00,OPENAI,"2026:$3,500.00"
+openai,Tomas Korbak,3500.00,1,1,Alex Bores For Ny,3500.00,OPENAI,"2026:$3,500.00"
+openai,Kevin Liu,3500.00,1,1,Alex Bores For Ny,3500.00,OPENAI,"2026:$3,500.00"
+openai,Chad Whipkey,3300.00,2,1,Fight For The People Pac,3300.00,OPENAI,"2024:$3,300.00"
+openai,Soren Lassen,3000.00,1,1,Fight For The People Pac,3000.00,OPENAI,"2024:$3,000.00"
+openai,Jason Ai,3000.00,3,2,Fight For The People Pac,2000.00,OPENAI,"2024:$3,000.00"
+openai,Haidee Schwartz,3000.00,4,2,Fight For The People Pac,1500.00,OPENAI,"2024:$3,000.00"
+openai,Matthew Gentzel,2900.00,1,1,Carrick Flynn For Oregon,2900.00,OPENAI,"2022:$2,900.00"
+openai,Eric Mitchell,2750.00,11,1,Fight For The People Pac,2750.00,OPENAI,"2024:$2,750.00"
+openai,Gretchen Krueger,2650.00,2,1,Carrick Flynn For Oregon,2650.00,OPENAI,"2022:$2,650.00"
+openai,Daniel Gillespie,2630.00,14,3,Harris Victory Fund,1215.00,OPENAI; OPENAI OPCO,"2024:$2,330.00; 2026:$300.00"
+openai,Karl Cobbe,2510.00,2,2,Fight For The People Pac,2500.00,OPENAI,"2024:$2,510.00"
+openai,Meghan Dorn,2033.06,4,2,Winred,1016.53,OPENAI,"2026:$2,033.06"
+openai,Troy Luhman,2000.00,2,2,Winred,1000.00,OPENAI LP,"2024:$2,000.00"
+openai,Eric Sigler,2000.00,2,1,Fight For The People Pac,2000.00,OPENAI,"2024:$2,000.00"
+openai,Ziad Reslan,2000.00,1,1,Cait For New York,2000.00,OPENAI,"2026:$2,000.00"
+openai,James Dyett,1500.00,2,2,Fight For The People Pac,750.00,OPENAI,"2024:$1,500.00"
+openai,Bob Rotsted,1500.00,3,3,Elissa Slotkin For Michigan,500.00,OPENAI,"2024:$1,000.00; 2026:$500.00"
+openai,Jonathan Reiber,1500.00,3,3,Elissa Slotkin For Michigan,500.00,OPENAI,"2024:$1,000.00; 2026:$500.00"
+openai,Tom Rubin,1464.96,5,3,Dr. Annie Andrews For Senate,1000.00,OPENAI,"2024:$464.96; 2026:$1,000.00"
+openai,Julia Merz,1447.00,49,3,Fight For The People Pac,750.00,OPENAI,"2024:$1,442.00; 2026:$5.00"
+openai,Jonathan Blackman,1250.00,2,2,Fight For The People Pac,1000.00,OPENAI,"2024:$1,000.00; 2026:$250.00"
+openai,Benjamin Schwartz,1200.00,4,4,Winred,500.00,OPENAI,"2024:$200.00; 2026:$1,000.00"
+openai,Troy Peterson,1032.46,10,3,Etchison For Congress,500.00,OPENAI,"2024:$1,032.46"
+openai,Simon Zou,1000.00,1,1,Carrick Flynn For Oregon,1000.00,OPENAI,"2022:$1,000.00"
+openai,Nora Puckett,1000.00,4,2,Fight For The People Pac,500.00,OPENAI,"2024:$1,000.00"
+openai,Matthew Horn,1000.00,1,1,Fight For The People Pac,1000.00,OPENAI,"2024:$1,000.00"
+openai,Christopher D Leary,1000.00,1,1,Fight For The People Pac,1000.00,OPENAI,"2024:$1,000.00"
+openai,Eric Kramer,1000.00,1,1,Fight For The People Pac,1000.00,OPENAI,"2024:$1,000.00"
+openai,Elizabeth Bourgeois,1000.00,2,2,Fight For The People Pac,500.00,OPENAI,"2024:$1,000.00"
+openai,Joel Parish,1000.00,1,1,Fight For The People Pac,1000.00,OPENAI,"2024:$1,000.00"
+openai,Christopher Leary,1000.00,1,1,Fight For The People Pac,1000.00,OPENAI,"2024:$1,000.00"
+openai,Matthew Wyndowe,1000.00,1,1,Liccardo For Congress,1000.00,OPENAI,"2024:$1,000.00"
+openai,David Willner,1000.00,1,1,Scott Wiener For Congress,1000.00,OPENAI,"2026:$1,000.00"
+openai,Josh Lawson,1000.00,2,2,Cooper For North Carolina,500.00,OPENAI,"2026:$1,000.00"
+openai,Haider Sabri,1000.00,1,1,Abdul For Michigan Victory Fund,1000.00,OPENAI,"2026:$1,000.00"
+openai,Gabriel Dobbs,990.00,4,4,Arizona Democratic Party,250.00,OPENAI,2024:$740.00; 2026:$250.00
+openai,Bowen Baker,900.00,2,2,Fight For The People Pac,450.00,OPENAI,2024:$900.00
+openai,Kathleen Waters,859.38,3,3,Alsobrooks For Senate,300.00,OPENAI,2024:$600.00; 2026:$259.38
+openai,Mary Debree,800.00,2,1,Kinney For Dc,800.00,OPENAI,2026:$800.00
+openai,Gabrielle Tarini,800.00,2,2,Talarico For Texas,500.00,OPENAI,2026:$800.00
+openai,Kiel Howe,775.00,3,2,Fight For The People Pac,750.00,OPENAI,2024:$775.00
+openai,Michael Heaton,750.00,2,2,Scott Wiener For Congress,500.00,OPENAI,2024:$250.00; 2026:$500.00
+openai,Paul Ellwood,650.00,9,1,Scott Wiener For Congress,650.00,OPENAI,2026:$650.00
+openai,Isaac Wolkerstorfer,645.00,7,2,Fight For The People Pac,575.00,OPENAI,2024:$645.00
+openai,Nathan Bronson,600.00,2,1,Fight For The People Pac,600.00,OPENAI,2024:$600.00
+openai,Alex Renzin,600.00,2,2,Fight For The People Pac,300.00,OPENAI,2024:$600.00
+openai,Alex Nawar,583.06,31,2,Harris Victory Fund,296.53,OPENAI,2024:$583.06
+openai,Charlie Jatt,550.00,4,2,Harris Victory Fund,350.00,OPENAI,2024:$550.00
+openai,Robert Mcgrew,521.15,1,1,"Hurd For America, Inc.",521.15,OPENAI LP,2024:$521.15
+openai,Thiago Hirai,512.50,3,3,Fight For The People Pac,250.00,OPENAI,2024:$512.50
+openai,Alexandra Baker,510.00,2,2,Maggie For Congress,500.00,OPENAI,2024:$500.00; 2026:$10.00
+openai,Afroz Mohiuddin,501.00,1,1,Friends Of Junaid,501.00,"OPENAI, INC.",2026:$501.00
+openai,Michael Celentano,500.00,1,1,Dnc Services Corp / Democratic National Committee,500.00,OPENAI,2024:$500.00
+openai,Malia Andrus,500.00,1,1,Fight For The People Pac,500.00,OPENAI,2024:$500.00
+openai,Colin Reid,500.00,2,2,Fight For The People Pac,250.00,OPENAI,2024:$500.00
+openai,Edwin Arbus,500.00,2,2,Fight For The People Pac,250.00,OPENAI,2024:$500.00
+openai,Alexei Karpenko,500.00,1,1,Courageous Leaders,500.00,OPENAI,2024:$500.00
+openai,Jason Pruet,500.00,1,1,Dccc,500.00,OPENAI,2026:$500.00
+openai,Skye Scofield,500.00,1,1,Swing Left,500.00,OPENAI,2026:$500.00
+openai,Bryce Coughlin,500.00,1,1,Planned Parenthood Advocacy Project Los Angeles County Action Fund,500.00,OPENAI,2026:$500.00
+openai,James Brim,500.00,6,1,Leaders We Deserve,500.00,OPENAI,2026:$500.00
+openai,Jamie Radice,500.00,1,1,Abdul For U.S. Senate,500.00,OPENAI,2026:$500.00
+openai,David Dohan,500.00,1,1,Scott Wiener For Congress,500.00,OPENAI,2026:$500.00
+openai,Richard Johnson,500.00,2,1,Backemeyer For Nebraska,500.00,OPENAI,2026:$500.00
+openai,Anusha Balakrishnan,500.00,1,1,Ethan Agarwal For Congress,500.00,OPENAI,2026:$500.00
+openai,Hassan Farooq,500.00,1,1,Abdul For Michigan Victory Fund,500.00,OPENAI,2026:$500.00
+openai,Owen Campbellmoore,405.00,5,3,Harris Victory Fund,300.00,OPENAI,2024:$400.00; 2026:$5.00
+openai,Maximilian Burkhardt,400.00,4,2,Fight For The People Pac,300.00,OPENAI,2024:$400.00
+openai,Carolyn Lorenzo,370.00,6,2,Fight For The People Pac,350.00,OPENAI,2024:$370.00
+openai,Lindsay Kulkin,330.00,1,1,Alex Bores For Ny,330.00,OPENAI,2026:$330.00
+openai,Anna Adeola Makanju,325.00,3,2,Tom Perriello For Congress,250.00,OPENAI,2026:$325.00
+openai,Thomas Stasi,300.00,1,1,Zach Dembo For Congress,300.00,OPENAI,2026:$300.00
+openai,Rebecca Distler,300.00,1,1,Friends Of Nina Schwalbe,300.00,OPENAI,2026:$300.00
+openai,Shu-Chien Hsu,294.00,4,1,Fight For The People Pac,294.00,OPENAI,2024:$294.00
+openai,Kristina Buongiorno,289.00,2,1,Fight For The People Pac,289.00,OPENAI,2024:$289.00
+openai,John Hood,277.78,1,1,Eric Sorensen For Illinois,277.78,OPENAI LP,2024:$277.78
+openai,Ramon Macias,275.00,2,2,Beth Andres-Beck For Democracy,250.00,OPENAI,2026:$275.00
+openai,Drew Dennison,250.00,1,1,Amy Vilela For Congress,250.00,OPENAI,2022:$250.00
+openai,Ibrahim Okyuycu,250.00,1,1,Friends Of Simitian,250.00,OPENAI,2024:$250.00
+openai,Justin T Oswald,250.00,1,1,Aspire Pac,250.00,OPENAI,2024:$250.00
+openai,Eduardo Escardo,250.00,1,1,Fight For The People Pac,250.00,OPENAI,2024:$250.00
+openai,Allison August,250.00,1,1,Fight For The People Pac,250.00,OPENAI,2024:$250.00
+openai,Logan Kilpatrick,250.00,1,1,Fight For The People Pac,250.00,OPENAI,2024:$250.00
+openai,Matilde Zazueta,250.00,1,1,Massachusetts Democratic State Committee - Fed Fund,250.00,OPENAI,2026:$250.00
+openai,Alex Zbrozek,250.00,1,1,Jon Ossoff For Senate,250.00,OPENAI,2026:$250.00
+openai,Lane Dilg,250.00,1,1,Maggie For Congress,250.00,OPENAI,2026:$250.00
+openai,Caroline Zier,250.00,1,1,Brink For Congress,250.00,OPENAI,2026:$250.00
+openai,Stephen Wang,250.00,1,1,Angie For Florida,250.00,OPENAI,2026:$250.00
+openai,Orion Foeller,250.00,1,1,Talarico For Texas,250.00,OPENAI,2026:$250.00
+openai,Guangshuo Zang,250.00,1,1,Talarico For Texas,250.00,OPENAI,2026:$250.00
+openai,Aaron Folsom,250.00,1,1,Sam For Montana,250.00,OPENAI,2026:$250.00
+openai,Andrew Top,232.50,3,2,Fight For The People Pac,225.00,OPENAI,2024:$232.50
+openai,Nathan Munger,228.00,7,3,Fight For The People Pac,100.00,OPENAI,2024:$218.00; 2026:$10.00
+openai,Callie Riggins,225.00,9,2,Harris Victory Fund,125.00,OPENAI,2024:$225.00
+openai,Rachel Brown,220.00,2,2,Reed Showalter For Congress,200.00,OPENAI,2026:$220.00
+openai,Edward Frazer,220.00,1,1,Abdul For Michigan Victory Fund,220.00,OPENAI,2026:$220.00
+openai,Ryan Cheu,212.00,20,3,Fight For The People Pac,100.00,OPENAI,2024:$212.00
+openai,Emy Parparita,200.00,2,1,Warnock For Georgia,200.00,OPENAI,2022:$200.00
+openai,Joseph Killian,175.97,6,2,Fight For The People Pac,147.97,OPENAI,2024:$175.97
+openai,Marilyn Corson,175.00,4,1,Fight For The People Pac,175.00,OPENAI,2024:$175.00
+openai,William Tyler,170.20,16,3,Fetterman For Pa,90.00,OPENAI,2022:$166.20; 2024:$4.00
+openai,Madelaine Boyd,150.00,6,1,Vote Save America,150.00,OPENAI,2026:$150.00
+openai,Tomasz Bak,120.00,3,2,Dnc Services Corp / Democratic National Committee,100.00,OPENAI,2024:$10.00; 2026:$110.00
+openai,Casey Meehan,102.00,3,3,Fight For The People Pac,50.00,OPENAI,2024:$100.00; 2026:$2.00
+openai,Erin Kavanaugh,100.00,1,1,Sf Solidarity Pac,100.00,OPENAI,2026:$100.00
+openai,Morgan Grafstein,84.00,12,2,Fight For The People Pac,75.00,OPENAI,2024:$84.00
+openai,Glenn Durfee,75.00,1,1,Actblue,75.00,OPENAI,2026:$75.00
+openai,Sondra Batbold,60.00,4,1,Talarico For Texas,60.00,OPENAI,2026:$60.00
+openai,Parth Nobel,50.10,2,1,Actblue,50.10,OPENAI,2026:$50.10
+openai,Alex Knittel,50.00,1,1,Actblue,50.00,OPENAI,2024:$50.00
+openai,Adam Michalski,47.00,1,1,Winred,47.00,OPENAI,2026:$47.00
+openai,Daniel Steigman,40.00,1,1,Sf Solidarity Pac,40.00,OPENAI,2026:$40.00
+openai,Scott Huhn,30.00,2,2,Fight For The People Pac,25.00,OPENAI,2024:$30.00
+openai,Scott Richardson,30.00,1,1,Kshama For Congress,30.00,OPENAI,2026:$30.00
+openai,Victoria Lampton,29.25,26,1,Actblue,29.25,OPENAI,2024:$7.20; 2026:$22.05
+openai,Mark Brown,25.00,1,1,Winred,25.00,OPENAIRWARE,2024:$25.00
+openai,Di Zhao,25.00,1,1,Winred,25.00,OPENAI,2026:$25.00
+openai,Petrus Joubert,24.00,3,1,Winred,24.00,OPENAI,2026:$24.00
+openai,Lys Arya,20.00,1,1,Actblue,20.00,OPENAI,2024:$20.00
+openai,Chang Sun,20.00,2,1,Sf Solidarity Pac,20.00,OPENAI,2026:$20.00
+openai,Brian Chalif,19.00,7,1,Actblue,19.00,OPENAI,2024:$19.00
+openai,Arielle Mokhtarzadeh,18.00,1,1,American Israel Public Affairs Committee Political Action Committee,18.00,OPENAI,2024:$18.00
+openai,Robert Morgan,15.00,3,1,Actblue,15.00,OPENAI,2024:$15.00
+openai,Dante' Robinson,10.00,1,1,Actblue,10.00,OPENAI,2022:$10.00
+openai,Alexis Sturdy,10.00,1,1,Actblue,10.00,OPENAI,2026:$10.00
+openai,Justyn Harriman,10.00,1,1,Actblue,10.00,OPENAI,2026:$10.00
+openai,Thomas M Jensen,10.00,1,1,Actblue,10.00,OPENAI,2026:$10.00
+openai,Anthony J Jacob,10.00,1,1,Actblue,10.00,OPENAI,2026:$10.00
+openai,Sam Truslow,10.00,1,1,Actblue,10.00,OPENAI,2026:$10.00
+openai,Riley Madden,7.32,7,1,Actblue,7.32,OPENAI,2024:$7.32
+openai,Krithika Muthukumar,5.05,1,1,Actblue,5.05,OPENAI,2024:$5.05
+openai,Bianca Martin,5.00,1,1,Actblue,5.00,OPENAI,2022:$5.00
+openai,Ricardo Robinson,5.00,1,1,Actblue,5.00,OPENAI,2022:$5.00
+openai,Jacqueline Shannon,5.00,2,1,Actblue,5.00,OPENAI,2024:$5.00
+openai,James Crooks,5.00,1,1,Actblue,5.00,"OPENAI OPCO, LLC",2024:$5.00
+openai,Jeff Harris,5.00,1,1,Actblue,5.00,OPENAI,2024:$5.00
+openai,Sasdf Sdfs,5.00,1,1,Winred,5.00,OPENAI,2024:$5.00
+openai,Todor Mihaylov,5.00,1,1,Winred,5.00,OPENAI,2024:$5.00
+openai,Stephanie Forster,5.00,1,1,Actblue,5.00,OPENAI,2026:$5.00
+openai,Ken Claassen,5.00,1,1,Actblue,5.00,OPENAI,2026:$5.00
+openai,John Nastos,5.00,1,1,Actblue,5.00,OPENAI,2026:$5.00
+openai,B Ozer,5.00,1,1,Actblue,5.00,OPENAI,2026:$5.00
+openai,Bill Stavroulakis,4.00,1,1,Actblue,4.00,OPENAI,2024:$4.00
+openai,Ruchika Hodel,4.00,1,1,Actblue,4.00,OPENAI,2026:$4.00
+openai,Julius Hochmuth,3.00,1,1,Actblue,3.00,OPENAI,2024:$3.00
+openai,Nick Gray,3.00,1,1,Actblue,3.00,OPENAI,2026:$3.00
+openai,Yushi Wang,3.00,1,1,Actblue,3.00,OPENAI,2026:$3.00
+openai,Tomer Kaftan,2.50,1,1,Actblue,2.50,OPENAI,2022:$2.50
+openai,Michelle Kim,2.50,1,1,Actblue,2.50,OPENAI,2024:$2.50
+openai,Jake Mcneil,2.00,1,1,Actblue,2.00,OPENAI,2024:$2.00
+openai,Amanda Anderson,2.00,1,1,Actblue,2.00,OPENAI,2024:$2.00
+openai,Jeremiah Currier,1.00,1,1,Actblue,1.00,OPENAI,2024:$1.00
+openai,Joshua Achiam,1.00,1,1,Winred,1.00,OPENAI,2024:$1.00
+anthropic,Peter Lofgren,2289346.00,213,153,Public First,999900.00,ANTHROPIC; ANTHROPIC PBC,"2024:$5,000.00; 2026:$2,284,346.00"
+anthropic,Daniel Ziegler,1735100.00,180,118,Dream Nyc,790000.00,"ANTHROPIC PBC; ANTHROPIC; ANTHROPIC, MACHINE LEARNING; ANTHROPIC, PBC","2024:$1,500.00; 2026:$1,733,600.00"
+anthropic,Dario Amodei,1000000.00,1,1,Public First,1000000.00,ANTHROPIC PBC,"2026:$1,000,000.00"
+anthropic,Todor Markov,866796.00,189,147,Dscc,45300.00,"ANTHROPIC; ANTHROPIC PBC; ANTHROPIC, PBC; ANTHROPICAI","2026:$866,796.00"
+anthropic,Steven Bills,865300.00,198,138,Dscc,44800.00,"ANTHROPIC; ANTHROPIC PBC; ANTHROPIC, PBC; ANTHROPIC, PBC.","2026:$865,300.00"
+anthropic,Matt Bell,855157.20,33,23,Project 218,760307.00,ANTHROPIC,"2024:$10,827.87; 2026:$844,329.33"
+anthropic,Jan Leike,803100.00,53,40,Public First,400000.00,ANTHROPIC; ANTHROPIC PBC,"2026:$803,100.00"
+anthropic,Jacob Ehrlich,778169.41,62,42,Nrsc,146363.63,ANTHROPIC,"2026:$778,169.41"
+anthropic,Shauna Kravec,502996.00,8,3,Public First,500000.00,ANTHROPIC; ANTHROPIC PBC,"2026:$502,996.00"
+anthropic,Rishi Gupta,477500.00,66,53,One Team Senate Majority,71500.00,ANTHROPIC; ANTHROPIC PBC,"2026:$477,500.00"
+anthropic,Tao Lin,455087.12,107,64,Dscc,44300.00,"ANTHROPIC; ANTHROPIC PBC; ANTHROPIC, PBC","2026:$455,087.12"
+anthropic,Andrew Callahan,434800.00,66,54,Dccc,44300.00,"ANTHROPIC PBC; ANTHROPIC, PBC; ANTHROPIC","2026:$434,800.00"
+anthropic,Carson Denison,434295.86,59,43,One Team Senate Majority,70247.93,ANTHROPIC,"2026:$434,295.86"
+anthropic,Nicholas Joseph,345796.00,34,18,Public First,250000.00,"ANTHROPIC; ANTHROPIC PBC; ANTHROPIC, PBC","2022:$5,800.00; 2026:$339,996.00"
+anthropic,Evan Hubinger,335788.00,73,52,Matsui Victory Fund,17500.00,"ANTHROPIC; ANTHROPIC PBC; ANTHROPIC, PBC","2026:$335,788.00"
+anthropic,William Saunders,316500.00,61,43,Dscc,56000.00,"ANTHROPIC; ANTHROPIC PBC; ANTHROPIC, PBC","2026:$316,500.00"
+anthropic,Scott Johnston,313300.00,60,49,Sullivan Victory,17000.00,ANTHROPIC,"2022:$5,800.00; 2026:$307,500.00"
+anthropic,Raphael Lee,281388.89,36,32,Project 218,150000.00,"ANTHROPIC; ANTHROPIC PBC; ANTHROPIC, PBC","2026:$281,388.89"
+anthropic,Thomas Brown,274150.00,9,9,Slf Pac,250000.00,ANTHROPIC; ANTHROPIC PBC,"2022:$3,150.00; 2026:$271,000.00"
+anthropic,Ross Nordby,231540.00,46,37,Van Hollen Victory Fund,12000.00,ANTHROPIC PBC; ANTHROPIC,"2026:$231,540.00"
+anthropic,Timothy Maxwell,230413.56,61,36,Dscc,44300.00,"ANTHROPIC; ANTHROPIC, PBC","2024:$10,371.91; 2026:$220,041.65"
+anthropic,Brian Chen,228866.68,56,44,Guthrie Victory Fund,12500.00,ANTHROPIC; ANTHROPIC PBC,"2024:$825.00; 2026:$228,041.68"
+anthropic,Adly Templeton,219296.00,51,31,Dccc,44300.00,"ANTHROPIC; ANTHROPIC, PBC; ANTHROPIC PBC","2026:$219,296.00"
+anthropic,Madeleine Thompson,207500.00,37,33,One Team Senate Majority,20500.00,"ANTHROPIC; ANTHROPIC PBC; ANTHROPIC, PBC","2026:$207,500.00"
+anthropic,Sylvia Hurlimann,196600.00,35,26,One Team Senate Majority,20500.00,"ANTHROPIC PBC; ANTHROPIC; ANTHROPIC, PBC","2026:$196,600.00"
+anthropic,Adam Jermyn,185000.00,40,36,One Team Senate Majority,20500.00,ANTHROPIC; ANTHROPIC PBC,"2024:$3,000.00; 2026:$182,000.00"
+anthropic,Elizabeth Edwards-Appell,182926.44,34,28,Ted Budd Majority Committee 2028,13500.00,"ANTHROPIC; ANTHROPIC, PBC","2026:$182,926.44"
+anthropic,Trenton Bricken,165300.00,31,19,Nrsc,44300.00,ANTHROPIC; ANTHROPIC PBC,"2026:$165,300.00"
+anthropic,Andrew Jones,164500.00,21,11,Nrsc,100000.00,ANTHROPIC; ANTHROPIC PBC,"2026:$164,500.00"
+anthropic,Samuel Bowman,157994.00,50,35,Landsman Victory Fund,10000.00,"ANTHROPIC; ANTHROPIC, PBC; ANTHROPIC PBC","2024:$9,000.00; 2026:$148,994.00"
+anthropic,Drake Thomas,152500.00,39,27,Cotton Majority Committee,9000.00,"ANTHROPIC; ANTHROPIC PBC; ANTHROPIC, PBC","2026:$152,500.00"
+anthropic,Michael Lucy,131075.00,26,23,One Team Senate Majority,20500.00,"ANTHROPIC; ANTHROPIC PBC; ANTHROPIC, PBC","2024:$275.00; 2026:$130,800.00"
+anthropic,Zubair Jandali,112100.00,3,3,Abdul For Michigan Victory Fund,57800.00,ANTHROPIC,"2026:$112,100.00"
+anthropic,Monty Evans,92000.00,17,15,Ashley Moody Victory Fund,12000.00,ANTHROPIC PBC; ANTHROPIC,"2026:$92,000.00"
+anthropic,Jascha Sohl-Dickstein,88496.00,25,15,Fischer Victory Fund,12000.00,"ANTHROPIC; ANTHROPIC, PBC; ANTHROPIC PBC","2026:$88,496.00"
+anthropic,Brendan Collins,74896.00,17,10,Team Mccormick,18200.00,ANTHROPIC,"2026:$74,896.00"
+anthropic,Kyle Fish,71500.00,17,12,Mark Warner Victory Fund,10000.00,ANTHROPIC; ANTHROPIC PBC,"2026:$71,500.00"
+anthropic,Kshitij Sachan,71000.00,18,16,San Francisco Democratic County Central Committee,8500.00,ANTHROPIC; ANTHROPIC PBC,"2026:$71,000.00"
+anthropic,Jacob Goldman-Wetzler,59000.00,13,12,Liccardo Victory Fund,8000.00,ANTHROPIC; ANTHROPIC PBC,"2026:$59,000.00"
+anthropic,David Orr,52500.00,21,21,Anthropic Pbc Political Action Committee,5000.00,ANTHROPIC; ANTHROPIC PBC,"2026:$52,500.00"
+anthropic,Michel Krieger,51996.00,13,8,Caregivers House Victory Fund,20500.00,"ANTHROPIC; ANTHROPIC, PBC","2024:$5,000.00; 2026:$46,996.00"
+anthropic,Neerav Kingsland,50400.00,17,15,Scott Wiener For Congress,7000.00,"ANTHROPIC; ANTHROPIC, PBC","2022:$2,900.00; 2026:$47,500.00"
+anthropic,Syed Mohiuddin,50100.00,5,3,Abdul For Michigan Victory Fund,30000.00,ANTHROPIC,"2026:$50,100.00"
+anthropic,Elizabeth Appell,49500.00,6,4,One Team Senate Majority,29000.00,ANTHROPIC,"2026:$49,500.00"
+anthropic,Nicholas Merrill,43228.62,13,9,Team Cramer,10000.00,ANTHROPIC,"2026:$43,228.62"
+anthropic,Jordan Librande,42249.98,9,7,Scott Fitzgerald Victory Fund,8500.00,ANTHROPIC; ANTHROPIC PBC,"2026:$42,249.98"
+anthropic,Thomas Norell,41500.00,9,7,Hickenlooper Victory Fund,8500.00,"ANTHROPIC; ANTHROPIC, PBC","2026:$41,500.00"
+anthropic,Jeffrey Bleich,40000.00,6,6,Ohio Grassroots Victory Fund,17000.00,ANTHROPIC,"2026:$40,000.00"
+anthropic,Alexander Hydrie,39500.00,10,9,Alex Bores For Ny,7000.00,ANTHROPIC,"2026:$39,500.00"
+anthropic,Jason Clinton,38000.00,10,8,Pete Ricketts Victory Fund,7000.00,ANTHROPIC,"2026:$38,000.00"
+anthropic,Michael Sellitto,32000.00,6,6,One Team Senate Majority,8500.00,ANTHROPIC PBC; ANTHROPIC,"2026:$32,000.00"
+anthropic,Kaitlyn Krieger,29500.00,2,2,Katie Hobbs Victory Fund,19500.00,ANTHROPIC,"2026:$29,500.00"
+anthropic,Andrew Wonnacott,29000.00,8,6,Scott Wiener For Congress,7000.00,ANTHROPIC PBC; ANTHROPIC,"2026:$29,000.00"
+anthropic,Todor Mihaylov,27500.00,10,5,Guthrie For Congress,7000.00,ANTHROPIC; ANTHROPIC PBC,"2026:$27,500.00"
+anthropic,Carol Chen,26000.00,7,4,Manny Rutinel For Congress,7000.00,ANTHROPIC PBC; ANTHROPIC,"2026:$26,000.00"
+anthropic,Thomas Macie,25000.00,1,1,Project 218,25000.00,ANTHROPIC PBC,"2026:$25,000.00"
+anthropic,Rebecca Raible,24000.00,7,4,Scott Wiener For Congress,7000.00,ANTHROPIC,"2026:$24,000.00"
+anthropic,Katherine Earle,22602.00,8,5,Maggie For Congress,8600.00,ANTHROPIC,"2024:$6,600.00; 2026:$16,002.00"
+anthropic,Dylan Shields,22000.00,4,4,One Team Senate Majority,8500.00,ANTHROPIC,"2026:$22,000.00"
+anthropic,Matt Gallivan,21871.78,31,30,Graham For Maine,7000.00,ANTHROPIC; ANTHROPIC PBC,"2026:$21,871.78"
+anthropic,Jacob Austin,21450.00,9,7,Josh Turek For Iowa,3500.00,ANTHROPIC,"2026:$21,450.00"
+anthropic,Tao Roa Lin,17500.00,6,6,American Dream For All Pac,5000.00,ANTHROPIC,"2026:$17,500.00"
+anthropic,Brian Goldman,17500.00,5,3,Manny Rutinel For Congress,7000.00,ANTHROPIC,"2026:$17,500.00"
+anthropic,Robin Larson,16895.30,14,6,Manny Rutinel For Congress,7000.00,ANTHROPIC,"2024:$1,000.00; 2026:$15,895.30"
+anthropic,Eric Boyd,16500.00,2,2,Perriello Victory Fund,10000.00,ANTHROPIC,"2026:$16,500.00"
+anthropic,Andrew Gibiansky,15000.00,2,1,Swing Left,15000.00,ANTHROPIC,"2026:$15,000.00"
+anthropic,Saul Reynolds-Haertle,14496.00,8,3,Capito Victory,8500.00,ANTHROPIC; ANTHROPIC PBC,"2026:$14,496.00"
+anthropic,Daisy Hollman,14000.00,3,1,Mcbride For Delaware Inc.,14000.00,ANTHROPIC,"2026:$14,000.00"
+anthropic,Gavin Weinberg,13000.00,6,6,Manny Rutinel Victory Fund,5000.00,ANTHROPIC,"2026:$13,000.00"
+anthropic,Daniela Amodei,12400.00,4,3,Carrick Flynn For Oregon,5800.00,"ANTHROPIC, PBC; ANTHROPIC","2022:$5,800.00; 2024:$6,600.00"
+anthropic,Nicholas Schiefer,12000.00,3,2,Lisa Blunt Rochester For Senate,7000.00,"ANTHROPIC, PBC; ANTHROPIC","2026:$12,000.00"
+anthropic,Kirkwood Cloud,12000.00,4,3,Anthropic Pbc Political Action Committee,5000.00,ANTHROPIC PBC; ANTHROPIC,"2026:$12,000.00"
+anthropic,Catherine Olsson,11300.00,5,3,Carrick Flynn For Oregon,5800.00,ANTHROPIC,"2022:$5,800.00; 2026:$5,500.00"
+anthropic,Benjamin Wright,11000.00,4,2,Alex Bores For Ny,7000.00,ANTHROPIC,"2026:$11,000.00"
+anthropic,Jared Powell,10246.00,15,10,Anthropic Pbc Political Action Committee,2496.00,ANTHROPIC PBC; ANTHROPIC,"2026:$10,246.00"
+anthropic,Zakery Lee,9750.02,4,3,Joyfully Mobilizing Action And Community Pac - Jmac Pac,5000.00,ANTHROPIC; ANTHROPIC PBC,"2024:$1,000.00; 2026:$8,750.02"
+anthropic,Landon Goldberg,9496.00,8,3,Jon Ossoff For Senate,3500.00,ANTHROPIC,"2026:$9,496.00"
+anthropic,Dawn Drain,8666.64,6,2,Alex Bores For Ny,7000.00,ANTHROPIC; ANTHROPIC PBC,"2026:$8,666.64"
+anthropic,Thompson Paine,8520.00,5,4,Fight For The People Pac,6270.00,ANTHROPIC,"2024:$6,520.00; 2026:$2,000.00"
+anthropic,Thomas Ballinger,8500.00,2,2,Anthropic Pbc Political Action Committee,5000.00,ANTHROPIC PBC; ANTHROPIC,"2026:$8,500.00"
+anthropic,Jonathan Marcus,8500.00,2,2,Anthropic Pbc Political Action Committee,5000.00,ANTHROPIC,"2026:$8,500.00"
+anthropic,Jackson Kernion,8250.00,7,7,Bobby Pulido For Texas,3500.00,"ANTHROPIC; ANTHROPIC PBC; ANTHROPIC, PBC","2026:$8,250.00"
+anthropic,Josiah Roberts,8000.00,2,2,Garbarino Victory Fund,4500.00,ANTHROPIC,"2026:$8,000.00"
+anthropic,Adeline Sinclair,7288.00,11,5,Anthropic Pbc Political Action Committee,2288.00,ANTHROPIC,"2026:$7,288.00"
+anthropic,Jared Mueller,7250.00,7,6,Chris Pappas For Senate,3500.00,"ANTHROPIC; ANTHROPIC, PBC; ANTHROPIC PBC","2022:$2,000.00; 2024:$250.00; 2026:$5,000.00"
+anthropic,Abdul Jandali,7000.00,2,1,Ro For Congress Inc,7000.00,ANTHROPIC,"2026:$7,000.00"
+anthropic,Kate Jensen,7000.00,2,1,Ro For Congress Inc,7000.00,ANTHROPIC,"2026:$7,000.00"
+anthropic,Peter Logren,7000.00,1,1,Barrasso Victory,7000.00,ANTHROPIC,"2026:$7,000.00"
+anthropic,Joseph Carlsmith,7000.00,2,1,Manny Rutinel For Congress,7000.00,ANTHROPIC,"2026:$7,000.00"
+anthropic,Francis Souza,7000.00,2,1,Rebecca Bennett For Congress,7000.00,ANTHROPIC,"2026:$7,000.00"
+anthropic,Courtney Odonnell,7000.00,4,1,Wallace For Congress,7000.00,ANTHROPIC,"2026:$7,000.00"
+anthropic,Sami Alsheikh,7000.00,2,1,Alex Bores For Ny,7000.00,ANTHROPIC,"2026:$7,000.00"
+anthropic,Alwin Peng,7000.00,2,1,Alex Bores For Ny,7000.00,ANTHROPIC,"2026:$7,000.00"
+anthropic,Ansh Radhakrishnan,7000.00,2,1,Alex Bores For Ny,7000.00,ANTHROPIC,"2026:$7,000.00"
+anthropic,William Brandon,7000.00,2,1,Alex Bores For Ny,7000.00,ANTHROPIC PBC,"2026:$7,000.00"
+anthropic,Euan Ong,5996.00,7,2,Alex Bores For Ny,3500.00,ANTHROPIC; ANTHROPIC PBC,"2026:$5,996.00"
+anthropic,David Judd,5600.00,3,3,Anthropic Pbc Political Action Committee,5000.00,ANTHROPIC,"2024:$100.00; 2026:$5,500.00"
+anthropic,Jacob Klein,5550.00,13,12,Scott Wiener For Congress,1000.00,ANTHROPIC,"2026:$5,550.00"
+anthropic,Zhenglin Geng,5500.00,2,2,Responsible Innovation Pac,5000.00,ANTHROPIC,"2024:$5,000.00; 2026:$500.00"
+anthropic,Michael Lai,5295.00,4,2,San Francisco Democratic County Central Committee,5000.00,ANTHROPIC AI; ANTHROPIC,"2026:$5,295.00"
+anthropic,Jason Stenhouse,5000.00,3,1,Fight For The People Pac,5000.00,ANTHROPIC,"2024:$5,000.00"
+anthropic,Collin Burns,5000.00,1,1,Nrsc,5000.00,ANTHROPIC,"2026:$5,000.00"
+anthropic,Elizabeth Edwards-Apple,5000.00,1,1,Ohio Flyer Pac,5000.00,ANTHROPIC,"2026:$5,000.00"
+anthropic,Zachary Hempstead,5000.00,1,1,Anthropic Pbc Political Action Committee,5000.00,ANTHROPIC,"2026:$5,000.00"
+anthropic,Michael Schiraldi,5000.00,1,1,Anthropic Pbc Political Action Committee,5000.00,ANTHROPIC,"2026:$5,000.00"
+anthropic,Anton Paquin,5000.00,1,1,Anthropic Pbc Political Action Committee,5000.00,ANTHROPIC,"2026:$5,000.00"
+anthropic,Samuel Fishman,5000.00,1,1,Anthropic Pbc Political Action Committee,5000.00,ANTHROPIC,"2026:$5,000.00"
+anthropic,Jack Clark,5000.00,1,1,Anthropic Pbc Political Action Committee,5000.00,ANTHROPIC,"2026:$5,000.00"
+anthropic,Jonathan Uesato,5000.00,1,1,Anthropic Pbc Political Action Committee,5000.00,ANTHROPIC,"2026:$5,000.00"
+anthropic,Marina Favaro,5000.00,1,1,Anthropic Pbc Political Action Committee,5000.00,ANTHROPIC,"2026:$5,000.00"
+anthropic,Jolyon Bloomfield,5000.00,1,1,Anthropic Pbc Political Action Committee,5000.00,ANTHROPIC,"2026:$5,000.00"
+anthropic,Mohith Julapalli,5000.00,1,1,Anthropic Pbc Political Action Committee,5000.00,ANTHROPIC,"2026:$5,000.00"
+anthropic,Francisco Da Silva Souza,5000.00,1,1,Anthropic Pbc Political Action Committee,5000.00,ANTHROPIC,"2026:$5,000.00"
+anthropic,Nicolas Thiebaud,5000.00,1,1,Anthropic Pbc Political Action Committee,5000.00,ANTHROPIC,"2026:$5,000.00"
+anthropic,Andrew Sullivan,5000.00,1,1,Anthropic Pbc Political Action Committee,5000.00,ANTHROPIC,"2026:$5,000.00"
+anthropic,Connor Holloway,5000.00,1,1,Anthropic Pbc Political Action Committee,5000.00,ANTHROPIC,"2026:$5,000.00"
+anthropic,Jian Cheung,5000.00,1,1,Anthropic Pbc Political Action Committee,5000.00,ANTHROPIC,"2026:$5,000.00"
+anthropic,Michel Lambert,5000.00,1,1,Anthropic Pbc Political Action Committee,5000.00,ANTHROPIC,"2026:$5,000.00"
+anthropic,James Bradbury,5000.00,1,1,Anthropic Pbc Political Action Committee,5000.00,ANTHROPIC,"2026:$5,000.00"
+anthropic,Ella Guest,5000.00,1,1,Anthropic Pbc Political Action Committee,5000.00,ANTHROPIC,"2026:$5,000.00"
+anthropic,Samuel Mccandlish,5000.00,1,1,Anthropic Pbc Political Action Committee,5000.00,ANTHROPIC,"2026:$5,000.00"
+anthropic,Daniel Hernandez Stewart,3716.00,2,2,Scott Wiener For Congress,3300.00,ANTHROPIC,"2026:$3,716.00"
+anthropic,Appell Edwards,3500.00,1,1,Mike Rogers For Congress,3500.00,ANTHROPIC,"2026:$3,500.00"
+anthropic,Christopher Liddell,3500.00,1,1,"Chuck Fleischmann For Congress Committee, Inc.",3500.00,ANTHROPIC,"2026:$3,500.00"
+anthropic,Thomas Drake,3500.00,1,1,Chris Pappas For Senate,3500.00,ANTHROPIC,"2026:$3,500.00"
+anthropic,Adeline Foote,3500.00,1,1,Alex Bores For Ny,3500.00,ANTHROPIC FELLOWS PROGRAM,"2026:$3,500.00"
+anthropic,Will Seltzer,3500.00,1,1,Alex Bores For Ny,3500.00,ANTHROPIC,"2026:$3,500.00"
+anthropic,Meredith Kertzman,3402.36,7,1,Fight For The People Pac,3402.36,ANTHROPIC,"2024:$3,402.36"
+anthropic,Simon Kornblith,3000.00,3,3,Kaptur For Congress,1000.00,ANTHROPIC,"2026:$3,000.00"
+anthropic,Benjamin Mann,2900.00,1,1,Carrick Flynn For Oregon,2900.00,ANTHROPIC PBC,"2022:$2,900.00"
+anthropic,Maximillian Dumas,2746.00,11,2,Anthropic Pbc Political Action Committee,2496.00,ANTHROPIC,"2026:$2,746.00"
+anthropic,Jaclyn Opritza,2698.06,21,4,Fight For The People Pac,1686.53,ANTHROPIC,"2024:$2,198.06; 2026:$500.00"
+anthropic,Elizabeth Goodwin,2500.00,1,1,Manny Rutinel For Congress,2500.00,ANTHROPIC,"2026:$2,500.00"
+anthropic,Holli Pandol,2500.00,1,1,Anthropic Pbc Political Action Committee,2500.00,ANTHROPIC,"2026:$2,500.00"
+anthropic,David Berard,2500.00,1,1,Anthropic Pbc Political Action Committee,2500.00,ANTHROPIC,"2026:$2,500.00"
+anthropic,Wayne Chang,2496.00,6,1,Anthropic Pbc Political Action Committee,2496.00,ANTHROPIC,"2026:$2,496.00"
+anthropic,Cesar Fernandez,2496.00,6,1,Anthropic Pbc Political Action Committee,2496.00,ANTHROPIC,"2026:$2,496.00"
+anthropic,Justin Maturo,2496.00,6,1,Anthropic Pbc Political Action Committee,2496.00,ANTHROPIC,"2026:$2,496.00"
+anthropic,Anthony Cimino,2496.00,6,1,Anthropic Pbc Political Action Committee,2496.00,ANTHROPIC,"2026:$2,496.00"
+anthropic,Jan Kirchner,2496.00,6,1,Anthropic Pbc Political Action Committee,2496.00,ANTHROPIC,"2026:$2,496.00"
+anthropic,Ethan Langevin,2496.00,6,1,Anthropic Pbc Political Action Committee,2496.00,ANTHROPIC,"2026:$2,496.00"
+anthropic,Brian Peters,2496.00,6,1,Anthropic Pbc Political Action Committee,2496.00,ANTHROPIC,"2026:$2,496.00"
+anthropic,Christopher Todd,2496.00,6,1,Anthropic Pbc Political Action Committee,2496.00,ANTHROPIC,"2026:$2,496.00"
+anthropic,Jared Kaplan,2496.00,6,1,Anthropic Pbc Political Action Committee,2496.00,ANTHROPIC,"2026:$2,496.00"
+anthropic,Benjamin Merkel,2496.00,6,1,Anthropic Pbc Political Action Committee,2496.00,ANTHROPIC,"2026:$2,496.00"
+anthropic,James Turner,2496.00,6,1,Anthropic Pbc Political Action Committee,2496.00,ANTHROPIC,"2026:$2,496.00"
+anthropic,Anshuman Radhakrishnan,2496.00,6,1,Anthropic Pbc Political Action Committee,2496.00,ANTHROPIC,"2026:$2,496.00"
+anthropic,Barret Schlegelmilch,2288.00,6,1,Anthropic Pbc Political Action Committee,2288.00,ANTHROPIC,"2026:$2,288.00"
+anthropic,Robert Mccain,2288.00,6,1,Anthropic Pbc Political Action Committee,2288.00,ANTHROPIC,"2026:$2,288.00"
+anthropic,Lihi Ochman,2288.00,6,1,Anthropic Pbc Political Action Committee,2288.00,ANTHROPIC,"2026:$2,288.00"
+anthropic,Daniel Hernandez,2080.00,5,1,Anthropic Pbc Political Action Committee,2080.00,ANTHROPIC,"2026:$2,080.00"
+anthropic,Connor Maxwell,2000.00,1,1,Michael Roth For Congress,2000.00,ANTHROPIC,"2026:$2,000.00"
+anthropic,Tarun Chhabra,2000.00,1,1,Eileen For Colorado,2000.00,ANTHROPIC,"2026:$2,000.00"
+anthropic,Jonathan Kutasov,1874.97,5,1,Anthropic Pbc Political Action Committee,1874.97,ANTHROPIC,"2026:$1,874.97"
+anthropic,Thomas Conerly,1666.64,4,1,Anthropic Pbc Political Action Committee,1666.64,ANTHROPIC,"2026:$1,666.64"
+anthropic,Charlie Rogers-Smith,1649.98,5,1,Anthropic Pbc Political Action Committee,1649.98,ANTHROPIC,"2026:$1,649.98"
+anthropic,Rebecca Drejet,1506.08,5,2,Fight For The People Pac,1253.04,ANTHROPIC,"2024:$1,506.08"
+anthropic,Daniel Liu,1249.98,3,1,Anthropic Pbc Political Action Committee,1249.98,ANTHROPIC,"2026:$1,249.98"
+anthropic,Joshua Batson,1233.36,5,2,Anthropic Pbc Political Action Committee,833.36,ANTHROPIC,"2026:$1,233.36"
+anthropic,Bence Nagy,1200.00,5,1,Anthropic Pbc Political Action Committee,1200.00,ANTHROPIC,"2026:$1,200.00"
+anthropic,John-Paul Smith,1041.65,3,1,Anthropic Pbc Political Action Committee,1041.65,ANTHROPIC,"2026:$1,041.65"
+anthropic,Henry Dempsey,1000.00,3,3,Evan Low For Congress,500.00,ANTHROPIC PBC,2024:$500.00; 2026:$500.00
+anthropic,Janel Thamkul,1000.00,2,2,Andy Kim For New Jersey,500.00,ANTHROPIC,"2026:$1,000.00"
+anthropic,Michael Breen,1000.00,1,1,Tripp Adams For Congress,1000.00,ANTHROPIC PBC,"2026:$1,000.00"
+anthropic,Deanna Graham,1000.00,1,1,Katie Hobbs Victory Fund,1000.00,ANTHROPIC,"2026:$1,000.00"
+anthropic,Benjamin Levinstein,1000.00,1,1,Alex Bores For Ny,1000.00,ANTHROPIC,"2026:$1,000.00"
+anthropic,Kevin Covi,1000.00,5,1,Anthropic Pbc Political Action Committee,1000.00,ANTHROPIC,"2026:$1,000.00"
+anthropic,Jacqueline Bow,1000.00,5,1,Anthropic Pbc Political Action Committee,1000.00,ANTHROPIC,"2026:$1,000.00"
+anthropic,William Becker,1000.00,5,1,Anthropic Pbc Political Action Committee,1000.00,ANTHROPIC,"2026:$1,000.00"
+anthropic,Andrew Zloto,1000.00,5,1,Anthropic Pbc Political Action Committee,1000.00,ANTHROPIC,"2026:$1,000.00"
+anthropic,Leah Graham,1000.00,5,1,Anthropic Pbc Political Action Committee,1000.00,ANTHROPIC,"2026:$1,000.00"
+anthropic,Jacob Udewitz,1000.00,5,1,Anthropic Pbc Political Action Committee,1000.00,ANTHROPIC,"2026:$1,000.00"
+anthropic,Chelsea Larsson,1000.00,1,1,Anthropic Pbc Political Action Committee,1000.00,ANTHROPIC,"2026:$1,000.00"
+anthropic,Mary Croghan,1000.00,5,1,Anthropic Pbc Political Action Committee,1000.00,ANTHROPIC,"2026:$1,000.00"
+anthropic,Carolyn Zou,1000.00,1,1,Anthropic Pbc Political Action Committee,1000.00,ANTHROPIC,"2026:$1,000.00"
+anthropic,Kaan Meralan,1000.00,1,1,Anthropic Pbc Political Action Committee,1000.00,ANTHROPIC,"2026:$1,000.00"
+anthropic,Jason Choi,1000.00,1,1,Anthropic Pbc Political Action Committee,1000.00,ANTHROPIC,"2026:$1,000.00"
+anthropic,Wilson Berkow,999.00,1,1,Scott Wiener For Congress,999.00,ANTHROPIC,2026:$999.00
+anthropic,Ludwig Schmidt,953.00,17,3,Fight For The People Pac,700.00,ANTHROPIC,2024:$953.00
+anthropic,Douglas Wilson,908.36,4,4,Fight For The People Pac,316.68,ANTHROPIC,2024:$633.36; 2026:$275.00
+anthropic,Eduardo Maia Silva,900.00,6,2,Eileen For Colorado,500.00,ANTHROPIC,2026:$900.00
+anthropic,Kristin Lindquist,833.36,4,1,Anthropic Pbc Political Action Committee,833.36,ANTHROPIC,2026:$833.36
+anthropic,Nicholas Robin,833.36,4,1,Anthropic Pbc Political Action Committee,833.36,ANTHROPIC,2026:$833.36
+anthropic,Brianne Miller,833.32,2,1,Anthropic Pbc Political Action Committee,833.32,ANTHROPIC,2026:$833.32
+anthropic,Michael Strickland,800.00,4,1,Lander For Congress,800.00,ANTHROPIC PBC,2026:$800.00
+anthropic,Daniel Paine,750.00,2,2,Maggie For Congress,500.00,ANTHROPIC,2024:$500.00; 2026:$250.00
+anthropic,Joel Lewenstein,738.20,4,2,Fight For The People Pac,588.20,ANTHROPIC,2024:$613.20; 2026:$125.00
+anthropic,Mark Pike,700.00,4,2,Fight For The People Pac,350.00,ANTHROPIC,2024:$700.00
+anthropic,Corry Wang,700.00,8,1,"Democracy Engine, Inc., Pac",700.00,ANTHROPIC,2026:$700.00
+anthropic,Byron Gallagher,625.02,3,1,Anthropic Pbc Political Action Committee,625.02,ANTHROPIC,2026:$625.02
+anthropic,Nelson Elhage,624.00,2,1,Anthropic Pbc Political Action Committee,624.00,ANTHROPIC,2026:$624.00
+anthropic,Katie Hill,550.00,2,1,Everyday People,550.00,ANTHROPIC,2026:$550.00
+anthropic,Tim Hughes,516.53,1,1,"Tricia For Congress, Inc.",516.53,ANTHROPIC,2026:$516.53
+anthropic,Marcin Mejran,512.50,3,3,Fight For The People Pac,250.00,ANTHROPIC,2024:$512.50
+anthropic,Anna Stevens,500.00,2,2,Fight For The People Pac,250.00,ANTHROPIC,2024:$500.00
+anthropic,Andy Schumeister,500.00,1,1,Fight For The People Pac,500.00,ANTHROPIC,2024:$500.00
+anthropic,Vinay Rao,500.00,2,2,Fight For The People Pac,250.00,ANTHROPIC,2024:$500.00
+anthropic,Natalie Monterrosa,500.00,1,1,Fight For The People Pac,500.00,ANTHROPIC,2024:$500.00
+anthropic,D Thompson Paine,500.00,1,1,Vindman For Congress,500.00,ANTHROPIC,2024:$500.00
+anthropic,Sarah Heck,500.00,1,1,Maggie For Congress,500.00,ANTHROPIC,2024:$500.00
+anthropic,Emma Kennedy,500.00,1,1,Scott Wiener For Congress,500.00,ANTHROPIC,2026:$500.00
+anthropic,Ankur Rathi,500.00,1,1,Talarico For Texas,500.00,ANTHROPIC,2026:$500.00
+anthropic,Lev Popov,500.00,1,1,Talarico For Texas,500.00,ANTHROPIC,2026:$500.00
+anthropic,Kelly Harvell,500.00,1,1,Anthropic Pbc Political Action Committee,500.00,ANTHROPIC,2026:$500.00
+anthropic,Leslie Sack,500.00,1,1,Anthropic Pbc Political Action Committee,500.00,ANTHROPIC,2026:$500.00
+anthropic,Charles Urbancic,500.00,1,1,Anthropic Pbc Political Action Committee,500.00,ANTHROPIC,2026:$500.00
+anthropic,Sarah Harley,428.00,6,3,Anthropic Pbc Political Action Committee,400.00,ANTHROPIC,2026:$428.00
+anthropic,Jonah Rubin,416.68,2,1,Anthropic Pbc Political Action Committee,416.68,ANTHROPIC,2026:$416.68
+anthropic,Christopher Wong,400.00,1,1,Chris Pappas For Senate,400.00,ANTHROPIC,2026:$400.00
+anthropic,Bryce Yan,400.00,4,1,Anthropic Pbc Political Action Committee,400.00,ANTHROPIC,2026:$400.00
+anthropic,Peter Mcdade,400.00,4,1,Anthropic Pbc Political Action Committee,400.00,ANTHROPIC,2026:$400.00
+anthropic,Anne Cocos,400.00,4,1,Anthropic Pbc Political Action Committee,400.00,ANTHROPIC,2026:$400.00
+anthropic,Brandon Samuel,400.00,4,1,Anthropic Pbc Political Action Committee,400.00,ANTHROPIC,2026:$400.00
+anthropic,Hayden Ivatts,400.00,4,1,Anthropic Pbc Political Action Committee,400.00,ANTHROPIC,2026:$400.00
+anthropic,David Brandfonbrener,400.00,4,1,Anthropic Pbc Political Action Committee,400.00,ANTHROPIC,2026:$400.00
+anthropic,Ian Sinnott,400.00,4,1,Anthropic Pbc Political Action Committee,400.00,ANTHROPIC,2026:$400.00
+anthropic,Kevin Kelley,400.00,4,1,Anthropic Pbc Political Action Committee,400.00,ANTHROPIC,2026:$400.00
+anthropic,Sally Aldous,400.00,4,1,Anthropic Pbc Political Action Committee,400.00,ANTHROPIC,2026:$400.00
+anthropic,Charles Hale,400.00,4,1,Anthropic Pbc Political Action Committee,400.00,ANTHROPIC,2026:$400.00
+anthropic,Justin Wei,400.00,4,1,Anthropic Pbc Political Action Committee,400.00,ANTHROPIC,2026:$400.00
+anthropic,Daniel Delaney,400.00,4,1,Anthropic Pbc Political Action Committee,400.00,ANTHROPIC,2026:$400.00
+anthropic,Christopher Mah,400.00,4,1,Anthropic Pbc Political Action Committee,400.00,ANTHROPIC,2026:$400.00
+anthropic,Bryan Banisaba,400.00,4,1,Anthropic Pbc Political Action Committee,400.00,ANTHROPIC,2026:$400.00
+anthropic,Sarah Rodriguez,400.00,4,1,Anthropic Pbc Political Action Committee,400.00,ANTHROPIC,2026:$400.00
+anthropic,Richard O'Connell,400.00,4,1,Anthropic Pbc Political Action Committee,400.00,ANTHROPIC,2026:$400.00
+anthropic,John Egan,400.00,4,1,Anthropic Pbc Political Action Committee,400.00,ANTHROPIC,2026:$400.00
+anthropic,Drew Roper,400.00,4,1,Anthropic Pbc Political Action Committee,400.00,ANTHROPIC,2026:$400.00
+anthropic,Kevin Garcia,375.00,2,1,Eric Chung For Michigan,375.00,ANTHROPIC,2026:$375.00
+anthropic,Brian Huh,350.02,4,1,Anthropic Pbc Political Action Committee,350.02,ANTHROPIC,2026:$350.02
+anthropic,Caitlin Cadet,350.00,1,1,Anthropic Pbc Political Action Committee,350.00,ANTHROPIC,2026:$350.00
+anthropic,Andrew Ho,320.00,4,1,Anthropic Pbc Political Action Committee,320.00,ANTHROPIC,2026:$320.00
+anthropic,Ned Batchelder,300.00,1,1,The Lincoln Project,300.00,"ANTHROPIC, INC",2024:$300.00
+anthropic,Elizabeth Nell,300.00,1,1,Anthropic Pbc Political Action Committee,300.00,ANTHROPIC,2026:$300.00
+anthropic,Solomon Sia,300.00,2,1,Anthropic Pbc Political Action Committee,300.00,ANTHROPIC,2026:$300.00
+anthropic,Timothy Abbott,275.00,2,2,Beth Andres-Beck For Democracy,250.00,ANTHROPIC,2026:$275.00
+anthropic,Michal Cierniak,270.00,3,1,Jill Stein For President 2024,270.00,ANTHROPIC,2024:$270.00
+anthropic,Alex Kleiman,266.67,2,1,Bobby Pulido For Texas,266.67,ANTHROPIC,2026:$266.67
+anthropic,William Gronim,262.50,2,2,Abdul For U.S. Senate,250.00,ANTHROPIC; ANTHROPIC PBC,2026:$262.50
+anthropic,Lura Worth,255.00,2,2,Maggie For Congress,250.00,ANTHROPIC,2024:$255.00
+anthropic,Allie Hopkins,250.02,3,1,Anthropic Pbc Political Action Committee,250.02,ANTHROPIC,2026:$250.02
+anthropic,Jessica Carrano,250.02,3,1,Anthropic Pbc Political Action Committee,250.02,ANTHROPIC,2026:$250.02
+anthropic,Ben Fowler,250.02,3,1,Anthropic Pbc Political Action Committee,250.02,ANTHROPIC,2026:$250.02
+anthropic,Brendan Slattery,250.02,3,1,Anthropic Pbc Political Action Committee,250.02,ANTHROPIC,2026:$250.02
+anthropic,Russell Coleman,250.02,3,1,Anthropic Pbc Political Action Committee,250.02,ANTHROPIC,2026:$250.02
+anthropic,Stephanie Baysinger,250.00,1,1,Jake Rakov For Congress,250.00,ANTHROPIC,2026:$250.00
+anthropic,Ben Della Rocca,250.00,1,1,Eric Chung For Michigan,250.00,ANTHROPIC,2026:$250.00
+anthropic,Ashley Feden,250.00,1,1,Cooney For Congress,250.00,ANTHROPIC,2026:$250.00
+anthropic,Emily Schwartz,250.00,1,1,Anthropic Pbc Political Action Committee,250.00,ANTHROPIC,2026:$250.00
+anthropic,Alexander Sanchez,250.00,1,1,Anthropic Pbc Political Action Committee,250.00,ANTHROPIC,2026:$250.00
+anthropic,Welton Chang,208.34,1,1,Anthropic Pbc Political Action Committee,208.34,ANTHROPIC,2026:$208.34
+anthropic,Kevin Carter,166.68,2,1,Anthropic Pbc Political Action Committee,166.68,ANTHROPIC,2026:$166.68
+anthropic,Brian Israel,150.00,1,1,Fight For The People Pac,150.00,ANTHROPIC,2024:$150.00
+anthropic,Delia Gardner-Price,111.00,27,1,Actblue,111.00,ANTHROPIC,2024:$28.00; 2026:$83.00
+anthropic,David Hershey,105.00,2,2,Fight For The People Pac,100.00,ANTHROPIC PBC,2024:$105.00
+anthropic,Lindsey Brunke,100.00,2,1,Anthropic Pbc Political Action Committee,100.00,ANTHROPIC,2026:$100.00
+anthropic,Bradley Abrams,100.00,2,1,Anthropic Pbc Political Action Committee,100.00,ANTHROPIC,2026:$100.00
+anthropic,Melissa Chung,100.00,2,1,Anthropic Pbc Political Action Committee,100.00,ANTHROPIC,2026:$100.00
+anthropic,Francesca Surraco,83.34,1,1,Anthropic Pbc Political Action Committee,83.34,ANTHROPIC,2026:$83.34
+anthropic,Marlene Williams,83.34,1,1,Anthropic Pbc Political Action Committee,83.34,ANTHROPIC,2026:$83.34
+anthropic,Devon Kearns,83.34,1,1,Anthropic Pbc Political Action Committee,83.34,ANTHROPIC,2026:$83.34
+anthropic,Eric Knox,83.34,1,1,Anthropic Pbc Political Action Committee,83.34,ANTHROPIC,2026:$83.34
+anthropic,Chinsin Sim,50.00,1,1,Fight For The People Pac,50.00,ANTHROPIC,2024:$50.00
+anthropic,Stephanie Gunter,50.00,1,1,Anthropic Pbc Political Action Committee,50.00,ANTHROPIC,2026:$50.00
+anthropic,Morgan Keys,10.00,1,1,Actblue,10.00,ANTHROPIC,2026:$10.00
+anthropic,Aaron Tami,10.00,1,1,Actblue,10.00,ANTHROPIC,2026:$10.00
+anthropic,Paul Smith,10.00,1,1,Actblue,10.00,ANTHROPIC,2026:$10.00
+anthropic,Robert Wesley Gurnee,10.00,2,1,Actblue,10.00,ANTHROPIC,2026:$10.00
+anthropic,Cagdas Tulek,10.00,3,1,Actblue,10.00,ANTHROPIC,2026:$10.00
+anthropic,Nicholas Turner,9.00,9,1,Actblue,9.00,ANTHROPIC PBC,2024:$9.00
+anthropic,Leah Webster,7.50,1,1,Actblue,7.50,ANTHROPIC,2024:$7.50
+anthropic,Shahzeb Jiwani,5.00,1,1,Actblue,5.00,ANTHROPIC,2026:$5.00
+anthropic,Clare Ohara,4.00,1,1,Actblue,4.00,ANTHROPIC,2024:$4.00
+anthropic,Marisa Gobby,3.00,1,1,Actblue,3.00,ANTHROPIC,2024:$3.00
+anthropic,Skylar Kitchen,2.00,1,1,Actblue,2.00,ANTHROPIC,2026:$2.00
+anthropic,Eleanor Dorfman,2.00,1,1,Actblue,2.00,ANTHROPIC,2026:$2.00

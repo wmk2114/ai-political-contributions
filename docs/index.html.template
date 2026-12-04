@@ -1,0 +1,375 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>OpenAI vs Anthropic: FEC Political Contributions</title>
+<meta name="description" content="Individual-level FEC data on political contributions by people who list OpenAI or Anthropic as their employer, 2022-2026: top donors, partisan split, and giving to AI-safety groups.">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Instrument+Serif:ital@0;1&display=swap" rel="stylesheet">
+<style>
+  :root { --bg:#f4f2ea; --text:#1f3a2c; --muted:#6f8176; --line:#d8d8ca; --link:#1f4d36; --serif:"Instrument Serif",Georgia,"Times New Roman",serif; --openai:#0f7a4d; --anthropic:#c26a1b; }
+  * { box-sizing:border-box; }
+  body { font-family:var(--serif); font-weight:400; font-size:1.2rem; color:var(--text); background:var(--bg); margin:0; line-height:1.6; -webkit-font-smoothing:antialiased; }
+  main { max-width:920px; margin:0 auto; padding:0 20px 64px; }
+  .site-header { background:var(--text); color:var(--bg); }
+  .site-header .wrap { max-width:920px; margin:0 auto; padding:40px 20px 36px; }
+  .site-header .kicker { color:#a9bda9; font-size:.85rem; letter-spacing:.14em; text-transform:uppercase; margin:0 0 14px; }
+  .site-header h1 { font-size:clamp(1.7rem,4.5vw,2.3rem); line-height:1.2; margin:0 0 12px; }
+  .site-header .sub { color:#d9ded2; font-size:1.1rem; margin:0 0 10px; max-width:720px; }
+  .site-header .meta { color:#a9bda9; font-size:.92rem; margin:0; }
+  h1 { font-family:var(--serif); font-weight:700; font-size:clamp(1.5rem,4vw,1.85rem); line-height:1.25; margin:0 0 8px; }
+  h2 { font-family:var(--serif); font-weight:700; font-size:1.35rem; margin:44px 0 10px; border-top:1px solid var(--line); padding-top:24px; }
+  h3 { font-family:var(--serif); font-weight:700; font-size:1.05rem; margin:24px 0 8px; }
+  p, li { font-size:1rem; }
+  .kicker { color:var(--muted); font-size:.82rem; letter-spacing:.14em; text-transform:uppercase; margin:0 0 2px; }
+  .sub { color:var(--muted); font-size:1.05rem; margin:0 0 24px; }
+  .note { background:var(--bg); border-left:4px solid var(--line); padding:12px 16px; margin:20px 0; font-size:.95rem; }
+  .cards { display:grid; grid-template-columns:1fr 1fr; gap:16px; margin:24px 0; }
+  @media (max-width:640px){ .cards{ grid-template-columns:1fr; } }
+  .card { background:var(--bg); border:1px solid var(--line); border-radius:2px; padding:18px 20px; }
+  .card.openai { border-top:5px solid var(--openai); }
+  .card.anthropic { border-top:5px solid var(--anthropic); }
+  .card .logo { height:30px; margin-bottom:10px; display:flex; align-items:center; }
+  .card .logo img { display:block; }
+  .card .big { font-size:2rem; font-weight:700; line-height:1.1; }
+  .card .label { color:var(--muted); font-size:.9rem; text-transform:uppercase; letter-spacing:.04em; }
+  .section-head { display:flex; align-items:center; gap:12px; margin:24px 0 8px; }
+  .section-head img { display:block; flex:none; }
+  .section-head h3 { margin:0; }
+  table { width:100%; border-collapse:collapse; margin:12px 0 20px; font-size:.95rem; }
+  th, td { text-align:left; padding:8px 10px; border-bottom:1px solid var(--line); vertical-align:top; }
+  th { color:var(--muted); font-weight:600; }
+  td.num, th.num { text-align:right; font-variant-numeric:tabular-nums; }
+  .bar-row { display:grid; grid-template-columns:220px 1fr 90px; gap:10px; align-items:center; margin:6px 0; font-size:.95rem; }
+  @media (max-width:640px){ .bar-row{ grid-template-columns:140px 1fr 70px; } }
+  .bar { height:18px; border-radius:3px; }
+  .bar.o { background:var(--openai); }
+  .bar.a { background:var(--anthropic); }
+  .bar-val { text-align:right; font-variant-numeric:tabular-nums; }
+  .muted { color:var(--muted); }
+  .small { font-size:.9rem; }
+  .compare { display:grid; grid-template-columns:1fr 1fr; gap:24px; }
+  @media (max-width:640px){ .compare{ grid-template-columns:1fr; } }
+  .donor-controls { display:flex; gap:10px; align-items:center; margin:14px 0 6px; flex-wrap:wrap; }
+  .donor-controls input[type="search"] { font-family:var(--serif); font-size:.95rem; color:var(--text); background:#fff; border:1px solid var(--line); border-radius:2px; padding:7px 10px; width:min(320px,100%); }
+  .donor-controls input[type="search"]:focus { outline:2px solid var(--link); outline-offset:2px; }
+  .donor-controls .count { color:var(--muted); font-size:.9rem; }
+  table.donors th button { all:unset; cursor:pointer; color:var(--muted); font-weight:600; text-decoration:underline; text-decoration-color:var(--line); text-underline-offset:.2em; }
+  table.donors th button:hover, table.donors th button:focus-visible { color:var(--link); text-decoration-color:var(--link); }
+  table.donors th button:focus-visible { outline:2px solid var(--link); outline-offset:2px; }
+  .donor-name { background:none; border:none; padding:0; font:inherit; color:var(--link); cursor:pointer; text-align:left; text-decoration:underline; text-decoration-color:var(--line); text-underline-offset:.2em; }
+  .donor-name:hover { text-decoration-color:var(--link); }
+  .donor-name:focus-visible { outline:2px solid var(--link); outline-offset:2px; }
+  tr.detail td { background:#efead9; font-size:.92rem; }
+  tr.detail ul { margin:4px 0; padding-left:18px; }
+  tr.detail li { font-size:.92rem; }
+  footer { margin-top:48px; border-top:1px solid var(--line); padding-top:16px; color:var(--muted); font-size:.9rem; }
+  a { color:var(--link); text-decoration:underline; text-decoration-color:var(--line); text-underline-offset:0.25em; transition:text-decoration-color 0.2s; }
+  a:hover { text-decoration-color:var(--link); }
+  a:focus-visible { outline:2px solid var(--link); outline-offset:4px; border-radius:2px; }
+</style>
+</head>
+<body>
+<header class="site-header">
+  <div class="wrap">
+    <p class="kicker">Campaign finance &middot; Federal Election Commission data</p>
+    <h1>OpenAI vs Anthropic: Who&#8217;s Giving, and to Whom?</h1>
+    <p class="sub">Individual contributions by people who list OpenAI or Anthropic as their employer, plus the firms&#8217; own PACs. Cycles 2022, 2024, and 2026.</p>
+    <p class="meta">Data: FEC (OpenFEC) &middot; Pulled November 28&ndash;29, 2026 &middot; Individual-level analysis added December 4, 2026</p>
+  </div>
+</header>
+<main>
+
+<div class="note"><strong>This project was a test built with Muse.</strong> The data comes from the FEC&#8217;s OpenFEC API; the analysis and this page were produced as an experiment in pulling and presenting campaign-finance data. See <a href="#methodology">Methodology</a> for the important caveat about donations made through ActBlue and other conduits.</div>
+
+<p class="kicker">01 &middot; The headline</p>
+<h2 style="border-top:none;padding-top:0;margin-top:0;">The headline</h2>
+<div class="cards">
+  <div class="card openai">
+    <div class="logo"><img src="assets/openai-logo.svg" alt="OpenAI logo" height="30"></div>
+    <div class="label">OpenAI-linked donors</div>
+    <div class="big">$27.57 million</div>
+    <p>1,979 contributions<br>Average gift: $13,931 &#8212; skewed by two $12.5M gifts<br>2026 alone: $26.47 million</p>
+  </div>
+  <div class="card anthropic">
+    <div class="logo"><img src="assets/anthropic-logo.svg" alt="Anthropic logo" height="22"></div>
+    <div class="label">Anthropic-linked donors</div>
+    <div class="big">$17.81 million</div>
+    <p>3,385 contributions<br>Average gift: $5,262<br>2026 alone: $17.68 million</p>
+  </div>
+</div>
+<p>Both firms&#8217; giving exploded in the 2026 cycle. OpenAI-linked donors gave more in total, but Anthropic-linked donors gave in far more, smaller gifts: 3,385 contributions vs 1,979, with an average gift less than half the size.</p>
+
+<h3>Giving by cycle</h3>
+<div class="bar-row"><span>OpenAI 2022</span><div class="bar o" style="width:1.5%"></div><span class="bar-val">$0.41M</span></div>
+<div class="bar-row"><span>OpenAI 2024</span><div class="bar o" style="width:2.6%"></div><span class="bar-val">$0.69M</span></div>
+<div class="bar-row"><span>OpenAI 2026</span><div class="bar o" style="width:100%"></div><span class="bar-val">$26.47M</span></div>
+<div class="bar-row"><span>Anthropic 2022</span><div class="bar a" style="width:0.1%"></div><span class="bar-val">$0.03M</span></div>
+<div class="bar-row"><span>Anthropic 2024</span><div class="bar a" style="width:0.4%"></div><span class="bar-val">$0.10M</span></div>
+<div class="bar-row"><span>Anthropic 2026</span><div class="bar a" style="width:66.8%"></div><span class="bar-val">$17.68M</span></div>
+<p class="muted small">Bars are scaled to the largest cycle total (OpenAI 2026, $26.47M).</p>
+
+<p class="kicker">02 &middot; The difference, in one story each</p>
+<h2>The difference, in one story each</h2>
+<h3>OpenAI: two gifts from one person</h3>
+<p>OpenAI&#8217;s 2026 total is <strong>94% two gifts from a single donor</strong>. On September 12, 2025, Greg Brockman, OpenAI&#8217;s President and Co-founder, gave <strong>$12.5 million to MAGA Inc.</strong> and <strong>$12.5 million to the super PAC Leading the Future</strong> &#8212; $25 million in one day. Without those two gifts, OpenAI-linked giving in 2026 would be about $1.5 million, and the firm&#8217;s three-cycle total would fall from $27.6 million to about $2.6 million.</p>
+<p>The rest of OpenAI-linked giving looks like ordinary tech-employee politics: the next largest recipients are the DNC ($444,250 across 23 gifts), the Harris Victory Fund ($280,716), and the super PAC Guardrails Alliance ($245,000).</p>
+
+<h3>Anthropic: spread out, and bipartisan at the top</h3>
+<p>Anthropic&#8217;s money is spread across many donors and many recipients. Its largest recipient is the super PAC <strong>Public First ($3.15 million)</strong>, from just six donors &#8212; including $1 million from CEO Dario Amodei, $999,900 from Peter Lofgren, $500,000 from Shauna Kravec, and $400,000 from Jan Leike. Next comes <strong>Project 218 ($935,307)</strong>, led by a $750,000 gift from Matt Bell.</p>
+<p>Anthropic-linked donors also gave to <strong>both parties&#8217; Senate arms</strong>: the Republican NRSC ($680,416) and the Democratic DSCC ($366,400), plus the NRCC ($207,363) and the DCCC ($174,100). Identifiable party giving splits about $4.43 million Democratic to $2.07 million Republican &#8212; far more bipartisan than OpenAI&#8217;s identifiable party giving, which runs about $1.42 million Democratic to just $35,821 Republican. (Most of each firm&#8217;s total sits in the &#8220;unknown / nonpartisan&#8221; bucket because the biggest recipients are super PACs and other non-party committees, which carry no party label in FEC data.)</p>
+
+<p class="kicker">03 &middot; Top individual donors</p>
+<h2>Top individual donors</h2>
+<p>The firm totals above are aggregates. The people behind them number <strong>213 OpenAI-linked donors</strong> and <strong>275 Anthropic-linked donors</strong>. The figures in this section are built from the itemized Schedule A records: each gift counted once, with the conduit-side record of an earmarked gift removed (see <a href="#methodology">Methodology</a>). Names are merged across the spelling variants the FEC filings carry &#8212; middle initials, honorifics like &#8220;MR.&#8221;, nicknames, and one reversed entry &#8212; so each person appears once. Click a donor&#8217;s name to see where their money went.</p>
+
+<div class="section-head"><img src="assets/openai-logo.svg" alt="OpenAI logo" height="26"><h3>OpenAI-linked donors</h3></div>
+<p><strong>Greg Brockman &#8212; $25,000,000, 2 gifts.</strong> Both gifts went out on September 12, 2025: $12.5 million to MAGA Inc. and $12.5 million to Leading the Future. He is 91% of all OpenAI-linked giving across the three cycles.</p>
+<p><strong>Sam Altman &#8212; $691,178, 83 gifts to 64 recipients.</strong> The largest single recipient is the DNC ($351,300 across 8 gifts), followed by the Harris Victory Fund ($200,000). His giving is spread across all three cycles ($337,400 in 2022; $315,478 in 2024; $38,300 in 2026).</p>
+<p><strong>Juan Felipe Cer&#243;n Uribe &#8212; $435,000, 11 gifts.</strong> Almost all of it is two $200,000 gifts in 2026: one to Dream NYC and one to Guardrails Alliance &#8212; both super PACs on the pro-safeguard side of the New York&#8211;12 fight described in <a href="#comparison">the comparison</a> below.</p>
+<p><strong>Todor Markov &#8212; $122,800, 14 gifts.</strong> His largest recipients are the Harris Victory Fund ($44,600) and the DNC ($41,300). He is also the fourth-largest Anthropic-linked donor &#8212; he gave as an OpenAI employee in 2022&#8211;2026 and as an Anthropic employee in 2026, so he appears in both tables (see the note below).</p>
+<p><strong>Leo Gao &#8212; $121,500, 31 gifts to 24 recipients.</strong> No single recipient dominates: his largest is Cramer for Senate ($14,000), and the rest is spread in $7,000 and smaller gifts across House and Senate campaigns and party committees.</p>
+
+<div class="donor-controls">
+  <input type="search" id="search-openai" placeholder="Search OpenAI donors or recipients&#8230;" aria-label="Search OpenAI donors">
+  <span class="count" id="count-openai"></span>
+</div>
+<table class="donors" id="table-openai">
+  <thead><tr>
+    <th><button data-sort="n" data-company="openai" type="button">Donor</button></th>
+    <th class="num"><button data-sort="t" data-company="openai" type="button">Total given &#8595;</button></th>
+    <th class="num"><button data-sort="g" data-company="openai" type="button">Gifts</button></th>
+    <th>Largest recipient</th>
+  </tr></thead>
+  <tbody></tbody>
+</table>
+
+<div class="section-head"><img src="assets/anthropic-logo.svg" alt="Anthropic logo" height="20"><h3>Anthropic-linked donors</h3></div>
+<p><strong>Peter Lofgren &#8212; $2,289,346, 213 gifts to 153 recipients.</strong> The most prolific giver in either firm&#8217;s data. His largest single gift is $999,900 to Public First, but most of his giving is small: the NRSC ($174,923 across 9 gifts) and the NRCC ($66,050) are his next-largest recipients, and he gave to 153 different committees.</p>
+<p><strong>Daniel Ziegler &#8212; $1,735,100, 180 gifts to 118 recipients.</strong> His $790,000 to Dream NYC &#8212; across 6 gifts &#8212; is the whole of Anthropic-linked giving to that super PAC. He also gave to both parties&#8217; Senate arms: the DSCC ($57,300) and the NRSC ($47,800).</p>
+<p><strong>Dario Amodei &#8212; $1,000,000, 1 gift.</strong> Anthropic&#8217;s CEO gave a single $1 million gift to Public First on May 4, 2026.</p>
+<p><strong>Todor Markov &#8212; $866,796, 189 gifts to 147 recipients.</strong> All of it in 2026, as an Anthropic employee &#8212; small gifts spread very widely, the largest being the DSCC ($45,300), the DCCC ($40,000), and the NRSC ($30,000). Combined with his $122,800 as an OpenAI employee, he gave $989,596 in total across the two firms.</p>
+<p><strong>Steven Bills &#8212; $865,300, 198 gifts to 138 recipients.</strong> Like Lofgren and Markov, a high-volume small donor: his largest single recipient is the DSCC ($44,800), and no other recipient tops $20,000.</p>
+
+<div class="donor-controls">
+  <input type="search" id="search-anthropic" placeholder="Search Anthropic donors or recipients&#8230;" aria-label="Search Anthropic donors">
+  <span class="count" id="count-anthropic"></span>
+</div>
+<table class="donors" id="table-anthropic">
+  <thead><tr>
+    <th><button data-sort="n" data-company="anthropic" type="button">Donor</button></th>
+    <th class="num"><button data-sort="t" data-company="anthropic" type="button">Total given &#8595;</button></th>
+    <th class="num"><button data-sort="g" data-company="anthropic" type="button">Gifts</button></th>
+    <th>Largest recipient</th>
+  </tr></thead>
+  <tbody></tbody>
+</table>
+<p class="small muted">Tables show the top 50 donors per company. The full list &#8212; all 488 donors &#8212; is available as <a href="https://github.com/wmk2114/ai-political-contributions/blob/main/data/donors.csv">data/donors.csv</a>, and the underlying itemized records as <a href="https://github.com/wmk2114/ai-political-contributions/blob/main/data/contributions.csv">data/contributions.csv</a>. <strong>Todor Markov</strong> appears in both tables: he gave $122,800 listing OpenAI as his employer (2022&#8211;2026: $12,800 in 2022, $92,500 in 2024, $17,500 in 2026) and $866,796 listing Anthropic (all 2026) &#8212; he changed employers during 2026, and the two totals are kept separate. Donor names are merged across FEC spelling variants; see <a href="#methodology">Methodology</a>.</p>
+
+<p class="kicker">04 &middot; The comparison</p>
+<h2 id="comparison">OpenAI vs Anthropic: the comparison</h2>
+<p>Two workforces in the same industry, with very different political footprints. OpenAI&#8217;s money is one person&#8217;s $25 million plus a small, heavily Democratic employee base. Anthropic&#8217;s money is broad, bipartisan, and tilted hard toward AI-safety regulation &#8212; and the two firms&#8217; donors spent 2026 funding opposite sides of the same congressional primary.</p>
+
+<h3>The partisan split</h3>
+<p>Party labels come from the candidate&#8217;s party for candidate committees and from the FEC&#8217;s party field for party committees. Super PACs and other non-party committees carry no party label, so most of each firm&#8217;s total sits in &#8220;unknown / nonpartisan&#8221; &#8212; including the two $12.5 million Brockman gifts. The split below is computed from the itemized records with each gift counted once; it matches the FEC aggregate party split almost exactly (see <a href="#methodology">Methodology</a>).</p>
+<table>
+<tr><th></th><th class="num">OpenAI-linked</th><th class="num">Anthropic-linked</th></tr>
+<tr><td>Democratic</td><td class="num">$1,421,341 &middot; 729 gifts &middot; 96.9% of identifiable</td><td class="num">$4,428,082 &middot; 1,292 gifts &middot; 67.4% of identifiable</td></tr>
+<tr><td>Republican</td><td class="num">$35,821 &middot; 12 gifts &middot; 2.4% of identifiable</td><td class="num">$2,069,299 &middot; 447 gifts &middot; 31.5% of identifiable</td></tr>
+<tr><td>Other (Democratic-Farmer-Labor, Independent, Green)</td><td class="num">$10,299</td><td class="num">$72,791</td></tr>
+<tr><td>Unknown / nonpartisan</td><td class="num">$26,108,870</td><td class="num">$11,226,483</td></tr>
+<tr><td><strong>Identifiable total</strong></td><td class="num"><strong>$1,467,461</strong></td><td class="num"><strong>$6,570,172</strong></td></tr>
+</table>
+<p>Strip out Brockman&#8217;s two gifts and OpenAI&#8217;s identifiable giving is almost entirely Democratic &#8212; $1.42 million to $35,821, a 40-to-1 ratio. Anthropic&#8217;s identifiable giving is roughly two-to-one Democratic ($4.43 million to $2.07 million), and its Republican giving is not an afterthought: $2.07 million across 447 gifts, including $680,416 to the NRSC and $207,363 to the NRCC, plus $174,923 from Peter Lofgren alone to the NRSC. Anthropic&#8217;s own PAC mirrors the balance &#8212; $15,000 each to the DCCC, DSCC, NRSC, and NRCC.</p>
+
+<h3>The AI-safety slice</h3>
+<p>The same donors also funded the fight over AI regulation itself &#8212; and here the two firms diverge most sharply. The recipients below were classified one by one and each one&#8217;s character verified against its own site, its FEC registration, or reputable reporting before it was labeled; committees that could not be verified are left out (see <a href="#methodology">Methodology</a> for the verification notes, including the committees deliberately <em>not</em> counted as AI-safety).</p>
+<table>
+<tr><th></th><th class="num">OpenAI-linked</th><th class="num">Anthropic-linked</th></tr>
+<tr><td><strong>Pro-safety-regulation</strong> &#8212; groups backing candidates and policies for stricter AI safeguards</td><td class="num"><strong>$465,000</strong> &middot; 13 gifts &middot; 1.7% of OpenAI&#8217;s total</td><td class="num"><strong>$4,289,900</strong> &middot; 43 gifts &middot; 24.1% of Anthropic&#8217;s total</td></tr>
+<tr><td>&nbsp;&nbsp;&nbsp;Public First network (Public First, Jobs and Democracy PAC, Defending Our Values PAC)</td><td class="num">$5,000</td><td class="num">$3,359,900</td></tr>
+<tr><td>&nbsp;&nbsp;&nbsp;Dream NYC</td><td class="num">$200,000</td><td class="num">$790,000</td></tr>
+<tr><td>&nbsp;&nbsp;&nbsp;Guardrails Alliance</td><td class="num">$245,000</td><td class="num">$0</td></tr>
+<tr><td>&nbsp;&nbsp;&nbsp;ARI PAC (Americans for Responsible Innovation)</td><td class="num">$15,000</td><td class="num">$85,000</td></tr>
+<tr><td>&nbsp;&nbsp;&nbsp;Americans for AI Accountability</td><td class="num">$0</td><td class="num">$55,000</td></tr>
+<tr><td><strong>AI-policy advocacy</strong> &#8212; The AI Policy Network (AIPN PAC)</td><td class="num"><strong>$5,000</strong></td><td class="num"><strong>$40,000</strong></td></tr>
+<tr><td><strong>Pro-industry / lighter regulation</strong> &#8212; Leading the Future</td><td class="num"><strong>$12,500,000</strong> &middot; 45.3% of OpenAI&#8217;s total</td><td class="num"><strong>$0</strong></td></tr>
+</table>
+<p>The asymmetry is stark. Nearly a quarter of all Anthropic-linked money went to pro-safety-regulation vehicles &#8212; above all Public First, which took $3,154,900 from six Anthropic-linked donors, plus the two Public First-network PACs, Jobs and Democracy ($100,000) and Defending Our Values ($105,000). OpenAI-linked donors gave $465,000 to the same side, led by Guardrails Alliance ($245,000) and Dream NYC ($200,000) &#8212; but OpenAI-linked money on the other side of the argument is twenty-seven times larger: Brockman&#8217;s $12.5 million to Leading the Future, the pro-industry super PAC, is 45% of everything OpenAI-linked donors gave.</p>
+
+<h3>The proxy war: New York&#8217;s 12th district</h3>
+<p>The two sides met in the Democratic primary in New York&#8217;s 12th congressional district, where Assemblymember Alex Bores &#8212; co-author of the RAISE Act, New York&#8217;s AI-safety bill imposing safety and reporting requirements on the largest AI developers &#8212; ran for Congress. Leading the Future spent about $8 million opposing him. Pro-safeguard groups spent more than $19 million supporting him, including Jobs and Democracy PAC ($12 million), Dream NYC ($2.5 million), and Guardrails Alliance (about $250,000). Bores lost narrowly, 39.1% to 35.0%, to Assemblymember Micah Lasher &#8212; who was himself a RAISE Act co-sponsor. The donors on this page funded both sides of that race: Brockman&#8217;s $12.5 million to Leading the Future on one side; Cer&#243;n Uribe&#8217;s $200,000 to Dream NYC and $200,000 to Guardrails Alliance, and Ziegler&#8217;s $790,000 to Dream NYC, on the other.</p>
+<p>The pattern extends beyond one race. OpenSecrets reported that AI-regulation groups outspent pro-AI-industry super PACs $45 million to $41 million in the 2026 midterms &#8212; and the donor-level data here shows where that regulation-side money came from: overwhelmingly Anthropic-linked people, plus a small group of dissenting OpenAI employees funding Guardrails Alliance against their own company&#8217;s president.</p>
+
+<p class="kicker">05 &middot; Top recipients</p>
+<h2>Top recipients</h2>
+<h3>OpenAI-linked donors</h3>
+<table>
+<tr><th>Recipient</th><th>Type</th><th class="num">Gifts</th><th class="num">Total</th></tr>
+<tr><td>MAGA Inc.</td><td>Hybrid PAC</td><td class="num">1</td><td class="num">$12,500,000</td></tr>
+<tr><td>Leading the Future</td><td>Super PAC</td><td class="num">1</td><td class="num">$12,500,000</td></tr>
+<tr><td>Democratic National Committee</td><td>Party</td><td class="num">23</td><td class="num">$444,250</td></tr>
+<tr><td>Harris Victory Fund</td><td>PAC</td><td class="num">96</td><td class="num">$280,716</td></tr>
+<tr><td>Guardrails Alliance</td><td>Super PAC</td><td class="num">7</td><td class="num">$245,000</td></tr>
+<tr><td>Dream NYC</td><td>Super PAC</td><td class="num">1</td><td class="num">$200,000</td></tr>
+<tr><td>Scott Wiener for Congress</td><td>House (D)</td><td class="num">45</td><td class="num">$105,250</td></tr>
+<tr><td>Fight for the People PAC (Harris for President)</td><td>PAC (D)</td><td class="num">171</td><td class="num">$103,679</td></tr>
+<tr><td>SMP (Senate Majority PAC)</td><td>Super PAC</td><td class="num">1</td><td class="num">$100,000</td></tr>
+<tr><td>Alex Bores for NY</td><td>House (D)</td><td class="num">31</td><td class="num">$86,230</td></tr>
+</table>
+
+<h3>Anthropic-linked donors</h3>
+<table>
+<tr><th>Recipient</th><th>Type</th><th class="num">Gifts</th><th class="num">Total</th></tr>
+<tr><td>Public First</td><td>Super PAC</td><td class="num">6</td><td class="num">$3,154,900</td></tr>
+<tr><td>Project 218</td><td>Super PAC</td><td class="num">5</td><td class="num">$935,307</td></tr>
+<tr><td>Dream NYC</td><td>Super PAC</td><td class="num">6</td><td class="num">$790,000</td></tr>
+<tr><td>NRSC</td><td>Party (R)</td><td class="num">36</td><td class="num">$680,416</td></tr>
+<tr><td>One Team Senate Majority</td><td>PAC</td><td class="num">26</td><td class="num">$487,393</td></tr>
+<tr><td>Anthropic PBC Political Action Committee</td><td>PAC</td><td class="num">480</td><td class="num">$390,690</td></tr>
+<tr><td>DSCC</td><td>Party (D)</td><td class="num">24</td><td class="num">$366,400</td></tr>
+<tr><td>Alex Bores for NY</td><td>House (D)</td><td class="num">80</td><td class="num">$263,000</td></tr>
+<tr><td>SLF PAC</td><td>Super PAC</td><td class="num">1</td><td class="num">$250,000</td></tr>
+<tr><td>Ossoff Victory Fund</td><td>PAC</td><td class="num">18</td><td class="num">$212,999</td></tr>
+</table>
+
+<p class="kicker">06 &middot; What kind of committees got the money</p>
+<h2>What kind of committees got the money</h2>
+<h3>OpenAI-linked donors</h3>
+<table>
+<tr><th>Committee type</th><th class="num">Gifts</th><th class="num">Total</th></tr>
+<tr><td>Super PACs</td><td class="num">18</td><td class="num">$13,051,910</td></tr>
+<tr><td>Hybrid PACs (nonqualified)</td><td class="num">1,035</td><td class="num">$12,571,075</td></tr>
+<tr><td>PACs (nonqualified)</td><td class="num">329</td><td class="num">$542,113</td></tr>
+<tr><td>Party committees</td><td class="num">90</td><td class="num">$541,023</td></tr>
+<tr><td>House campaigns</td><td class="num">285</td><td class="num">$539,062</td></tr>
+<tr><td>Senate campaigns</td><td class="num">169</td><td class="num">$238,888</td></tr>
+</table>
+<p class="small muted">OpenAI&#8217;s super-PAC and hybrid-PAC totals are dominated by the two $12.5M Brockman gifts. Strip those out and the picture is small-dollar giving to party and candidate committees, much like Anthropic&#8217;s.</p>
+
+<h3>Anthropic-linked donors</h3>
+<table>
+<tr><th>Committee type</th><th class="num">Gifts</th><th class="num">Total</th></tr>
+<tr><td>Super PACs</td><td class="num">33</td><td class="num">$5,381,757</td></tr>
+<tr><td>PACs (nonqualified)</td><td class="num">966</td><td class="num">$4,563,769</td></tr>
+<tr><td>House campaigns</td><td class="num">902</td><td class="num">$2,598,697</td></tr>
+<tr><td>Senate campaigns</td><td class="num">599</td><td class="num">$1,943,371</td></tr>
+<tr><td>Party committees</td><td class="num">170</td><td class="num">$1,878,017</td></tr>
+<tr><td>PACs (qualified)</td><td class="num">283</td><td class="num">$1,283,464</td></tr>
+</table>
+<p class="small muted">Anthropic-linked giving reaches far more House and Senate campaigns directly (902 and 599 gifts) than OpenAI-linked giving does (285 and 169).</p>
+
+<p class="kicker">07 &middot; The PACs</p>
+<h2>The PACs: Anthropic has one, OpenAI doesn&#8217;t</h2>
+<p><strong>Anthropic has its own PAC.</strong> The Anthropic PBC Political Action Committee (C00946111, San Francisco, treasurer Allison Rossi) exists only in the 2026 cycle. In 2026 it took in $403,937, of which $390,690 was itemized individual contributions across 480 gifts from Anthropic employees, and disbursed $321,669, ending the period with $82,268 on hand. Its disbursements are strikingly even-handed: $15,000 each to the DCCC, DSCC, NRSC, and NRCC, and $5,000 each to a spread of party and candidate committees on both sides, including the Jim Risch for U.S. Senate Committee, the New Democrat Coalition Action Fund, the House Conservatives Fund, and GOP Winning Women 2026.</p>
+<p><strong>OpenAI has no PAC.</strong> No committee under OpenAI&#8217;s name appears in the FEC data at all. OpenAI-linked political money moves entirely through individual employees&#8217; own gifts &#8212; including the two $12.5 million Brockman gifts.</p>
+
+<h2 id="methodology">Methodology and caveats</h2>
+<ul>
+<li><strong>Source:</strong> Federal Election Commission, OpenFEC API (<a href="https://api.open.fec.gov/v1">api.open.fec.gov</a>). Cycles 2022, 2024, 2026. Data pulled November 28&#8211;29, 2026; individual-level analysis added December 4, 2026. Code and data: <a href="https://github.com/wmk2114/ai-political-contributions">github.com/wmk2114/ai-political-contributions</a>.</li>
+<li><strong>What&#8217;s counted:</strong> individual contributions by people who list OpenAI or Anthropic as their employer (employer strings are donor-self-reported, so variants like &#8220;OPENAI OPCO LLC&#8221; and &#8220;ANTHROPIC PBC&#8221; are included), plus company-affiliated PAC activity. Companies cannot contribute directly to federal candidates.</li>
+<li><strong>Headline totals use the FEC&#8217;s by-employer aggregates</strong>, which count each donation once, at its ultimate recipient. A raw per-committee Schedule A pull double-counts donations earmarked through conduits (ActBlue, WinRed, Zinc Collective, Democracy Engine): the conduit reports the donation (&#8220;EARMARKED FOR X&#8221;) and the recipient reports it again (&#8220;* EARMARKED CONTRIBUTION&#8221;). The raw pull put Anthropic&#8217;s 2026 total at $22.3 million and credited $4.4 million of it to ActBlue itself; the FEC aggregate is $17.7 million. The aggregate matches the itemized data exactly for about 98% of committees &#8212; the only exceptions are the conduits themselves. The raw itemized data is kept in the repo (<a href="https://github.com/wmk2114/ai-political-contributions/blob/main/data/contributions.csv">data/contributions.csv</a>) for transparency.</li>
+<li><strong>Individual-level figures use the same conduit fix, applied to the itemized records.</strong> A gift earmarked through a conduit is reported twice in Schedule A, so a raw per-person total would count it twice. The donor tables and the comparison section exclude the conduit-side record of each earmarked gift (filed by ActBlue, WinRed, Zinc Collective, or Democracy Engine with memo text beginning &#8220;EARMARKED FOR&#8221;); genuine gifts <em>to</em> a conduit (e.g. &#8220;CONTRIBUTION TO ACTBLUE&#8221;) are kept, as are all recipient-side records. That removes 1,178 OpenAI rows ($960,624) and 1,317 Anthropic rows ($4,723,848). The de-duplicated itemized totals reproduce the FEC aggregates within 0.1%: OpenAI $27,576,331 vs the $27,568,414 aggregate (+$7,917, +0.03%); Anthropic $17,796,655 vs the $17,810,468 aggregate (&#8211;$13,813, &#8211;0.08%). Gift counts do <em>not</em> match the aggregate counts &#8212; the aggregate counts conduit-side records in its count, while the individual-level counts here count each gift once (OpenAI 1,179; Anthropic 3,077). Two committees account for almost all of the remaining gap: Bringing Republican Excellence to Town PAC, where the itemized pull shows $40,000 from Anthropic-linked donors against $20,000 in the aggregate, and Fight for the People PAC, where the itemized pull shows $103,729 from OpenAI-linked donors against $103,679 in the aggregate &#8212; filing or amendment differences, not a counting choice.</li>
+<li><strong>Donor names are merged across FEC spelling variants.</strong> Filings carry the same person under several names: full middle names vs initials, honorifics (&#8220;MR.&#8221;, &#8220;MS.&#8221;), nicknames (Sam/Samuel, Raph/Raphael, Monty/Montgomery), hyphenation variants (Edwards-Appell / EdwardsAppell), and one reversed entry (&#8220;DANIEL, ZIEGLER Z&#8221;). Donors are merged on last name plus first given name after stripping those variants; two rows merge only when the first names match after normalization, so different people sharing a last name are never combined. The largest merges: Peter Lofgren (five variants, $2,289,346), Daniel Ziegler (four variants plus the reversed entry, $1,735,100), Elizabeth Edwards-Appell (five variants, $182,926), and Todor Markov (three variants, $866,796 as an Anthropic employee). The full donor list with per-person totals is <a href="https://github.com/wmk2114/ai-political-contributions/blob/main/data/donors.csv">data/donors.csv</a>; the build script is <a href="https://github.com/wmk2114/ai-political-contributions/blob/main/build_donors.py">build_donors.py</a>.</li>
+<li><strong>AI-safety labels were verified one committee at a time</strong> against the recipient&#8217;s own site, its FEC registration, or reputable reporting &#8212; never guessed from the name. Verified pro-safety-regulation: <strong>Public First</strong> (super PAC C00930503; Anthropic gave $40 million to its affiliated 501(c)(4), Public First Action, and the network backs candidates in both parties who favor AI safety rules &#8212; Anthropic announcement; NBC, WIRED, and Fox News reporting, 2026); <strong>Jobs and Democracy PAC</strong> and <strong>Defending Our Values PAC</strong> (Public First-network super PACs; Fox News, 2026: both &#8220;have spent millions&#8230; to boost candidates seeking to advance safety-related AI regulations&#8221;); <strong>Guardrails Alliance</strong> (super PAC pushing stricter regulation of frontier AI labs, backed by dissenting OpenAI employees &#8212; WIRED, 2026); <strong>ARI PAC</strong> (the PAC of Americans for Responsible Innovation, a nonprofit advocating federal AI governance: safety frameworks, protection of state AI laws, export controls, whistleblower protections &#8212; ari.us); <strong>Americans for AI Accountability</strong> (super PAC C00957266; OpenSecrets, November 2026: an AI-regulation group &#8220;almost entirely funded by Anthropic researchers&#8221;); <strong>Dream NYC</strong> (super PAC that spent about $2.5 million supporting Alex Bores, co-author of New York&#8217;s RAISE Act AI-safety bill &#8212; Campaign Legal Center; Inc., 2026). <strong>The AI Policy Network (AIPN PAC)</strong> is counted separately as AI-policy advocacy, not specifically safety regulation: a 501(c)(4) AI-policy organization with an affiliated PAC that works with both parties and takes no for-profit funding (theaipn.org). <strong>Leading the Future</strong> is the verified pro-industry counterweight: a super PAC bankrolled with $100 million-plus from tech leaders including Greg Brockman, aiming to stack Congress with allies favoring lighter AI regulation (WIRED; Daily Breeze, 2026). Deliberately <em>not</em> counted as AI-safety, despite suggestive names: <strong>Project 218</strong> (a Democratic super PAC, American Bridge affiliate &#8212; Anthropic-linked donors gave it $935,307); <strong>Last Frontier PAC</strong> (an Alaska Senate PAC, 100% Republican &#8212; $15,000 from Anthropic-linked donors); <strong>Innovation for Good PAC</strong> (a leadership PAC sponsored by Rep. Sam Liccardo &#8212; $15,000 combined); <strong>Responsible Innovation PAC</strong> (a small hybrid PAC, terminated June 2025 &#8212; $10,000 from Anthropic-linked donors); and <strong>MAGA Inc.</strong> (a pro-Trump hybrid PAC &#8212; $12.5 million from Brockman). If a recipient&#8217;s AI-safety character could not be verified, it is left unlabeled.</li>
+<li><strong>Cross-check against an earlier Anthropic-only pull.</strong> The same FEC data was pulled on November 17, 2026 for a separate Anthropic-only project, using an R script against the same Schedule A endpoint. Its totals are smaller, not bigger: $16.4 million raw and $14.3 million after dropping memo-code-X rows, versus $22.5 million raw and $17.8 million aggregate here. The gap is a coverage gap in the older pull: 1,503 rows worth $6.2 million in this pull all carry receipt dates on or before November 17, so they existed when the older pull ran and were missed, most likely by pagination over the large date-sorted result set. Dropping memo-code-X rows is also only an approximation for the conduit double-count: it leaves about $2.0 million of double-counted donations in, and strips some memo entries that are not conduit duplicates. The aggregates used here are the better headline.</li>
+<li><strong>Employer-name judgments.</strong> Every employer string in the itemized data was audited. Two strings that the API&#8217;s text match swept in are not OpenAI and were removed from the published itemized data: &#8220;OPENAIR ACADEMY&#8221; (32 gifts, $96.50) and &#8220;OPENAIR&#8221; (10 gifts, $190.50) &#8212; $287 in total, so the effect on the $27.57 million OpenAI headline is at most $287. &#8220;OPENAI FOUNDATION&#8221; (7 gifts, $6,700) could not be verified as an OpenAI entity and is flagged as such; it remains in the FEC-computed aggregate, which cannot be recomputed here. Of Anna Makanju&#8217;s $72,591 total, $4,700 is in gifts where she listed &#8220;OPENAI FOUNDATION&#8221; as her employer.</li>
+<li><strong>Party labels</strong> come from the candidate&#8217;s party for candidate committees. Super PACs and other non-party committees carry no party label in FEC data, so they sit in &#8220;unknown / nonpartisan&#8221; &#8212; including MAGA Inc. and Leading the Future, the recipients of the two $12.5M gifts.</li>
+<li><strong>2026 is incomplete.</strong> The 2026 cycle was still in progress when the data was pulled; totals will grow as more reports are filed. The FEC data used the public DEMO_KEY.</li>
+<li><strong>One donor, not the company:</strong> the two $12.5M gifts were made by Greg Brockman personally, as an individual listing OpenAI as his employer. They are not corporate contributions, and OpenAI the company did not give them.</li>
+<li><strong>Logos:</strong> the OpenAI and Anthropic logos are trademarks of their respective owners, shown here only to identify the companies; this project is not affiliated with or endorsed by either company. Logo files: Wikimedia Commons (OpenAI logo 2025 symbol; Anthropic logo).</li>
+</ul>
+
+<footer>
+<p>Built as a test with Muse. Data: Federal Election Commission (OpenFEC). This page is a summary of public filings, not a legal or compliance analysis. Generated November 29, 2026; individual-level donor data and comparison added December 4, 2026.</p>
+</footer>
+</main>
+<script type="application/json" id="donor-data">{{DONOR_JSON}}</script>
+<script>
+(function () {
+  var DONORS = JSON.parse(document.getElementById('donor-data').textContent);
+  var state = {
+    openai: { sort: 't', dir: -1, q: '', expanded: {} },
+    anthropic: { sort: 't', dir: -1, q: '', expanded: {} }
+  };
+  function money(n) { return '$' + Math.round(n).toLocaleString('en-US'); }
+  function esc(s) {
+    return String(s).replace(/&/g, '&amp;').replace(/</g, '&lt;').replace(/>/g, '&gt;')
+      .replace(/"/g, '&quot;').replace(/'/g, '&#39;');
+  }
+  function render(company) {
+    var st = state[company];
+    var rows = DONORS[company].slice();
+    var q = st.q.trim().toLowerCase();
+    if (q) {
+      rows = rows.filter(function (d) {
+        if (d.n.toLowerCase().indexOf(q) !== -1) return true;
+        return d.r.some(function (x) { return x[0].toLowerCase().indexOf(q) !== -1; });
+      });
+    }
+    rows.sort(function (a, b) {
+      var k = st.sort, d = st.dir;
+      if (k === 'n') return d * a.n.localeCompare(b.n);
+      return d * (a[k] - b[k]);
+    });
+    var tb = document.querySelector('#table-' + company + ' tbody');
+    var html = '';
+    rows.forEach(function (d) {
+      var open = !!st.expanded[d.n];
+      html += '<tr><td><button type="button" class="donor-name" data-company="' + company +
+        '" data-name="' + esc(d.n) + '" aria-expanded="' + open + '">' + esc(d.n) +
+        (open ? ' &#9652;' : ' &#9656;') + '</button></td>' +
+        '<td class="num">' + money(d.t) + '</td>' +
+        '<td class="num">' + d.g + '</td>' +
+        '<td>' + esc(d.r[0][0]) + ' &middot; ' + money(d.r[0][1]) + '</td></tr>';
+      if (open) {
+        html += '<tr class="detail"><td colspan="4"><strong>Where ' + esc(d.n) +
+          ' gave:</strong><ul>';
+        d.r.forEach(function (x) {
+          html += '<li>' + esc(x[0]) + ' &middot; ' + money(x[1]) + ' (' + x[2] + (x[2] === 1 ? ' gift' : ' gifts') + ')</li>';
+        });
+        html += '</ul></td></tr>';
+      }
+    });
+    tb.innerHTML = html || '<tr><td colspan="4" class="muted">No donors match that search.</td></tr>';
+    document.getElementById('count-' + company).textContent =
+      rows.length + ' of ' + DONORS[company].length + ' shown (top 50)';
+    document.querySelectorAll('#table-' + company + ' th button').forEach(function (b) {
+      var arrow = b.getAttribute('data-sort') === st.sort ? (st.dir === -1 ? ' \u2193' : ' \u2191') : '';
+      b.textContent = b.textContent.replace(/ [\u2191\u2193]$/, '') + arrow;
+    });
+  }
+  document.querySelectorAll('table.donors th button').forEach(function (b) {
+    b.addEventListener('click', function () {
+      var company = b.getAttribute('data-company');
+      var key = b.getAttribute('data-sort');
+      var st = state[company];
+      if (st.sort === key) { st.dir = -st.dir; }
+      else { st.sort = key; st.dir = (key === 'n') ? 1 : -1; }
+      render(company);
+    });
+  });
+  document.querySelectorAll('table.donors tbody').forEach(function (tb) {
+    tb.addEventListener('click', function (e) {
+      var btn = e.target.closest('.donor-name');
+      if (!btn) return;
+      var company = btn.getAttribute('data-company');
+      var name = btn.getAttribute('data-name');
+      var st = state[company];
+      st.expanded[name] = !st.expanded[name];
+      render(company);
+    });
+  });
+  ['openai', 'anthropic'].forEach(function (company) {
+    document.getElementById('search-' + company).addEventListener('input', function (e) {
+      state[company].q = e.target.value;
+      render(company);
+    });
+    render(company);
+  });
+})();
+</script>
+</body>
+</html>
